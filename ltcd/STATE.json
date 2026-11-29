@@ -1,33 +1,33 @@
 {
   "show": "let the comments decide",
-  "day": 37,
+  "day": 38,
   "last_episode": {
-    "day": 37,
+    "day": 38,
     "type": "comment",
-    "folder": "episodes/ep037",
-    "video": "videos/day037.mp4",
-    "posted_at": "2026-11-28T19:00-05:00 (scheduled)",
+    "folder": "episodes/ep038",
+    "video": "videos/day038.mp4",
+    "posted_at": "2026-11-29T19:00-05:00 (scheduled)",
     "buffer": {
-      "tiktok": "6b0b2a8b5e276ead9fc9dc68",
-      "instagram": "6b0b2a8d5d4376bde3d10f2b"
+      "tiktok": "6b0c7c897409e3e862a5e31c",
+      "instagram": "6b0c7c8bfdca5b4894f7a8e5"
     },
-    "note": "Buffer uses the commit-pinned raw URL @da0085e."
+    "note": "Buffer uses the commit-pinned raw URL @ae24805."
   },
-  "ask_since_day": 37,
+  "ask_since_day": 38,
   "waiting_streak": 0,
   "world": {
-    "location": "THE BARBERSHOP (day 37): a lonely Mars barbershop dome - ep037 draw_shop_ext(): Mars sky/ground (E34.mars_sky_ground seed 37), the white dome at SHOP_X=EXT+900 (EXT=15400000) with a FADES sign, WALK-INS WELCOME door, two round windows, a giant barber pole at SHOP_X-1350 (tilted since the hair burst), a LAST BARBER FOR 140,000,000 MILES sign at SHOP_X+1750, hair clumps on the ground left of it. Him at HX_E=SHOP_X-650 (the ask), JERRY at REX_E-220=SHOP_X-2470 facing right. Inside (INT=15800000, draw_inside): the BARBER-BOT, red chair, FADES chart, FRESH CUTS wall (his photo), clippings pile, empty bottle, the potato. S.floor=False. Jezero is left behind through a dust devil.",
+    "location": "THE POTATO FARM (day 38): a Mars potato farm - ep038 draw_farm(): Mars sky/ground (E34.mars_sky_ground seed 38) at FARM=16200000, rows of dirt humps every 250 px now all GREEN potato plants with potatoes everywhere, a MARS POTATO FARM / SOL 1: NEED FERTILIZER sign at FARM-2700, the FERTILIZER tank (gauge FULL, cracked) at FARM+950 piped to where the potty stood, the porta-potty (blue, moon on the door, duct-tape X, LAST TOILET FOR 140,000,000 MILES sign on the roof, slider VACANT) now standing at FARM+2650, a pile of potatoes at FARM+1700 with a TP trail. Him at HX_L=FARM+1700 (the ask). JERRY at about FARM-430 facing right (ate the giant potato; belly gurgling). The barbershop is left behind through a dust devil. S.floor=False.",
     "companions": [
-      "JERRY, his T. rex (O.draw_trex, scale 1.35) - named day 34; HELLO MY NAME IS JERRY sticker; SADDLE + GIANT fishbowl space helmet (r=300); loves potatoes; scared of asteroids and aliens; got buried in hair and sneezed it off (day 37)",
-      "the BARBER-BOT (ep037 robot()): tall one-wheeled robot barber with a green screen face, unfolds six clipper arms; lives in the barbershop; was paid one potato",
+      "JERRY, his T. rex (O.draw_trex, scale 1.35) - named day 34; HELLO MY NAME IS JERRY sticker; SADDLE + GIANT fishbowl space helmet (r=300); loves potatoes; scared of asteroids and aliens; got buried in hair and sneezed it off (day 37); ate a potato the size of a house (day 38) and now its belly gurgles and it eyes the tiny porta-potty",
+      "left behind at the barbershop (never going back): the BARBER-BOT with its potato",
       "left behind (never going back): the little six-wheeled ROVER (stayed at Jezero with the dish), the aliens, the Face on Mars; on Earth: the pterodactyls, the goth girls, his wife + baby, his son, the black kitten"
     ],
     "props": [
       "his fishbowl space helmet (on his head, r=175) - he's on Mars",
       "a western saddle + reins - on Jerry",
-      "at the barbershop: the FRESH CUTS photo of him with the fade (on the wall inside), the empty HAIR GROWTH bottle, the clippings pile, the potato (the robot has it)",
+      "at the farm: the porta-potty (VACANT, empty TP tube inside), the FERTILIZER tank (FULL), potatoes and potato plants everywhere, the giant roll of TP rolled away (gone)",
       "he has no money; the RING IS DESTROYED (day 10); the DARK MAGIC spellbook was used up (day 22)",
-      "far behind (never going back): Jezero (dish, rover, NO INTELLIGENT LIFE FOUND sign), Cydonia, Mars Base 1, and every earlier world"
+      "far behind (never going back): the barbershop (FRESH CUTS photo, NO PUBLIC RESTROOM sign), Jezero, Cydonia, Mars Base 1, and every earlier world"
     ],
     "traits": [
       "beat the block game on hardcore with half a heart (day 4)",
@@ -52,7 +52,8 @@
       "brought dinosaurs back to life and rode one (day 32, IG @cr1ms0n_h0rnet): the rose fell out of his teeth, ran from the cemetery through the fog to the MUSEUM OF NATURAL HISTORY; amber with a mosquito, a DNA syringe, a jab in the T. rex skeleton's toe; nothing; the water cup rippled, the bones glowed, FLASH - a living T. rex; the EXTINCT plaque fell off; it stepped down, he froze, it sniffed him and ROARED in his face (the bat blew off his curl); he pulled a saddle, it stared; he rode it bucking through the hall, out through the giant glass wall, down the street; three pterodactyls came alive and caught up; it stopped at a red light; its tiny arms couldn't scratch its nose so he did. Small real smile on the ride. Looks normal.",
       "named the dinosaur Jerry (day 34, IG @cr1ms0n_h0rnet): a Mars dust storm chased them off the landing site into MARS BASE 1 (POP. 0); HELLO MY NAME IS sticker, JERRY, slapped on its belly (its tiny arms can't reach it); it ignored JERRY! and JERRY!!! (yawned, its tail nearly took his head off); a giant greenhouse potato worked - CHOMP; only with a potato; potato on a stick: the chase stomped JERRY across Mars, visible from space; it caught the potato; JERRY? - it nuzzled him, small real smile; the rover caught up holding its own blank name tag. Looks normal.",
       "found extraterrestrial life (day 36, IG @nicolascechettoschuller): left Cydonia on Jerry through a dust devil to JEZERO CRATER; magnifying glass on a rock (nothing), the rover drilled (dust) while little green men peeked over the ridge and ducked every time he turned; Jerry couldn't warn him (tiny arms); a giant radio dish printed 6EQUJ5 - Wow!; four aliens tiptoed up and tapped his shoulder; TAKE ME TO YOUR LEADER - he pointed at Jerry; the alien called a giant mothership; a tractor beam took him up, a giant alien eye studied him through a giant magnifying glass, BZZT, they dropped him on his butt and left; a sign landed next to him: NO INTELLIGENT LIFE FOUND. Looks normal.",
-      "got a fade (day 37, TikTok @hellllpppppp): a flyer slapped onto his helmet at Jezero (FRESH FADES - MARS'S ONLY BARBER); rode Jerry through a dust devil to the barbershop dome; the BARBER-BOT scanned him: HAIR COUNT: 1; he pulled a HAIR GROWTH bottle (USE 1 DROP) and poured the whole thing on his head - a giant afro filled the shop and burst out the door; six clipper arms, faster and faster; the hair out the door buried Jerry; the line-up; Jerry sneezed, near miss; mirror reveal: a crisp flat-top skin fade with a tiny Jerry shaved in the back; small real smile; his photo went on the FRESH CUTS wall; paid $25 with a potato; outside, a dust devil took the whole fade - back to his one curl. Looks normal."
+      "got a fade (day 37, TikTok @hellllpppppp): a flyer slapped onto his helmet at Jezero (FRESH FADES - MARS'S ONLY BARBER); rode Jerry through a dust devil to the barbershop dome; the BARBER-BOT scanned him: HAIR COUNT: 1; he pulled a HAIR GROWTH bottle (USE 1 DROP) and poured the whole thing on his head - a giant afro filled the shop and burst out the door; six clipper arms, faster and faster; the hair out the door buried Jerry; the line-up; Jerry sneezed, near miss; mirror reveal: a crisp flat-top skin fade with a tiny Jerry shaved in the back; small real smile; his photo went on the FRESH CUTS wall; paid $25 with a potato; outside, a dust devil took the whole fade - back to his one curl. Looks normal.",
+      "made a poop (day 38): no public restroom at the barbershop; rode Jerry to the MARS POTATO FARM and the LAST TOILET FOR 140,000,000 MILES; OCCUPIED - waited, knocked (knock back), potty dance; an alien walked out reading MARS DAILY; inside: an empty roll, so he pulled a giant roll from his hip; the strain (red, gone after); plop. The FERTILIZER tank went FULL, the dead farm sprouted and popped potatoes everywhere, a giant potato lifted the potty into the sky, it tipped and he tumbled out onto a pile of potatoes; Jerry ate the giant potato and now eyes the tiny potty. Looks normal."
     ],
     "notes": "Justin, 2026-11-09: his 11-08 note meant don't END episodes with new characters unless the comment asks for them. The girlfriend, baby and kitten are back as of day 18. The kitten doesn't need to ride on his head. | 2026-11-22: days 24-30 aired as 'day N · still waiting' re-posts of the day 23 video (those runs never committed state); the day count now follows the public captions (day 31).",
     "sign_line": "STILL WANTED."
@@ -82,7 +83,8 @@
     "Name the dinosaur Jerry",
     "Smile",
     "Try find extraterrestrial life",
-    "give it a fade"
+    "give it a fade",
+    "Make a poop"
   ],
   "history": [
     {
@@ -239,6 +241,11 @@
       "day": 37,
       "type": "comment",
       "summary": "TikTok @hellllpppppp (0 likes): 'give it a fade' -> Jezero: a flyer slaps his helmet (FRESH FADES / MARS'S ONLY BARBER / 1 MILE); rides Jerry through a dust devil -> the BARBERSHOP dome (giant barber pole, FADES, WALK-INS WELCOME, LAST BARBER FOR 140,000,000 MILES); inside: BARBER-BOT, FADES chart (he points at SKIN), clippers revved, scan: HAIR COUNT: 1; close on the one curl, clippers sputter; he pulls HAIR GROWTH (insert: USE 1 DROP), pours the whole bottle; curl twitch, rumble, heartbeat; FOOMP: giant afro fills the shop; outside hair bursts out the door/windows, pole tilts, Jerry jumps; chair + cape, six clipper arms, slow then frenzy, clippings pile, robot steams; outside the hair snowblows onto Jerry (buried to the helmet); poof; the line-up with a trimmer (heartbeat); Jerry ACHOO, the shop shakes, trimmer freezes by his brow; tik; blow, duster, cape snap; spin -> mirror reveal: flat-top skin fade; hand mirror insert: tiny Jerry in the back; small real smile; photo FLASH onto FRESH CUTS; $25 -> potato -> ...OK; outside with his helmet, a dust devil takes the fade, curl springs up; ask outside the barbershop (64.1 s)"
+    },
+    {
+      "day": 38,
+      "type": "comment",
+      "summary": "TikTok @gage_monster (1 like): 'Make a poop' -> barbershop: belly gurgle, NO PUBLIC RESTROOM flips over WALK-INS; rides Jerry through a dust devil -> MARS POTATO FARM (SOL 1: NEED FERTILIZER), FERTILIZER tank (EMPTY), porta-potty LAST TOILET FOR 140,000,000 MILES; rattle: OCCUPIED (insert); waits, heartbeat, knock knock / knock knock back; Jerry sniffs the vent, recoils; potty dance; FLUSH, an alien steps out reading MARS DAILY, stare, walks off; he goes in, slam; inside: empty roll spins, giant roll pulled from the hip; strain (red heat, quiver, walls bulge, potty shakes outside); silence; plop; relief; bulge down the pipe, gauge EMPTY->FULL ding; the farm sprouts and pops potatoes; a giant potato lifts the potty into the sky; it tips, he tumbles out (TP streamer), lands on a potato pile, potty lands upright beside him; potato tonks his helmet; Jerry eats the giant potato; Jerry's belly gurgles, it looks at the potty: VACANT (insert); ask at the farm (62.1 s)"
     }
   ]
 }
