@@ -1379,12 +1379,12 @@ def draw_snail(cr, x, y, t, face=1, scale=1.0, alpha=1.0, out=1.0, horn_a=1.0, h
         path(cr, sketch_pts(foot, amp=0.5, sid=sid + 1, step=5))
         cr.set_source_rgba(*PAPER, alpha); cr.fill_preserve()
         stroke_ink(cr, 2.0, alpha=0.95 * alpha)
-        for k, (h, lean) in enumerate(((horn_a, 0.25), (horn_b, 0.62))):     # eye-stalks, each with a dot on its tip
+        for k, (h, lean) in enumerate(((horn_a, 0.78), (horn_b, 0.02))):     # eye-stalks, each with a dot on its tip
             h = smooth(max(0.0, min(1.0, h))) * o
             if h < 0.03:
                 continue
             sway = math.sin(t * 2.3 + k * 1.9) * 0.10
-            bx, by = head - 3 - 5 * k, -9.0
+            bx, by = head - 2 - 8 * k, -9.0 - 0.6 * k
             tx, ty = bx + math.sin(lean + sway) * 15 * h, by - math.cos(lean + sway) * 15 * h
             cr.move_to(bx, by); cr.curve_to(bx + 1, by - 6 * h, tx - 1, ty + 5 * h, tx, ty)
             stroke_ink(cr, 1.5, alpha=0.95 * alpha)

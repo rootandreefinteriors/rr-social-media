@@ -689,3 +689,16 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **four elements:** C "Watch the cloud with me." · R someone else · E tender, then uneasy · T will it stay?
 - **cover:** 21.8 s (looking up at the dog cloud: "Still there.").
 - **script:** Hello? Is anyone out there? Watch the cloud with me. That one. In the middle. It looks like a sleeping dog. ...The others are going past it. It's stayed with me since this morning. I keep checking. Still there. I like that it stays. Everything else goes by, and it just stays. I stopped really looking at it about lunchtime. There's probably someone in your life like that. Same place for years. Same chair. Same "how was your day." You stopped really seeing them a long time ago. You'd notice the day they weren't there. ...Still there. I'm going to look at you. Just for a second. ...It's gone. When did you last really look at them?
+
+### D54 · coaxing · "Shut" (snail 1/4; owner-approved script, 2026-11-30; first episode under "The viewer and Nigel") · 2026-12-03 (Thu) · 63.9 s
+- **idea:** you've probably sat in a parked car outside your own home because you weren't ready to be a person yet; nobody could have talked you out, they could only wait.
+- **you:** strong. "You've got somewhere like that. Somewhere you go when it's too much. You've probably sat in a parked car outside your own home. Engine off. Ten minutes. Not ready to be a person yet."
+- **first seconds:** going down onto his stomach, chin on the floor: "Get down low. Down here with me."
+- **prop:** a snail, shut in its shell, with its trail running in from the right-hand wall (engine `draw_snail`, `draw_trail`); arrives here, stays for the snail arc (D54–57).
+- **tension:** strong, LOVE: he won't touch it and waits beside it; will it come out? In the long silence after "They could only wait." the shell tips and it comes out: one horn, then two.
+- **visual:** one continuous shot at floor level; in close on the shell for the whisper; a slow push on his face for the parked car; in close again as the horns come out.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: his patience and his whisper; he has company again.
+- **hook:** "...Hello. ...You went quiet too." *Caught.*
+- **four elements:** C "Get down low. Down here with me." · R one scene · E tender, patient · T will it come out?
+- **cover:** not chosen yet (render in progress, 2026-11-30).
+- **script:** Hello? Is anyone out there? Get down low. Down here with me. ...There's a snail. It wasn't here yesterday. It's shut. It's been shut since I found it. I'm not going to touch it. I'm just going to be here. ...You've got somewhere like that. Somewhere you go when it's too much. You've probably sat in a parked car outside your own home. Engine off. Ten minutes. Not ready to be a person yet. Nobody could have talked you out. ...They could only wait. ...There. One horn. ...Two. ...Hello. ...You went quiet too.

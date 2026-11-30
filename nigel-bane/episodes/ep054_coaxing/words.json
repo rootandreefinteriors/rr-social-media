@@ -1,0 +1,467 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.23,
+  "end": 0.85
+ },
+ {
+  "text": "Is",
+  "start": 1.42,
+  "end": 1.56
+ },
+ {
+  "text": "anyone",
+  "start": 1.57,
+  "end": 1.93
+ },
+ {
+  "text": "out",
+  "start": 1.94,
+  "end": 2.17
+ },
+ {
+  "text": "there?",
+  "start": 2.18,
+  "end": 2.83
+ },
+ {
+  "text": "Get",
+  "start": 3.79,
+  "end": 4.01
+ },
+ {
+  "text": "down",
+  "start": 4.02,
+  "end": 4.32
+ },
+ {
+  "text": "low.",
+  "start": 4.33,
+  "end": 5.14
+ },
+ {
+  "text": "Down",
+  "start": 5.6,
+  "end": 5.91
+ },
+ {
+  "text": "here",
+  "start": 5.92,
+  "end": 6.16
+ },
+ {
+  "text": "with",
+  "start": 6.17,
+  "end": 6.35
+ },
+ {
+  "text": "me.",
+  "start": 6.36,
+  "end": 7.01
+ },
+ {
+  "text": "...There's",
+  "start": 8.21,
+  "end": 8.49
+ },
+ {
+  "text": "a",
+  "start": 8.5,
+  "end": 8.6
+ },
+ {
+  "text": "snail.",
+  "start": 8.61,
+  "end": 9.21
+ },
+ {
+  "text": "It",
+  "start": 10.13,
+  "end": 10.2
+ },
+ {
+  "text": "wasn't",
+  "start": 10.21,
+  "end": 10.6
+ },
+ {
+  "text": "here",
+  "start": 10.61,
+  "end": 10.9
+ },
+ {
+  "text": "yesterday.",
+  "start": 10.91,
+  "end": 11.92
+ },
+ {
+  "text": "It's",
+  "start": 13.13,
+  "end": 13.39
+ },
+ {
+  "text": "shut.",
+  "start": 13.4,
+  "end": 14.17
+ },
+ {
+  "text": "It's",
+  "start": 14.67,
+  "end": 14.88
+ },
+ {
+  "text": "been",
+  "start": 14.89,
+  "end": 15.14
+ },
+ {
+  "text": "shut",
+  "start": 15.15,
+  "end": 15.64
+ },
+ {
+  "text": "since",
+  "start": 15.65,
+  "end": 15.98
+ },
+ {
+  "text": "I",
+  "start": 15.99,
+  "end": 16.07
+ },
+ {
+  "text": "found",
+  "start": 16.08,
+  "end": 16.68
+ },
+ {
+  "text": "it.",
+  "start": 16.69,
+  "end": 16.95
+ },
+ {
+  "text": "I'm",
+  "start": 17.96,
+  "end": 18.16
+ },
+ {
+  "text": "not",
+  "start": 18.17,
+  "end": 18.38
+ },
+ {
+  "text": "going",
+  "start": 18.39,
+  "end": 18.71
+ },
+ {
+  "text": "to",
+  "start": 18.72,
+  "end": 18.83
+ },
+ {
+  "text": "touch",
+  "start": 18.84,
+  "end": 19.18
+ },
+ {
+  "text": "it.",
+  "start": 19.19,
+  "end": 19.62
+ },
+ {
+  "text": "I'm",
+  "start": 20.25,
+  "end": 20.47
+ },
+ {
+  "text": "just",
+  "start": 20.48,
+  "end": 20.72
+ },
+ {
+  "text": "going",
+  "start": 20.73,
+  "end": 21.1
+ },
+ {
+  "text": "to",
+  "start": 21.11,
+  "end": 21.2
+ },
+ {
+  "text": "be",
+  "start": 21.21,
+  "end": 21.4
+ },
+ {
+  "text": "here.",
+  "start": 21.41,
+  "end": 22.06
+ },
+ {
+  "text": "...You've",
+  "start": 24.3,
+  "end": 24.45
+ },
+ {
+  "text": "got",
+  "start": 24.46,
+  "end": 24.74
+ },
+ {
+  "text": "somewhere",
+  "start": 24.75,
+  "end": 25.17
+ },
+ {
+  "text": "like",
+  "start": 25.18,
+  "end": 25.49
+ },
+ {
+  "text": "that.",
+  "start": 25.5,
+  "end": 26.12
+ },
+ {
+  "text": "Somewhere",
+  "start": 26.98,
+  "end": 27.38
+ },
+ {
+  "text": "you",
+  "start": 27.39,
+  "end": 27.61
+ },
+ {
+  "text": "go",
+  "start": 27.62,
+  "end": 28.03
+ },
+ {
+  "text": "when",
+  "start": 28.04,
+  "end": 28.23
+ },
+ {
+  "text": "it's",
+  "start": 28.24,
+  "end": 28.5
+ },
+ {
+  "text": "too",
+  "start": 28.51,
+  "end": 28.82
+ },
+ {
+  "text": "much.",
+  "start": 28.83,
+  "end": 29.43
+ },
+ {
+  "text": "You've",
+  "start": 30.63,
+  "end": 30.84
+ },
+ {
+  "text": "probably",
+  "start": 30.85,
+  "end": 31.44
+ },
+ {
+  "text": "sat",
+  "start": 31.45,
+  "end": 31.97
+ },
+ {
+  "text": "in",
+  "start": 31.98,
+  "end": 32.09
+ },
+ {
+  "text": "a",
+  "start": 32.1,
+  "end": 32.19
+ },
+ {
+  "text": "parked",
+  "start": 32.2,
+  "end": 32.65
+ },
+ {
+  "text": "car",
+  "start": 32.66,
+  "end": 33.35
+ },
+ {
+  "text": "outside",
+  "start": 33.36,
+  "end": 33.98
+ },
+ {
+  "text": "your",
+  "start": 33.99,
+  "end": 34.17
+ },
+ {
+  "text": "own",
+  "start": 34.18,
+  "end": 34.36
+ },
+ {
+  "text": "home.",
+  "start": 34.37,
+  "end": 34.81
+ },
+ {
+  "text": "Engine",
+  "start": 36.14,
+  "end": 36.49
+ },
+ {
+  "text": "off.",
+  "start": 36.5,
+  "end": 37.02
+ },
+ {
+  "text": "Ten",
+  "start": 37.88,
+  "end": 38.13
+ },
+ {
+  "text": "minutes.",
+  "start": 38.14,
+  "end": 38.88
+ },
+ {
+  "text": "Not",
+  "start": 39.81,
+  "end": 40.01
+ },
+ {
+  "text": "ready",
+  "start": 40.02,
+  "end": 40.36
+ },
+ {
+  "text": "to",
+  "start": 40.37,
+  "end": 40.46
+ },
+ {
+  "text": "be",
+  "start": 40.47,
+  "end": 40.65
+ },
+ {
+  "text": "a",
+  "start": 40.66,
+  "end": 40.76
+ },
+ {
+  "text": "person",
+  "start": 40.77,
+  "end": 41.29
+ },
+ {
+  "text": "yet.",
+  "start": 41.3,
+  "end": 41.86
+ },
+ {
+  "text": "Nobody",
+  "start": 43.05,
+  "end": 43.6
+ },
+ {
+  "text": "could",
+  "start": 43.61,
+  "end": 43.77
+ },
+ {
+  "text": "have",
+  "start": 43.78,
+  "end": 43.93
+ },
+ {
+  "text": "talked",
+  "start": 43.94,
+  "end": 44.39
+ },
+ {
+  "text": "you",
+  "start": 44.4,
+  "end": 44.56
+ },
+ {
+  "text": "out.",
+  "start": 44.57,
+  "end": 45.1
+ },
+ {
+  "text": "...They",
+  "start": 46.27,
+  "end": 46.44
+ },
+ {
+  "text": "could",
+  "start": 46.45,
+  "end": 46.63
+ },
+ {
+  "text": "only",
+  "start": 46.64,
+  "end": 46.98
+ },
+ {
+  "text": "wait.",
+  "start": 46.99,
+  "end": 47.79
+ },
+ {
+  "text": "...There.",
+  "start": 50.79,
+  "end": 51.5
+ },
+ {
+  "text": "One",
+  "start": 52.19,
+  "end": 52.57
+ },
+ {
+  "text": "horn.",
+  "start": 52.58,
+  "end": 53.29
+ },
+ {
+  "text": "...Two.",
+  "start": 55.43,
+  "end": 56.15
+ },
+ {
+  "text": "...Hello.",
+  "start": 57.39,
+  "end": 58.25
+ },
+ {
+  "text": "...You",
+  "start": 59.47,
+  "end": 59.66
+ },
+ {
+  "text": "went",
+  "start": 59.67,
+  "end": 59.87
+ },
+ {
+  "text": "quiet",
+  "start": 59.88,
+  "end": 60.46
+ },
+ {
+  "text": "too.",
+  "start": 60.47,
+  "end": 61.34
+ }
+]
