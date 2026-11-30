@@ -221,7 +221,47 @@ check CATALOG.md for repeats before pitching (PRODUCE §3 step 1).
 **2026-11-27 (production):** D49–53 made from the approved scripts and scheduled (Nov 28–Dec 2). New engine pieces:
 `engine/hand_outline.py` (the outline on our side of the glass; his palm is pinned to the glass so it keeps its place
 and size while the camera moves), palm keys `spread`/`thumb_fold`, SFX `heart_close`, `window_hook` (D53's cloud).
-Next to make: **D54** (the patch of sun, owner's pick 2026-11-27); D54–55 scripts in `drafts/2026-11-27-scripts-D54-55.md`, waiting for approval.
+(Superseded 2026-11-30: the patch of sun was scrapped.)
+
+**2026-11-30 (owner's direction, from the comments):** the owner read the TikTok comments on D20–48 (147, pulled through
+Porter Metrics, which returns the comment text; Buffer only gives counts) and reset what an episode is for. About 59
+are LOVE (attachment to Nigel: talking to him, playing along, rooting for him) and about 23 FEAR (confused, unsettled,
+"stop"). The philosophy and the ASMR support those two feelings; the philosophy stays central as what makes Nigel
+intriguing. Levers: closeness with the viewer, Nigel in danger, his affection for creatures, arcs where he loses hope,
+and the creepiness kept. Mix: about two LOVE-led episodes to one FEAR-led. Full rules in BIBLE.md, "The viewer and
+Nigel". **The patch of sun (D54–55) and "somewhere else" (D56–60) were scrapped.** New plan, waiting for the owner's
+approval: **the snail (D54–57)** and **the water (D58–60, chapter landing: "Here is just wherever somebody
+answers.")**. D54's script is drafted in `drafts/2026-11-30-script-D54.md`. Voice: a clone of the recent takes,
+"Roboto V2", is to be tested on D54 (model `eleven_v4`); BIBLE and PRODUCE still name Roboto and `eleven_v3` until the
+owner approves the new voice.
+Next to make: **D54** (snail 1/4), once the arcs and its script are approved.
+
+## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
+Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,
+"The viewer and Nigel"). Add a row for every episode from D54. "At stake" is the living thing the viewer is worried
+about or fond of. "Hope" is where Nigel is: steady, shaken, lost, back. Rows marked *planned* are not made yet.
+
+| Day | Lead feeling | Lever | At stake | Hope | The viewer does |
+|---|---|---|---|---|---|
+| 54 *planned* | LOVE | affection for a creature | the snail (will it come out) | steady | gets down low, goes quiet |
+| 55 *planned* | LOVE | affection; closeness | the snail on his hand | steady | holds a finger out, still |
+| 56 *planned* | FEAR | creature in danger | the snail (under his foot?) | shaken | looks at the floor for him |
+| 57 *planned* | LOVE | affection; he is stuck here | the snail leaving | shaken | waves |
+| 58 *planned* | FEAR | Nigel in danger; closeness | Nigel (water at his ankles) | shaken | presses their hands together |
+| 59 *planned* | FEAR for him / LOVE | Nigel loses hope | Nigel (water at his chest) | lost | lies back |
+| 60 *planned* | LOVE | closeness payoff | Nigel (water at his chin) | back | knocks on the screen |
+
+Run D54–60: 4 LOVE-led, 2 FEAR-led, 1 both.
+
+## Viewer comments (LOVE / FEAR)
+Add a row at every engagement review. Comment text comes from Porter Metrics (TikTok connector, action
+`tiktok_insights.comment_list`, one call per video; the plan reaches back 30 days). Sort each comment once: LOVE
+(attached to Nigel: talks to him, plays along, roots for him), FEAR (confused, unsettled, "stop"), idea (reacts to the
+thought), ASMR / calm, other (stickers, one word). The counts are a rough sort, not a measurement.
+
+| Read on | Episodes | Comments | LOVE | FEAR | Idea | ASMR / calm | Notes |
+|---|---|---|---|---|---|---|---|
+| 2026-11-30 | D20–48 (TikTok) | 147 | ~59 | ~23 | ~11 | ~7 | Viewers knock back unprompted (D20, D21, D25, D27, D28, D48) and ask "now what". Most-liked: "am i fucking high" (15, D20), "you keeping gettinf on my fyp and i'm scared every time" (9, D41), "I hope so" (9, D46). Truth-test disputes: D24 (candid photos), D36 (one-room flat), D41 ("it's more if you take smaller steps"). One reply from the account in the whole set (D26). Nobody mentions the accent. |
 
 ## Theme families (owner, 2026-11-22: keep the philosophy fresh)
 An arc keeps ONE theme family for its 2–4 episodes (owner, 2026-11-22); the NEXT arc must be a different family, and

@@ -38,18 +38,75 @@ A sympathetic stick figure in a white room knocks on the glass between him and u
 anyone out there?" Then, for a minute, he thinks out loud **about you**. *Waking Life* drift (consciousness, time,
 perception, plain-spoken 3am philosophy) + a hint of *I'm Poppy* deadpan (flat, sincere, slightly wrong, internet-aware).
 
-**The monologue is the show.** Each episode leaves the viewer with one true, unsettling thought about their own life —
-something they'll still be turning over after the video ends. The room, its props and its strange little events exist
-only to deliver those thoughts. Plot stays thin, slow and in the background. "Faster" means new ideas every day and short
-device-arcs — never more plot.
+**The monologue is still the spine.** Each episode leaves the viewer with one true, unsettling thought about their own
+life — something they'll still be turning over after the video ends. **But what viewers come back for is Nigel (owner,
+2026-11-30; see the next section).** The thought is what makes him intriguing; the room, its props and its strange
+little events deliver the thought *and* give the viewer something to feel about him. Plot stays thin and slow.
+"Faster" means new ideas every day and short device-arcs — never more plot.
 
 One episode = one day; a tally mark on the wall for each. Day 360: he draws a door and walks out. Arc 2 ("Outside").
+
+## The viewer and Nigel — LOVE and FEAR (owner, 2026-11-30; newer than the standard below, and wins where they conflict)
+The owner read the TikTok comments on D20–48 (147 comments, pulled 2026-11-30) and set the direction from them.
+- **LOVE comments:** the viewer is attached to Nigel as a character. They talk to him ("i'm right here nigel I really
+  wish we could talk"), play along ("i knocked back now what"), root for him and check he's all right ("nigel you will
+  see it one day i believe in you", "please stay safe"). About 59 of the 147: the overwhelming response.
+- **FEAR comments:** confused, unsettled, or pushing him away ("am i fucking high", "you keep getting on my fyp and
+  i'm scared every time", "Can you stop"). About 23. Mostly first-time viewers, and they draw the most likes.
+- **The philosophy** (about 11 comments: "This made me cry tonight") **and the ASMR** (about 7) **are supporting
+  devices.** Each one either deepens the warm, empathetic LOVE or sharpens the creepy, unsettling FEAR. **The
+  philosophy stays central:** every episode is still built on one true thought, written line-first as below, because
+  that is what draws intrigue in Nigel as a character. It is no longer "the whole hook".
+
+(The counts are a rough sort made on 2026-11-30; the rest are stickers and one-word reactions.)
+
+**What an episode is for: playing on what the viewer feels about Nigel.** Lean into eliciting emotion and attachment
+wherever the episode allows it. The levers:
+1. **Closeness.** Develop the bond between Nigel and the viewer, episode over episode: he asks them to do something
+   small with him, he shows them something, he is glad they're there.
+2. **Nigel in danger.** Put him at risk so the viewer is worried for him and follows to see what happens next.
+3. **Nigel's affection for other creatures,** like the mouse. Seeing him care for something is what makes him loved.
+4. **Arcs where Nigel loses hope** and becomes a sympathetic character.
+5. **Keep the FEAR.** The intriguing creepiness keeps people on their toes and is what stops the 3 a.m. viewer
+   scrolling. Warmer does not mean safe.
+
+**The mix (owner, 2026-11-30): about two LOVE-led episodes to every FEAR-led one.** Some episodes carry both. Every
+episode has a lead feeling, written on its entry (`· LOVE`, `· FEAR`, or both) and logged in the Ledger's "Lead
+feeling" table. Check the last six rows before planning: if the count has drifted far from 2:1, the next arc corrects it.
+
+**Planning an arc from here on (D54–60 are the model):** every arc entry opens with which levers it pulls and its
+run of lead feelings, and every episode entry ends with a **Feel for Nigel** line: what in this episode makes the
+viewer care for him, worry for him or be unsettled by him. Across any two arcs in a row, all of these happen at least
+once: he is in danger, he is tender with something or someone, he loses hope or gets it back, and the viewer does
+something with him that seems to reach him. The kinds of arc to draw on:
+- **A creature he cares for** (the snail, D54–57): arrival → contact → a scare → it leaves. About one arc in three
+  (was one in five; raised 2026-11-30 to follow lever 3). A new creature each time, and it is in danger at most once
+  in its arc.
+- **Nigel in danger** (the water, D58–60): something in the room turns against him a little more each day, with a
+  visible measure of how bad it is (a level, a distance, a count). Never a person, a monster or an attack: "never
+  horror, gore, jump scares or menace" still holds. It resolves on camera at the arc's end.
+- **A lost-hope day** (D59): at most one per arc, never the arc's last day, and hope comes back within two days.
+  He goes flat and calm, not tearful. The opener is still said; how he says it shows where he is.
+- **A closeness payoff** (D60): something the viewer does seems to reach him. Kept rare so it stays a shock: a knock
+  from our side about every 10 days at most, as before, and never explained in Arc 1.
+
+How this sits with the older rules (a reading made on 2026-11-30; the owner hasn't ruled on these line by line):
+- "Build on what works" says the weakest early episodes (D3, D9, D14) were about Nigel's own situation. Those had no
+  stakes and nothing for the viewer to do or feel. The direction here is Nigel *at stake*, with the viewer in it.
+- The line is still about the viewer's own life (the truth test, the bridge and "reads cold" all stand). What changed
+  is what the scene around the line is for.
+- The cap on loss arcs (one in three) is about loss as the *idea said to the viewer*. An arc where Nigel loses hope is
+  about his state, and can carry any theme family.
+- T already has to carry love or fear (2026-11-27). This extends that from the tension to the whole episode.
+- Still open: whether the account replies to comments in character before Chapter 9 (where "he starts answering your
+  comments" is already planned), and whether Nigel ever answers a specific comment on screen.
 
 ## How an episode is written — the standard (owner, 2026-11-22; this section wins over every menu below)
 The owner reset the show on 2026-11-22: "the action only serves as a vehicle for an unsettling philosophical observation
 about the viewer, about life, about the world. It has to cut deep and leave an impact... deeply unsettling, or deeply
 comforting without being corny or contrived. The philosophy is the whole hook; the action and command only serve as
-hooks to keep the viewer's attention." D43–48 are the bar.
+hooks to keep the viewer's attention." D43–48 are the bar. **Updated 2026-11-30:** the line-first craft below stands,
+but the philosophy is no longer the whole hook; it serves LOVE and FEAR (see the section above).
 1. **The line first.** Before anything else, write the one line a viewer would screenshot or send to someone: true,
    about *them*, and either cutting or quietly comforting. Bar: "Most things get better while you aren't looking.
    That's why it never feels like they are." · "Somewhere, a stranger has made up a face for you. It probably isn't
@@ -105,7 +162,8 @@ morals ("It's sad, but also kind of hopeful"), lines that only make sense if you
   "Hello? Is anyone out there?" No title card; hard cut at the end. **The opener is the only line that ever repeats.**
 - **Look:** flat black-and-white hand-drawn world, line boil, paper grain. Nigel = single-line stick figure, round head,
   three hair strands, two LARGE EQUAL galaxy eyes (the only HD/colour thing on him) with a four-pane window catch-light.
-  Sympathetic, never creepy.
+  Sympathetic to look at; the creepiness (owner, 2026-11-30: keep it) comes from the stare, the stillness and what he
+  says, never from making him look monstrous.
 - **Window:** upper-right, in colour; its sky mirrors his mood and shows weather and night. No lighting tricks on the room.
 - **Presence:** Nigel is the only character in the room, all 360 days — no people, no doubles. Plausible small creatures
   (spider, fly, moth, mouse) can be props. Outside the window: birds, weather, later a far-window figure.
@@ -148,7 +206,8 @@ Each must be **used differently** from one episode to the next.
   closing in (D40–42), the spider catching the moth (D19). A yes/no with nothing to love or fear (will a line close,
   will a hand fit) isn't tension. **It works best when a living thing is at stake (owner, 2026-11-27): Nigel himself,
   or a sympathetic creature in the room (the spider, the mouse).** Not a rotating cast of creatures: a creature arc
-  about one arc in five; in between, the stake is Nigel (his breath, his body, his sleep, his hand, his room). Use the
+  about one arc in three (raised from one in five, 2026-11-30); in between, the stake is
+  Nigel (his breath, his body, his sleep, his hand, his room). Use the
   mechanisms in #4 below. **A creature in
   danger at most once a week.** Tension built from form works as well: Day 16's repeated open, Day 21's refusal to
   blink, Day 22's held silence.
@@ -197,6 +256,12 @@ Compound what has already worked, rather than adding a new kind of thing each da
   on dread days. The first two dread days were positive overall (D16 +0.67, D23 +0.22); the next two were in the normal
   range but below the batch (D35 −0.07, D39 −0.25, the lowest TikTok views of Days 31–40), both quiet, flat-grey and
   slow. Two per chapter stays; give each one a visible yes/no as strong as any other day's (review 2026-11-21).
+- **What the comments say (D20–48, read 2026-11-30):** about 59 of 147 are LOVE (talking to Nigel, playing along,
+  rooting for him) and about 23 are FEAR (confused, unsettled, "stop"); about 11 are about the idea and about 7 about
+  the ASMR. Viewers knock back unprompted and ask "now what" (D20, D21, D25, D27, D28, D48). The most-liked comments
+  are first-timers' FEAR ("am i fucking high", 15 likes, D20). Comments about his situation draw likes too ("Exploring
+  past the wall i know as well", D23; "nigel you will see it one day i believe in you", D36). Nobody mentions the
+  accent. See "The viewer and Nigel".
 - **Body visuals** (threads out of him, extreme eye close-ups, the erase). Used in 3 of the top 6 episodes overall.
 - **Avoid:** episodes about him performing or meta-commentary on being watched with no stakes (D14), and plot-tease
   endings (Days 1–11, the weakest).
@@ -212,6 +277,9 @@ in these rules: they are there to show what the rules mean, not to be imitated. 
 dropped into another episode with the nouns changed, start it again.
 
 ## Every episode (priority order)
+**Before the list (owner, 2026-11-30):** every episode gives the viewer something to feel about Nigel. Name it in the
+entry before scripting: what in this episode makes them care for him or worry for him (LOVE), and what keeps it
+unsettling (FEAR). An episode with a good line and neither is not ready.
 1. **One idea about you,** said a few ways. Never a list of separate thoughts. **It must grow out of the action, with
    a light-bulb tie-in (user, 2026-11-22):** name the bridge (what the prop literally does that the viewer's life also
    does) and have him say it plainly at the turn. D41 missed: a room one step shorter, then friends, with no bridge
@@ -242,7 +310,7 @@ dropped into another episode with the nouns changed, start it again.
     - **one featured close sound** where the prop gives one (a tap, the pencil, paper, a creak, a drip, breath on the
       glass), landing in a quiet beat on its own, never piled up;
     - **personal-attention moments** (counting with you, eyes closed, breathing) only where the entry already has one
-      (D45, D50, D51, D52, D57), not added to others.
+      (D45, D50, D51, D52, D55, D59), not added to others.
     It stays unsettling, never just soothing. No music, no "headphones" in the caption.
 12. **A signature visual every few episodes** (a web spun on camera, threads out of his body, an extreme eye close-up, a
     long walk into the white…) — polished, or left out.
@@ -295,16 +363,17 @@ from Day 34 were rewritten to pass the truth test. Re-check the variation rule i
 - **D48** (made under the hard reset): his breath on our side of the glass; theme, the dead (a one-off, Thanksgiving).
 - **Your body** (D49–52; re-planned 2026-11-22, theme + prop): a hand outline traced on our side of the glass.
 - **Seeing** (D53): the cloud that won't move (made). Raindrops, frost and a bee (a repeat of D19's moth) were dropped.
-- **The patch of sun** (D54–55; owner's pick, 2026-11-27): the warm thing you move your day around. Nigel at stake:
-  the room is cold; the patch slides and shrinks (D54), then climbs the wall and goes (D55, exit).
-- **Somewhere else** (D56–60, chapter landing): a hollow spot in the wall → a draught through the corner seam → light
-  through it at night → he turns his back and it goes out → "Here is just wherever you stopped looking for somewhere else."
+- **The snail** (D54–57; re-planned 2026-11-30, waiting for approval): shut in its shell → on his hand → he can't
+  find it (it's on him) → it leaves through a hairline gap in the corner that he can't fit through.
+- **The water** (D58–60, chapter landing; re-planned 2026-11-30, waiting for approval): water comes in through the
+  same gap → he gives up and floats → the viewer knocks back and it goes down → "Here is just wherever somebody
+  answers." (The patch of sun and "somewhere else" were scrapped, owner 2026-11-30.)
 Every episode from D37 belongs to an arc; there are no stand-alone episodes.
 
 Dread days: D35 (made before the arc rules; stand-alone), D39 (closes the mouse arc).
 Reaches through the glass: D27, D29, D34 (dare), D41 (he saw your lips move), D42 (test), D45 (tag held to the
-glass), D48 (his breath on our side), D49–52 (the hand outline on our side), D54 (pick a raindrop), D56 (knock on
-your wall).
+glass), D48 (his breath on our side), D49–52 (the hand outline on our side), D55 (the snail's horn on the glass at your
+finger), D60 (knocks from our side, the first since D20).
 
 - **26 · Gone** — *You never see things arrive or leave. You just notice, one morning, that they've been gone a
   while.* The spider is gone; the web is empty and torn, the bundles with it. He searches the corner (tension: where?);
@@ -483,66 +552,102 @@ line, its bridge and the sense test, and the owner's approval before voicing. Th
   **C (draft):** "Shh. Put your hand on your chest." · **T (fear):** the heartbeat slows; will it stop? It settles, and the
   outline fades with it (exit).
 
-### Arc: seeing (D53–55) — theme: *what you stop seeing*
+### Arc: seeing (D53) — theme: *what you stop seeing*
 - **53 · `overlooking` Stuck cloud** (made; owner-approved script, 2026-11-27) — *Someone has been in the same place in
   your life so long you stopped seeing them.* A cloud stays while the others pass; it goes the second he looks at us.
 
-### Arc: the patch of sun (D54–55) — theme: *the warm thing you move your day around* (owner's pick, 2026-11-27)
-Nigel at stake: the room is cold and a patch of sunlight from the window is the only warm part. Black and white: the
-patch is paper-bright with soft hatched edges. Scripts: `drafts/2026-11-27-scripts-D54-55.md` (for approval).
-- **54 · `orbiting` The warm part** — *You never decided to follow the warm thing. You just end up wherever it is.*
-  The patch slides and shrinks; he shuffles after it; he curls up and fits, just. **C:** "Come here. Sit in it with
-  me." · **T (love + fear):** will he still fit in it? · **R:** one scene (their side of the bed, still warm) ·
-  **Ending:** admission ("I didn't decide that either.")
-- **55 · `homing` Where it comes back (exit)** — *I can't keep it. I just know where it comes back.* The patch climbs
-  the wall past his reach and goes; he sits on the spot where it arrives each morning. **C:** "Stand up with me. Quick.
-  It's going." · **T:** will he keep up with it? No · **R:** the turn (the sound of their key) · **Ending:** admission
+### Arc: the snail (D54–57, 4 episodes) — theme: *looking after something small* (re-planned 2026-11-30 under "The viewer and Nigel"; waiting for the owner's approval)
+The sunlight arc was scrapped (owner, 2026-11-30). This arc is the LOVE lever: Nigel is tender with a small creature,
+and the viewer is asked to be gentle alongside him. A snail has come in after a night of rain. Drawn simply: a spiral
+shell, a soft body, two horns, a thin trail behind it. It is new to the show (bird D11–15, spider D17–26, mouse
+D36–39). It arrives D54 and leaves on camera D57, through a hairline gap where two walls meet. Lead feelings:
+LOVE, LOVE, FEAR, LOVE. The snail is in danger once (D56).
 
-### Arc: somewhere else (D56–60, 5 episodes, the chapter landing) — "here" is wherever you stopped looking
-The chapter asks *what is "here"?* and lands on "Here is just wherever you stopped looking for somewhere else." This
-arc earns that line. Over five days (one day each, as always) Nigel finds a sign that there might be somewhere else
-beyond his room, gets closer to it, and chooses not to look. Rises: a suspicion (a hollow spot in the wall) → evidence
-(a draught) → temptation (light through the seam) → the choice (he turns his back and it goes) → the landing. The
-"somewhere else" is never a door or an opening (Day 360's door must stay the only one): it's a hairline seam where two
-walls meet, and it closes for good on D59.
+- **54 · `coaxing` Shut (SNAIL 1/4, arrival) · LOVE** — *You've sat in a parked car outside your own home because you
+  weren't ready to be a person yet.* Morning after rain, the window still wet. A snail on the floor, shut in its
+  shell; "It wasn't here yesterday." He lies on his stomach with his chin on the floor, level with it, and waits
+  without touching it. **Bridge:** it won't come out for anything he does; he can only be there until it's ready → the
+  place you go when it's too much, and nobody can talk you out of it. One horn comes out, then the other, on the last
+  lines; he whispers "Hello." to it.
+  **C:** "Get down low. Down here with me." · **T (love):** will it come out while he waits? It does, at the end.
+  **R:** one scene (the parked car, engine off, ten minutes) · **Ending:** caught ("You went quiet too.")
+  **Feel for Nigel:** his patience and his whisper; he has company for the first time since the mouse.
+- **55 · `holding` On my hand (SNAIL 2/4, contact) · LOVE** — *The most important you've ever been was to someone
+  asleep on your arm.* Afternoon. The snail is crossing his open palm; he holds dead still and likes it ("It's cold.
+  And wet. I like it."). He brings his fingertip up to the glass so we can see it close. **Bridge:** it weighs
+  nothing and he can't move or think about anything else → someone fell asleep on you, your arm went dead, and you
+  stayed. The snail stretches from his fingertip and its horn touches the glass, on the spot where the viewer's
+  finger is.
+  **C:** "Hold your finger out. Like mine. Keep it still." · **T (love):** will it cross to the glass, to your
+  finger? Its horn touches on the last line.
+  **R:** the test (real silence while you both hold still) · **Ending:** admission ("I can't feel my arm. ...I don't
+  mind.")
+  **Feel for Nigel:** closeness; his finger, the snail and the viewer's finger meet at the glass.
+- **56 · `tiptoeing` Where is it (SNAIL 3/4) · FEAR** — *You've been gentler with strangers than with whoever is
+  closest to you. Probably today.* Night. He is frozen mid-step, one foot off the floor, eyes wide on us, whispering:
+  he can't see the snail and daren't put his foot down. We can see what he can't: its thin trail runs up his leg and
+  his back. **Bridge:** he is so careful about the floor that he never checks himself; it's on him the whole time →
+  you watch your step with people you barely know and not with the ones closest to you. He lowers his foot, slowly:
+  nothing. Relief. Two horns rise over the top of his head on the last line; he doesn't know.
+  **C:** "Don't move. Look at the floor for me." · **T (fear, the creature at stake):** where is it, and will his
+  foot come down on it? It doesn't; the viewer sees where it really is.
+  **R:** the swap (he asks you to look, because he can't look down) · **Ending:** flat fact
+  **Feel for Nigel:** the frozen stare is the creepy part; his fear of hurting it is the tender part. Viewers can tell
+  him where it is.
+- **57 · `waving` Snail-sized (SNAIL 4/4, the snail leaves) · LOVE** — *Someone let you help them when they didn't
+  need it. That was them being kind to you.* Day, bright. The snail is climbing the wall toward the corner where two
+  walls meet; there is a hairline gap there. He gives it a lift on his fingertip, though it was getting there on its
+  own, and says so. It stops at the gap, its horns turn back toward him, and it goes through. Gone, on camera. He puts
+  his fingertip to the gap: a draught. His finger doesn't fit. "It's snail-sized."
+  **C:** "Wave. Go on. It's leaving." · **T (love):** will it look back before it goes? It does.
+  **R:** the turn (he only talks about the snail; the last lines are about who lets you help) · **Ending:** question
+  ("Who's letting you help them? ...Right now.")
+  **Feel for Nigel:** he helps it leave to somewhere he can't follow. The viewer learns there is a way out, and it is
+  too small for him.
 
-- **56 · Hollow (SOMEWHERE ELSE 1/5)** — *You've wondered, at least once, what your life would be like somewhere
-  else.* Day. He's knocking his way along the wall, ear pressed to it after every knock; each knock sounds the same,
-  solid and dull. He says what he's doing: "If there's another room, one of these will sound hollow." The viewer
-  listens with him, knock by knock. Most people have pictured the other life: the city they nearly moved to, the
-  house on the other street. At the corner where the two walls meet, the last knock sounds hollow. He stops dead.
-  "You listened for it too."
-  **C:** "Knock on the wall next to you." · **T:** will one knock sound different? Knock after knock is solid; the last one, in the corner, is hollow.
-  **R:** the test (knock on your own wall) · **Ending:** caught
-- **57 · Draught (SOMEWHERE ELSE 2/5)** — *There's a version of your life you didn't take, and some days you can feel
-  it.* Day. He moves his face slowly along the corner seam, and his three hair strands start to lift: air is coming
-  through. He says so ("Something's blowing in"), and the viewer watches the hair to see where it's strongest. He only
-  talks about the draught (where it comes from, that it's cold, that it smells of outside), and the last lines make it
-  about you: the life you nearly had is like that, a cold thread you only notice when you stand in the right place. At
-  the seam his hair streams sideways. "Which one did you just think of? ...You didn't even have to look for it."
-  **C:** "Hold still. Feel that?" · **T:** where is the air coming from? His hair lifts more and more as he nears the corner seam; strongest right at it.
-  **R:** the turn (he only talks about the draught; it lands on you at the end) · **Ending:** question
-- **58 · Light (SOMEWHERE ELSE 3/5)** — *The life you didn't choose looks brightest late at night.* Night, the room dark
-  but for the window. A hairline of warm light shows along the corner seam. He crawls toward it, saying he's going to
-  put his eye to it and look; the viewer watches him get closer, shot by shot, his eye almost touching it. One scene:
-  late at night, looking up the person you didn't call back, or the place you didn't move to. A hair's width from the
-  seam, he stops and pulls back. "I didn't look. I don't know why."
-  **C:** "Don't look away. Watch me do it." · **T:** will he look through? He gets his eye a hair's width away and stops.
-  **R:** one scene (looking up the life you didn't take, late at night) · **Ending:** admission
-- **59 · Back to it (SOMEWHERE ELSE 4/5, the choice; the seam's exit)** — *One day you stop checking whether there's
-  somewhere better. You won't notice which day.* Morning. The thin light is still in the seam. He sits down with his
-  back against the corner, covering it: "If I turn round, I'll look." The viewer watches the line of light on the wall
-  beside his shoulder fade, little by little, while he talks to us and doesn't turn. You'll stop looking too; most
-  people do, and it won't feel like a decision. The light goes out on the last line, and he notices without turning.
-  "Somebody stopped looking for somewhere else today. They won't remember doing it."
-  **C:** "Sit with me. Back to the wall." · **T:** will he turn round before the light goes? He doesn't; it goes out.
-  **R:** the swap (he asks you to look at the corner for him, because he won't) · **Ending:** flat fact
-- **60 · Stopped looking (SOMEWHERE ELSE 5/5, CHAPTER END)** — *Home is wherever you stopped looking for somewhere
-  else.* Morning. Everything that arrived this chapter has gone, and the seam is just a corner again; the room is as
-  empty as the first day. He looks around it as if for the first time. → "Here is just wherever you stopped looking
-  for somewhere else."
-  **C:** "Look around your room. Slowly." · **T:** as he looks, the camera pulls back on a room that is emptier with every shot; at the end only the tally is left.
-  **R:** caught (look around your room, slowly) · **Ending:** aphorism (the chapter landing; the one allowed in this stretch)
+### Arc: the water (D58–60, 3 episodes, the chapter landing) — theme: *the thing you won't ask for help with* (re-planned 2026-11-30; waiting for the owner's approval)
+This replaces "somewhere else". It carries the other three levers: Nigel in danger, Nigel losing hope, and the
+closeness between him and the viewer. Rain, and water coming in through the same hairline gap in the corner. It rises
+a little every day in a room with no door. Drawn as one wavering line across the room with Nigel below it from the
+ankles, then the waist, then the chin. It drains away on camera at the end of D60. Lead feelings: FEAR, both, LOVE.
+The gap stays a hairline and is never a door or an opening (Day 360's door must stay the only one). The chapter asks
+*what is "here"?* and now lands on: **"Here is just wherever somebody answers."**
+
+- **58 · `seeping` Ankles (WATER 1/3) · FEAR** — *You've been holding something shut on your own for so long you
+  forgot you could ask someone to hold it with you.* Evening, rain hard on the window. Water is running down the
+  corner where the walls meet and the floor is already under it, up to his ankles. He has both palms pressed over the
+  gap; it runs out round his fingers. **Bridge:** he presses, it still comes in, and he asks us to press with him →
+  the thing you haven't said, and the effort of keeping it in. He lifts his hands to check: it comes faster. By the
+  end it's at his shins and he puts his hands back.
+  **C:** "Press your hands together. Hard. Don't let go." · **T (fear, Nigel at stake):** will it stop if he holds
+  it? No; it's higher at the end.
+  **R:** caught ("Your jaw's shut tight. Check.") · **Ending:** admission ("My arms are tired. ...I'm not taking them
+  off.")
+  **Feel for Nigel:** he is in real trouble for the first time, and he asks the viewer for help.
+- **59 · `floating` Lying back (WATER 2/3, he loses hope) · FEAR for him, LOVE from the viewer** — *The day you gave
+  up on something, it felt like rest.* Grey day, rain. The water is at his chest. He has stopped pressing; he isn't
+  even at the corner. He lies back and floats, arms out, looking up, flat and calm, and that calm is the unsettling
+  part. The lowest tally marks on the left wall are under water; another goes under in each silence. **Bridge:** it
+  holds him up the moment he stops fighting it → the thing you stopped trying for didn't feel like losing, it felt
+  like lying back. The water stops just under today's mark.
+  **C:** "Lie back. Let your arms go." · **T (fear, Nigel at stake):** the water is climbing the tally; will today's
+  mark go under? It stops just below it.
+  **R:** the question ("What did you stop trying for?", real silence, never answered) · **Ending:** flip ("Okay. You
+  can sit up. ...I'm going to stay like this a bit.")
+  **Feel for Nigel:** this is the lost-hope day. The viewer should want to tell him to get up. No lift except that
+  the water stops.
+- **60 · `surfacing` Knock (WATER 3/3, CHAPTER END; the water leaves) · LOVE** — *Somebody would answer if you
+  knocked. You just haven't knocked in a while.* Night, the rain easing. The water is at his chin. He is right at the
+  glass, face filling the frame, on tiptoe. His opening knock is slow and heavy under water. He doesn't ask to be
+  saved; he asks the viewer to knock. Real silence. Then two knocks come from OUR side of the glass (the first since
+  D20). He goes still, lays his palm flat on the glass, and the water line starts to drop: past his chin, his
+  shoulders, his chest, to a wet bare floor by the last line. Never explained.
+  **C:** "Knock. On your screen. Now." · **T (fear, then love):** will anyone answer before the water reaches his
+  mouth? Someone does; it goes down.
+  **R:** the test (the viewer knocks; he waits through it) · **Ending:** aphorism (the chapter landing; the one
+  allowed in this stretch): "Here is just wherever somebody answers."
+  **Feel for Nigel:** the closeness payoff. Viewers have been knocking in the comments for weeks ("I want to knock
+  back let me knock back", D48); this is the day it reaches him.
 
 ## Chapters 3–12 — territories and seed ideas
 Each gets a full idea bank about two weeks before we reach it, laid out as **arcs = one theme + one prop, 2–4
@@ -551,6 +656,11 @@ first, then its bridge, then the prop's step; C and T come last and must pass th
 from arc to arc; loss / letting go / last times at most one arc in three. Each dread seed below must sit inside an arc.
 Props the seeds describe as staying (the far figure, the plant, the pencil) come in arcs too. Seeds are starting
 points, not a schedule. Keep the eye-colour milestones and Day 360. The owner approves each bank before scripting.
+**From 2026-11-30, every bank is planned to "The viewer and Nigel":** each arc says which levers it pulls and its run
+of lead feelings (about two LOVE to one FEAR across the bank), and each entry carries a **Feel for Nigel** line. The
+seeds below were written before that direction: keep a seed's idea if it is still good, and build the scene so Nigel
+is at stake in it. Before scripting a chapter, mark for each arc where he is in danger, where he is tender with a
+creature, where he loses hope or gets it back, and where the viewer reaches him.
 
 **Ch 3 — Days (D61–90) · What is a life made of?** Routine, repetition, time, habit, Sisyphus. Props: a morning ritual,
 a tagged cup (rain fills it), the tally itself. Seeds: *your life is mostly Tuesdays* · *you'll forget almost every day
