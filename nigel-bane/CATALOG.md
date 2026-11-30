@@ -700,5 +700,5 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **dread:** no. Lead feeling: LOVE. Feel for Nigel: his patience and his whisper; he has company again.
 - **hook:** "...Hello. ...You went quiet too." *Caught.*
 - **four elements:** C "Get down low. Down here with me." · R one scene · E tender, patient · T will it come out?
-- **cover:** not chosen yet (render in progress, 2026-11-30).
+- **cover:** 25.0 s (on his stomach, chin on the floor, beside the shut snail).
 - **script:** Hello? Is anyone out there? Get down low. Down here with me. ...There's a snail. It wasn't here yesterday. It's shut. It's been shut since I found it. I'm not going to touch it. I'm just going to be here. ...You've got somewhere like that. Somewhere you go when it's too much. You've probably sat in a parked car outside your own home. Engine off. Ten minutes. Not ready to be a person yet. Nobody could have talked you out. ...They could only wait. ...There. One horn. ...Two. ...Hello. ...You went quiet too.
