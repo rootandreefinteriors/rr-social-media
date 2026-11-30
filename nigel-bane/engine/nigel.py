@@ -1361,6 +1361,61 @@ def draw_mouse(cr, x, y, t, face=1, scale=1.0, alpha=1.0, run=0.0, rear=0.0, sni
     cr.restore()
     cr.restore()
 
+def draw_snail(cr, x, y, t, face=1, scale=1.0, alpha=1.0, out=1.0, horn_a=1.0, horn_b=1.0, crawl=0.0, ang=0.0, sid=120):
+    """A small line-drawn snail on a surface at (x, y), facing right (face=1) or left (-1). Snail arc, D54-57.
+    out 0..1 = how far it has come out of its shell (0 = shut: only the shell, resting on its opening);
+    horn_a / horn_b 0..1 = each eye-stalk's length (they come out one at a time on D54);
+    crawl 0..1 = the ripple along its foot while it moves; ang = rotation of the surface (pi/2 down a wall...)."""
+    if alpha < 0.01:
+        return
+    cr.save(); cr.translate(x, y); cr.rotate(ang); cr.scale(face * scale, scale)
+    o = smooth(max(0.0, min(1.0, out)))
+    R = 17.0
+    if o > 0.02:                                   # the foot and the head
+        rp = math.sin(t * 5.0) * 1.2 * crawl
+        head = 14 + 22 * o
+        foot = [(-10 - 16 * o, 0), (-6 - 12 * o, -4 - rp * 0.5), (2, -6.5 + rp), (head - 12, -7.5 - rp * 0.6),
+                (head - 4, -10 - 2 * o), (head + 2, -7), (head + 3, -3), (head - 2, 0), (-10 - 16 * o, 0)]
+        path(cr, sketch_pts(foot, amp=0.5, sid=sid + 1, step=5))
+        cr.set_source_rgba(*PAPER, alpha); cr.fill_preserve()
+        stroke_ink(cr, 2.0, alpha=0.95 * alpha)
+        for k, (h, lean) in enumerate(((horn_a, 0.25), (horn_b, 0.62))):     # eye-stalks, each with a dot on its tip
+            h = smooth(max(0.0, min(1.0, h))) * o
+            if h < 0.03:
+                continue
+            sway = math.sin(t * 2.3 + k * 1.9) * 0.10
+            bx, by = head - 3 - 5 * k, -9.0
+            tx, ty = bx + math.sin(lean + sway) * 15 * h, by - math.cos(lean + sway) * 15 * h
+            cr.move_to(bx, by); cr.curve_to(bx + 1, by - 6 * h, tx - 1, ty + 5 * h, tx, ty)
+            stroke_ink(cr, 1.5, alpha=0.95 * alpha)
+            cr.arc(tx, ty, 1.9, 0, 2 * math.pi); cr.set_source_rgba(*INK, alpha); cr.fill()
+        for k in (0, 1):                           # the two short feelers
+            h = smooth(min(horn_a, horn_b)) * o
+            if h > 0.5:
+                cr.move_to(head + 1 - 3 * k, -4); cr.line_to(head + 5 - 2 * k, -1.5 + k)
+        stroke_ink(cr, 1.1, alpha=0.8 * alpha)
+    cr.save()                                      # the shell: rests on its opening when shut, rides the back when out
+    cr.translate(-3 - 3 * o, -R * (0.86 + 0.32 * o)); cr.rotate(-0.30 * (1 - o) + 0.08 * math.sin(t * 5.0) * crawl)
+    path(cr, circle_pts(0, 0, R, sid=sid, n=40, amp=0.02))
+    cr.set_source_rgba(*PAPER, alpha); cr.fill_preserve()
+    stroke_ink(cr, 2.4, alpha=0.97 * alpha)
+    sp = []
+    for i in range(46):                            # the spiral
+        u = i / 45
+        a = 0.9 + u * 2.35 * 2 * math.pi
+        r = R * (0.93 - 0.86 * u)
+        sp.append((r * math.cos(a) + wob(sid + 5, i) * 0.25, r * math.sin(a) + wob(sid + 9, i) * 0.25))
+    path(cr, sp); stroke_ink(cr, 1.7, alpha=0.9 * alpha)
+    cr.restore()
+    cr.restore()
+
+def draw_trail(cr, pts, alpha=1.0, sid=140):
+    """the snail's trail: a thin, faint, slightly broken line along pts (world coords)"""
+    if alpha < 0.01 or len(pts) < 2:
+        return
+    path(cr, sketch_pts(pts, amp=0.5, sid=sid, step=9))
+    cr.set_dash([13, 5, 3, 6]); stroke_ink(cr, 1.5, alpha=0.30 * alpha); cr.set_dash([])
+
 def draw_chair(cr, x, scale=1.0, alpha=1.0, tag=True, tag_swing=0.0, sid=30):
     """A plain wooden chair seen three-quarter on, standing on the floor at x (centre of the seat). Its back is on
     the left. A paper tag ("for nigel") hangs off the back post on a string when tag=True."""
