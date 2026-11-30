@@ -92,7 +92,7 @@ cam_track = Track([                                          # ONE continuous sh
     (t_they - 0.2, (860, 1385, 2.3), 2.8),                   # back to the shell for the long wait
     (t_there - 0.2, (872, 1378, 2.75), 5.0),                 # in as it comes out: one horn, two
     (t_hello2 - 0.6, (715, 1300, 1.55), 2.6),                # out to both of them: "...Hello."
-    (t_you3 - 0.3, (640, 1280, 1.75), 2.4),                  # to him: "You went quiet too."
+    (t_you3 - 0.3, (692, 1285, 1.6), 2.4),                   # to him: "You went quiet too."
 ])
 follow_track = Track([(0, 0.0, 0)])
 
