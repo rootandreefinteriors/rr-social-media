@@ -79,9 +79,9 @@ run of lead feelings, and every episode entry ends with a **Feel for Nigel** lin
 viewer care for him, worry for him or be unsettled by him. Across any two arcs in a row, all of these happen at least
 once: he is in danger, he is tender with something or someone, he loses hope or gets it back, and the viewer does
 something with him that seems to reach him. The kinds of arc to draw on:
-- **A creature he cares for** (the snail, D54–57): arrival → contact → a scare → it leaves. About one arc in three
-  (was one in five; raised 2026-11-30 to follow lever 3). A new creature each time, and it is in danger at most once
-  in its arc.
+- **A creature he cares for** (the snail, D54–57): arrival → contact → a scare → it leaves. About one arc in five
+  (owner, 2026-11-30: more often gets old fast). A new creature each time, and it is in danger at most once in its
+  arc. Between creature arcs, his tenderness goes to objects and to the viewer.
 - **Nigel in danger** (the water, D58–60): something in the room turns against him a little more each day, with a
   visible measure of how bad it is (a level, a distance, a count). Never a person, a monster or an attack: "never
   horror, gore, jump scares or menace" still holds. It resolves on camera at the arc's end.
@@ -206,7 +206,7 @@ Each must be **used differently** from one episode to the next.
   closing in (D40–42), the spider catching the moth (D19). A yes/no with nothing to love or fear (will a line close,
   will a hand fit) isn't tension. **It works best when a living thing is at stake (owner, 2026-11-27): Nigel himself,
   or a sympathetic creature in the room (the spider, the mouse).** Not a rotating cast of creatures: a creature arc
-  about one arc in three (raised from one in five, 2026-11-30); in between, the stake is
+  about one arc in five (confirmed by the owner, 2026-11-30); in between, the stake is
   Nigel (his breath, his body, his sleep, his hand, his room). Use the
   mechanisms in #4 below. **A creature in
   danger at most once a week.** Tension built from form works as well: Day 16's repeated open, Day 21's refusal to
