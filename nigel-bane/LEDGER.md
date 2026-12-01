@@ -240,7 +240,7 @@ sounded American like the voice's own preview; `eleven_v4` ran twice as fast (36
 tag before every section came out far too strong; a single "very slight Irish accent" tag wasn't close. A single
 `[very slight Scottish accent]` tag at the very start on v3 was "close" and is D54's take. **ElevenLabs credits: about
 8,000 left until 2026-12-10 (owner, 2026-11-30). One take per episode, no test takes, and ask before any spend.**
-**2026-11-30 (production):** arcs and D54's script approved by the owner; D54 made (voice: take 2, see above; word timings by local forced alignment, no credits). Not scheduled yet: waiting for the owner to see it; `day054.mp4` is on the session branch `ccr-ac4a3490-jjejrl`, not on `main`.
+**2026-11-30 (production):** arcs and D54's script approved by the owner; D54 made (voice: take 2, see above; word timings by local forced alignment, no credits). The owner approved it; pushed to `main` and scheduled for Thu Dec 3, 9 PM ET (TikTok and Instagram; IDs in POSTING.md).
 Next to make: **D55** (snail 2/4); write its script and send it for approval.
 
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
