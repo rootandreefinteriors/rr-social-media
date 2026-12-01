@@ -71,6 +71,7 @@ Views come from the engagement reviews. The user tracks followers in TikTok's ap
 | 2026-11-11 | 16,006 (all-time; the show is 32 days old) | ~890 |
 | 2026-11-21 | ~22,800 (24,627 all-time minus 1,804 at the Oct 23 snapshot; plus ~10,600 from five non-Nigel "Gary vs Larry" posts on the same TikTok, Nov 13–17) | ~820 |
 | 2026-11-26 | ~25,300 (28,019 all-time minus 2,723 at the Oct 26 snapshot; the Gary vs Larry posts now have 11,632 and are left out) | ~700 |
+| 2026-12-01 | ~26,500 (33,950 all-time minus 7,405 at the Nov 1 snapshot; Gary vs Larry left out) | ~1,150 |
 
 ## Four elements (C / R / E / T)
 Check this before scripting. Within any 3 days, don't repeat the command's wording, the area of life R lands on, the
@@ -243,6 +244,13 @@ tag before every section came out far too strong; a single "very slight Irish ac
 **2026-11-30 (production):** arcs and D54's script approved by the owner; D54 made (voice: take 2, see above; word timings by local forced alignment, no credits). The owner approved it; pushed to `main` and scheduled for Thu Dec 3, 9 PM ET (TikTok and Instagram; IDs in POSTING.md).
 Next to make: **D55** (snail 2/4); write its script and send it for approval.
 
+**2026-12-01 (cloud review, Days 46–50):** no under-performers; D48 (fog on our side, Nigel holding his breath) leads
+at +0.88; every new episode drew 900–1,000 TikTok views. BIBLE: "Reaching through the glass" now says it's strongest
+with Nigel himself at stake on our side; hard-reset verdict updated (small improvement); D58's command re-varied to
+"Lift your feet up. Off the floor." (five of D49–58 asked for the viewer's hand). Variation flags to avoid next:
+flat-fact endings and "the turn" close together; "while he isn't looking" (D51, D53). **Chapter 3's idea bank (D61 on,
+airs Dec 10) isn't written yet.**
+
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,
 "The viewer and Nigel"). Add a row for every episode from D54. "At stake" is the living thing the viewer is worried
@@ -254,7 +262,7 @@ about or fond of. "Hope" is where Nigel is: steady, shaken, lost, back. Rows mar
 | 55 *planned* | LOVE | affection; closeness | the snail on his hand | steady | holds a finger out, still |
 | 56 *planned* | FEAR | creature in danger | the snail (under his foot?) | shaken | looks at the floor for him |
 | 57 *planned* | LOVE | affection; he is stuck here | the snail leaving | shaken | waves |
-| 58 *planned* | FEAR | Nigel in danger; closeness | Nigel (water at his ankles) | shaken | presses their hands together |
+| 58 *planned* | FEAR | Nigel in danger; closeness | Nigel (water at his ankles) | shaken | lifts their feet off the floor |
 | 59 *planned* | FEAR for him / LOVE | Nigel loses hope | Nigel (water at his chest) | lost | lies back |
 | 60 *planned* | LOVE | closeness payoff | Nigel (water at his chin) | back | knocks on the screen |
 

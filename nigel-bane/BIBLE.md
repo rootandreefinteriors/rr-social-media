@@ -18,11 +18,11 @@ confirm them in TikTok Studio → Creator Rewards before relying on them:
 - **AI label: never (user's decision, 2026-11-05, final).** Posts go out with the AI label off. Don't raise it
   again, and don't recommend turning it on.
 
-**Where we are (2026-11-26):**
-- TikTok: about 28,000 views in total for the show, about 25,300 of them in the last 30 days, gaining about 700 a day
-  (almost all of it from the newest three or four episodes; older ones stop growing after about a week).
+**Where we are (2026-12-01):**
+- TikTok: about 34,000 views in total for the show, about 26,500 of them in the last 30 days, gaining about 1,150 a
+  day (up from ~700; every one of D46–50 drew 900–1,000 views, the most even run so far).
 - Followers: the user tracks them in TikTok's app. Don't ask for them.
-- Needed: about 3,300 TikTok views a day, so roughly four to five times the current rate.
+- Needed: about 3,300 TikTok views a day, so roughly three times the current rate.
 - Followers come from viewers wanting the next episode. That is why prop arcs and recurring beats matter (see "Build on
   what works").
 
@@ -240,6 +240,9 @@ Compound what has already worked, rather than adding a new kind of thing each da
   on our side of the glass (crack, tape, breath, a handprint), and dares or tests for the viewer. **Aim for one about
   every 3–4 days.** Keep actual knocks from our side rarer, about every 10 days, so they stay a shock. D24
   "Reflection" (him sensing the face you're making right now) is second overall, with no knock at all.
+  **Strongest when Nigel himself is at stake on our side (review 2026-12-01):** D48 (he holds his breath until his
+  fog clears from our screen; +0.88, best of D46–50, most Instagram views, saves and comments) and D49 (he needs your
+  hand to stay till the line closes, "Please"; top TikTok views and shares of the batch). Low–medium confidence.
 - **Catch the viewer in the act (review 2026-11-06).** A line about what the viewer is doing *right now*, while
   watching: "the face you're making right now, watching this" (D24), "Try to stop watching me" (D18), "it was you"
   (D20), "most people only ever see the word for you" (D12). These four have the highest shares/saves of the show and
@@ -250,8 +253,11 @@ Compound what has already worked, rather than adding a new kind of thing each da
   own walls; +0.41, most TikTok shares of the batch) (review 2026-11-26). **Up to two a week, only where the scene
   gives one naturally** (the command stays plain; never a dare bolted on). Keep the answer on camera.
 - **The hard reset (D43 on; review 2026-11-26):** D43–45 average +0.29 overall, about level with D36–40 (+0.33);
-  TikTok likes per view are up, watch % a little down. No measurable change yet either way; judge again with D46–48.
-  Avoid two "turn" episodes in a row and loss themes a few days apart: D44 (both) was the batch low.
+  TikTok likes per view are up, watch % a little down. **Judged again 2026-12-01 with D46–50:** D43–50 average +0.38
+  overall / +0.32 TikTok against +0.29 / +0.16 for D36–42 (fresh numbers); TikTok likes per view 9.2% against 8.5%.
+  A small improvement, mostly on TikTok (low–medium confidence). Avoid two "turn" episodes in a row. (D44's dip was
+  first put down to loss themes close together; D47–48 were loss back to back and D48 was the batch best, so the
+  theme likely wasn't it. The one-arc-in-three cap on loss stays as a craft rule.)
 - **Tension from form:** D16's repeated open was an over-performer and got the most comments of any dread day. Use it
   on dread days. The first two dread days were positive overall (D16 +0.67, D23 +0.22); the next two were in the normal
   range but below the batch (D35 −0.07, D39 −0.25, the lowest TikTok views of Days 31–40), both quiet, flat-grey and
@@ -619,7 +625,8 @@ The gap stays a hairline and is never a door or an opening (Day 360's door must 
   gap; it runs out round his fingers. **Bridge:** he presses, it still comes in, and he asks us to press with him →
   the thing you haven't said, and the effort of keeping it in. He lifts his hands to check: it comes faster. By the
   end it's at his shins and he puts his hands back.
-  **C:** "Press your hands together. Hard. Don't let go." · **T (fear, Nigel at stake):** will it stop if he holds
+  **C:** "Lift your feet up. Off the floor." (re-varied by the 2026-12-01 review: five of D49–58 asked for the
+  viewer's hand; was "Press your hands together. Hard. Don't let go.") · **T (fear, Nigel at stake):** will it stop if he holds
   it? No; it's higher at the end.
   **R:** caught ("Your jaw's shut tight. Check.") · **Ending:** admission ("My arms are tired. ...I'm not taking them
   off.")
