@@ -251,6 +251,11 @@ with Nigel himself at stake on our side; hard-reset verdict updated (small impro
 flat-fact endings and "the turn" close together; "while he isn't looking" (D51, D53). **Chapter 3's idea bank (D61 on,
 airs Dec 10) isn't written yet.**
 
+**2026-12-01 (cloud run, production):** Buffer is covered through D54 (Thu Dec 3). D55–58 (Dec 4–7) are written and
+waiting for the owner's approval in `drafts/2026-12-01-scripts-D55-58.md`; nothing voiced, made or scheduled (every
+script needs approval before voicing, and credits are ask-before-spend). Next to make: **D55**, from that file once
+approved.
+
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,
 "The viewer and Nigel"). Add a row for every episode from D54. "At stake" is the living thing the viewer is worried
