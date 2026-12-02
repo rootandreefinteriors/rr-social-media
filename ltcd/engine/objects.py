@@ -2073,6 +2073,7 @@ CAT_COLS = dict(
     white=((0.98, 0.97, 0.95), (0.40, 0.70, 0.95)),
     cream=((0.95, 0.86, 0.66), (0.55, 0.78, 0.35)),
     brown=((0.60, 0.44, 0.30), (0.95, 0.78, 0.22)),
+    alien=((0.62, 0.86, 0.50), (0.78, 0.50, 0.96)),          # day 41: the Mars alien kitty (TATER)
 )
 CAT_KINDS = ("orange", "grey", "black", "white", "cream", "brown")
 PINK = (0.96, 0.62, 0.66)
@@ -2189,6 +2190,42 @@ def draw_cat(cr, x, yb, s=1.0, t=0.0, kind="sit", col="orange", face=1, look=(0.
         cr.restore()
     if alpha < 0.999: cr.pop_group_to_source(); cr.paint_with_alpha(alpha)
     cr.restore()
+
+def cat_head_c(x, yb, s=1.0, kind="sit", face=1):
+    """(hx, hy, r) of draw_cat's head for the same arguments (side views: walk/no run)."""
+    if kind == "sit": return x + 3 * s, yb - 146 * s, 48 * s
+    if kind == "loaf": return x - 18 * s, yb - 88 * s, 42 * s
+    if kind == "fall": return x, yb - 150 * s, 44 * s
+    return x + face * 86 * s, yb - 120 * s, 40 * s
+
+def draw_alien_kitty(cr, x, yb, s=1.0, t=0.0, kind="sit", face=1, look=(0.0, 0.0), blink=0.0, glow=0.0, phase=0.0, sid=0,
+                     antenna_point=0.0, tilt=0.0):
+    """day 41: a little green alien kitty - draw_cat with green fur, a third eye on its forehead and two springy antennae
+    with glowing tips (glow 0..1). antenna_point 0..1 bends both antennae up-right (pointing at the sky)."""
+    draw_cat(cr, x, yb, s, t, kind=kind, col="alien", face=face, look=look, blink=blink, phase=phase, sid=sid, tilt=tilt)
+    hx, hy, r = cat_head_c(x, yb, s, kind, face)
+    if abs(tilt) > 1e-4:
+        c, s_ = math.cos(tilt), math.sin(tilt)
+        dx, dy = hx - x, hy - yb
+        hx, hy = x + dx * c - dy * s_, yb + dx * s_ + dy * c
+    for side in (-1, 1):
+        base = (hx + side * r * 0.32, hy - r * 0.78)
+        wob = 0.12 * r * math.sin(t * 6 + side + sid)
+        tip0 = (hx + side * r * 0.75 + wob, hy - r * 1.95)
+        tip1 = (hx + r * (1.5 + 0.35 * (side > 0)), hy - r * (2.1 + 0.3 * (side > 0)))
+        tip = lerp(tip0, tip1, antenna_point)
+        mid = ((base[0] + tip[0]) / 2 - side * r * 0.12 * (1 - antenna_point), (base[1] + tip[1]) / 2)
+        sketch_line(cr, [base, mid, tip], max(2.5, r * 0.09), sid=sid + 60 + (side > 0), amp=0.2)
+        if glow > 0.02:
+            cr.arc(tip[0], tip[1], r * (0.45 + 0.15 * math.sin(t * 20)) * glow + r * 0.2, 0, 2 * math.pi)
+            cr.set_source_rgba(0.75, 1.0, 0.55, 0.35 * glow); cr.fill()
+        sketch_circle(cr, tip[0], tip[1], r * 0.17, 3, sid=sid + 62 + (side > 0), fill=lerp((0.62, 0.86, 0.50), (0.9, 1.0, 0.6), glow))
+    ex, ey, er = hx, hy - r * 0.56, r * 0.19
+    cr.save(); cr.translate(ex, ey); cr.scale(1.0, max(0.03, 1 - blink)); cr.arc(0, 0, er, 0, 2 * math.pi); cr.restore()
+    cr.set_source_rgb(0.78, 0.50, 0.96); cr.fill_preserve(); stroke_ink(cr, max(2.0, r * 0.05))
+    if blink < 0.85:
+        cr.save(); cr.translate(ex + look[0] * er * 0.3, ey); cr.scale(0.3, 0.8 * (1 - blink)); cr.arc(0, 0, er, 0, 2 * math.pi); cr.restore()
+        fill_ink(cr); cr.new_path()
 
 def draw_cat_shelter(cr, x, yb=FLOOR_Y, t=0.0, bulge=0.0, heads=0, s=1.0, sign="CAT SHELTER"):
     """a little stone cat shelter (built from a tower chunk): dark stone-block walls, a pitched roof, a round cat door,
