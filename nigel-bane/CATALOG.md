@@ -702,3 +702,17 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **four elements:** C "Get down low. Down here with me." · R one scene · E tender, patient · T will it come out?
 - **cover:** 25.0 s (on his stomach, chin on the floor, beside the shut snail).
 - **script:** Hello? Is anyone out there? Get down low. Down here with me. ...There's a snail. It wasn't here yesterday. It's shut. It's been shut since I found it. I'm not going to touch it. I'm just going to be here. ...You've got somewhere like that. Somewhere you go when it's too much. You've probably sat in a parked car outside your own home. Engine off. Ten minutes. Not ready to be a person yet. Nobody could have talked you out. ...They could only wait. ...There. One horn. ...Two. ...Hello. ...You went quiet too.
+
+### D55 · holding · "On my hand" (snail 2/4) · 2026-12-04 (Fri) · 67.6 s
+- **idea:** someone fell asleep on your arm once; that might be the most anyone has ever needed you.
+- **you:** strong. "Someone fell asleep on you once. On your arm. Your arm went dead, and you stayed anyway. You didn't want to be the one who moved."
+- **first seconds:** his arm goes straight out, finger pointing: "Hold your finger out. Like mine. Keep it still."
+- **prop:** the snail, riding his arm from the knock, crossing his hand to his fingertip; its horn taps the glass on our side.
+- **tension:** strong, LOVE: will it reach the glass, at your finger? It stretches off his fingertip toward the lens and taps on "...There."
+- **visual:** one continuous shot; in close on the hand; slow push for the whispered line; a close-up on the fingertip as it reaches; glass tap + shiver.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: his delight in a cold, wet thing; his arm going dead for it.
+- **hook:** "...I can't feel my arm. ...I don't mind." *Admission.*
+- **four elements:** C "Hold your finger out." · R the test + one scene · E tender · T will it reach your finger?
+- **cover:** 33.7 s (his arm up, the snail on his fingertip, eyes on us).
+- **voice:** voiced 2026-12-04 exactly as D43–53 (Roboto, eleven_v3, no accent tag; owner's note after a "#notmynigel" comment on D53).
+- **script:** Hello? Is anyone out there? Hold your finger out. Like mine. Keep it still. ...The snail's on my hand. It's crossing. Slowly. It's cold. And wet. I like it. It doesn't weigh anything, and I can't move. I can't think about anything else. ...I'm bringing it up to the glass. Keep your finger there. Where mine is. ...This is what it's like. Someone fell asleep on you once. On your arm. Your arm went dead, and you stayed anyway. You didn't want to be the one who moved. That might be the most anyone has ever needed you. And you were just lying there. ...It's reaching. Off my finger. Toward yours. ...Nearly. ...There. ...I can't feel my arm. ...I don't mind.

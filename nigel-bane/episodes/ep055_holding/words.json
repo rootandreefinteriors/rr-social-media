@@ -1,0 +1,607 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.369,
+  "end": 0.56
+ },
+ {
+  "text": "Is",
+  "start": 0.96,
+  "end": 1.31
+ },
+ {
+  "text": "anyone",
+  "start": 1.356,
+  "end": 1.63
+ },
+ {
+  "text": "out",
+  "start": 1.71,
+  "end": 1.95
+ },
+ {
+  "text": "there?",
+  "start": 1.99,
+  "end": 2.27
+ },
+ {
+  "text": "Hold",
+  "start": 3.076,
+  "end": 3.14
+ },
+ {
+  "text": "your",
+  "start": 3.188,
+  "end": 3.38
+ },
+ {
+  "text": "finger",
+  "start": 3.437,
+  "end": 3.78
+ },
+ {
+  "text": "out.",
+  "start": 3.86,
+  "end": 4.26
+ },
+ {
+  "text": "Like",
+  "start": 4.46,
+  "end": 4.87
+ },
+ {
+  "text": "mine.",
+  "start": 4.966,
+  "end": 5.43
+ },
+ {
+  "text": "Keep",
+  "start": 5.718,
+  "end": 6.13
+ },
+ {
+  "text": "it",
+  "start": 6.21,
+  "end": 6.37
+ },
+ {
+  "text": "still.",
+  "start": 6.45,
+  "end": 6.93
+ },
+ {
+  "text": "...The",
+  "start": 8.05,
+  "end": 8.39
+ },
+ {
+  "text": "snail's",
+  "start": 8.497,
+  "end": 9.11
+ },
+ {
+  "text": "on",
+  "start": 9.163,
+  "end": 9.27
+ },
+ {
+  "text": "my",
+  "start": 9.377,
+  "end": 9.59
+ },
+ {
+  "text": "hand.",
+  "start": 9.702,
+  "end": 10.23
+ },
+ {
+  "text": "It's",
+  "start": 10.603,
+  "end": 11.01
+ },
+ {
+  "text": "crossing.",
+  "start": 11.09,
+  "end": 11.81
+ },
+ {
+  "text": "Slowly.",
+  "start": 12.098,
+  "end": 13.16
+ },
+ {
+  "text": "It's",
+  "start": 13.51,
+  "end": 13.94
+ },
+ {
+  "text": "cold.",
+  "start": 14.1,
+  "end": 15.18
+ },
+ {
+  "text": "And",
+  "start": 15.22,
+  "end": 15.55
+ },
+ {
+  "text": "wet.",
+  "start": 15.69,
+  "end": 16.27
+ },
+ {
+  "text": "I",
+  "start": 16.54,
+  "end": 16.85
+ },
+ {
+  "text": "like",
+  "start": 16.93,
+  "end": 17.25
+ },
+ {
+  "text": "it.",
+  "start": 17.33,
+  "end": 17.57
+ },
+ {
+  "text": "It",
+  "start": 17.99,
+  "end": 18.27
+ },
+ {
+  "text": "doesn't",
+  "start": 18.31,
+  "end": 18.59
+ },
+ {
+  "text": "weigh",
+  "start": 18.643,
+  "end": 18.91
+ },
+ {
+  "text": "anything,",
+  "start": 18.981,
+  "end": 20.19
+ },
+ {
+  "text": "and",
+  "start": 20.23,
+  "end": 20.35
+ },
+ {
+  "text": "I",
+  "start": 20.43,
+  "end": 20.51
+ },
+ {
+  "text": "can't",
+  "start": 20.57,
+  "end": 20.83
+ },
+ {
+  "text": "move.",
+  "start": 20.958,
+  "end": 21.63
+ },
+ {
+  "text": "I",
+  "start": 21.94,
+  "end": 22.28
+ },
+ {
+  "text": "can't",
+  "start": 22.34,
+  "end": 22.68
+ },
+ {
+  "text": "think",
+  "start": 22.707,
+  "end": 22.84
+ },
+ {
+  "text": "about",
+  "start": 22.907,
+  "end": 23.24
+ },
+ {
+  "text": "anything",
+  "start": 23.284,
+  "end": 23.64
+ },
+ {
+  "text": "else.",
+  "start": 23.768,
+  "end": 24.36
+ },
+ {
+  "text": "...I'm",
+  "start": 24.74,
+  "end": 25.16
+ },
+ {
+  "text": "bringing",
+  "start": 25.204,
+  "end": 25.56
+ },
+ {
+  "text": "it",
+  "start": 25.587,
+  "end": 25.64
+ },
+ {
+  "text": "up",
+  "start": 25.72,
+  "end": 25.88
+ },
+ {
+  "text": "to",
+  "start": 25.933,
+  "end": 26.04
+ },
+ {
+  "text": "the",
+  "start": 26.06,
+  "end": 26.12
+ },
+ {
+  "text": "glass.",
+  "start": 26.253,
+  "end": 27.0
+ },
+ {
+  "text": "Keep",
+  "start": 27.224,
+  "end": 27.73
+ },
+ {
+  "text": "your",
+  "start": 27.778,
+  "end": 27.97
+ },
+ {
+  "text": "finger",
+  "start": 28.016,
+  "end": 28.29
+ },
+ {
+  "text": "there.",
+  "start": 28.357,
+  "end": 28.77
+ },
+ {
+  "text": "Where",
+  "start": 28.943,
+  "end": 29.52
+ },
+ {
+  "text": "mine",
+  "start": 29.616,
+  "end": 30.0
+ },
+ {
+  "text": "is.",
+  "start": 30.133,
+  "end": 30.56
+ },
+ {
+  "text": "...This",
+  "start": 32.404,
+  "end": 32.46
+ },
+ {
+  "text": "is",
+  "start": 32.54,
+  "end": 32.7
+ },
+ {
+  "text": "what",
+  "start": 32.732,
+  "end": 32.86
+ },
+ {
+  "text": "it's",
+  "start": 32.913,
+  "end": 33.1
+ },
+ {
+  "text": "like.",
+  "start": 33.196,
+  "end": 33.66
+ },
+ {
+  "text": "Someone",
+  "start": 33.89,
+  "end": 34.7
+ },
+ {
+  "text": "fell",
+  "start": 34.764,
+  "end": 35.02
+ },
+ {
+  "text": "asleep",
+  "start": 35.089,
+  "end": 35.5
+ },
+ {
+  "text": "on",
+  "start": 35.553,
+  "end": 35.66
+ },
+ {
+  "text": "you",
+  "start": 35.7,
+  "end": 35.82
+ },
+ {
+  "text": "once.",
+  "start": 35.948,
+  "end": 36.87
+ },
+ {
+  "text": "On",
+  "start": 36.87,
+  "end": 37.22
+ },
+ {
+  "text": "your",
+  "start": 37.268,
+  "end": 37.46
+ },
+ {
+  "text": "arm.",
+  "start": 37.6,
+  "end": 38.1
+ },
+ {
+  "text": "Your",
+  "start": 38.42,
+  "end": 38.87
+ },
+ {
+  "text": "arm",
+  "start": 38.97,
+  "end": 39.27
+ },
+ {
+  "text": "went",
+  "start": 39.318,
+  "end": 39.51
+ },
+ {
+  "text": "dead,",
+  "start": 39.622,
+  "end": 40.23
+ },
+ {
+  "text": "and",
+  "start": 40.43,
+  "end": 40.92
+ },
+ {
+  "text": "you",
+  "start": 40.96,
+  "end": 41.08
+ },
+ {
+  "text": "stayed",
+  "start": 41.149,
+  "end": 41.56
+ },
+ {
+  "text": "anyway.",
+  "start": 41.64,
+  "end": 42.36
+ },
+ {
+  "text": "You",
+  "start": 42.59,
+  "end": 42.82
+ },
+ {
+  "text": "didn't",
+  "start": 42.868,
+  "end": 43.14
+ },
+ {
+  "text": "want",
+  "start": 43.204,
+  "end": 43.46
+ },
+ {
+  "text": "to",
+  "start": 43.513,
+  "end": 43.62
+ },
+ {
+  "text": "be",
+  "start": 43.673,
+  "end": 43.78
+ },
+ {
+  "text": "the",
+  "start": 43.8,
+  "end": 43.86
+ },
+ {
+  "text": "one",
+  "start": 43.94,
+  "end": 44.18
+ },
+ {
+  "text": "who",
+  "start": 44.22,
+  "end": 44.34
+ },
+ {
+  "text": "moved.",
+  "start": 44.46,
+  "end": 45.14
+ },
+ {
+  "text": "That",
+  "start": 45.862,
+  "end": 45.91
+ },
+ {
+  "text": "might",
+  "start": 45.963,
+  "end": 46.23
+ },
+ {
+  "text": "be",
+  "start": 46.283,
+  "end": 46.39
+ },
+ {
+  "text": "the",
+  "start": 46.43,
+  "end": 46.55
+ },
+ {
+  "text": "most",
+  "start": 46.662,
+  "end": 47.11
+ },
+ {
+  "text": "anyone",
+  "start": 47.19,
+  "end": 47.67
+ },
+ {
+  "text": "has",
+  "start": 47.73,
+  "end": 47.91
+ },
+ {
+  "text": "ever",
+  "start": 47.974,
+  "end": 48.23
+ },
+ {
+  "text": "needed",
+  "start": 48.299,
+  "end": 48.71
+ },
+ {
+  "text": "you.",
+  "start": 48.81,
+  "end": 49.52
+ },
+ {
+  "text": "And",
+  "start": 49.52,
+  "end": 49.84
+ },
+ {
+  "text": "you",
+  "start": 49.88,
+  "end": 50.0
+ },
+ {
+  "text": "were",
+  "start": 50.032,
+  "end": 50.16
+ },
+ {
+  "text": "just",
+  "start": 50.224,
+  "end": 50.48
+ },
+ {
+  "text": "lying",
+  "start": 50.56,
+  "end": 50.96
+ },
+ {
+  "text": "there.",
+  "start": 51.027,
+  "end": 51.52
+ },
+ {
+  "text": "...It's",
+  "start": 52.124,
+  "end": 52.26
+ },
+ {
+  "text": "reaching.",
+  "start": 52.34,
+  "end": 53.14
+ },
+ {
+  "text": "Off",
+  "start": 53.44,
+  "end": 53.94
+ },
+ {
+  "text": "my",
+  "start": 54.02,
+  "end": 54.18
+ },
+ {
+  "text": "finger.",
+  "start": 54.271,
+  "end": 54.9
+ },
+ {
+  "text": "Toward",
+  "start": 55.2,
+  "end": 55.92
+ },
+ {
+  "text": "yours.",
+  "start": 56.04,
+  "end": 56.72
+ },
+ {
+  "text": "...Nearly.",
+  "start": 57.02,
+  "end": 58.13
+ },
+ {
+  "text": "...There.",
+  "start": 59.42,
+  "end": 60.39
+ },
+ {
+  "text": "...I",
+  "start": 61.49,
+  "end": 61.77
+ },
+ {
+  "text": "can't",
+  "start": 61.85,
+  "end": 62.17
+ },
+ {
+  "text": "feel",
+  "start": 62.218,
+  "end": 62.41
+ },
+ {
+  "text": "my",
+  "start": 62.517,
+  "end": 62.73
+ },
+ {
+  "text": "arm.",
+  "start": 62.85,
+  "end": 63.37
+ },
+ {
+  "text": "...I",
+  "start": 63.77,
+  "end": 64.07
+ },
+ {
+  "text": "don't",
+  "start": 64.11,
+  "end": 64.39
+ },
+ {
+  "text": "mind.",
+  "start": 64.486,
+  "end": 65.03
+ }
+]

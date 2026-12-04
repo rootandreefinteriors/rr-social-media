@@ -59,6 +59,7 @@ Update after every episode. "Tally" = marks on the wall at the END of the episod
 | 52 | Heartbeat (body 4/4, the outline leaves) | `slowing` | 63.6s | IDEA (owner-approved script, 2026-11-27): your heart has never once asked you for anything. Night. "Shh. Put your hand on your chest." He lays his ear on the glass where his hand was (his head against the outline) and we hear his heart through it, fast, then slowing, the gaps getting longer: "...Don't stop. ...Don't stop." It settles into a calm beat. It's been doing that since before you could talk, through every night you didn't sleep; it's doing it now, under your hand. The outline pulses faintly with each beat and fades in the calm silence after "It's just calm."; his palm touches the glass where it was, then goes flat to his chest for the last line. (Re-cut 2026-11-27, owner: the spoken "...The outline's going. Let it." was cut because it pulled the message off the heart; heartbeat made audible on phone speakers; tally fixed to 52.) | 52 (already there; fixed 2026-11-27, was 51) | – | – | night, stars | curious → drifting → awe → unease → melancholy → warm → drifting → warm → lonely → drifting | **the hand outline fades and is gone (exit on camera); body arc ends** | "Your heart has never once asked you for anything." |
 | 53 | Stuck cloud (seeing 1/3) | `overlooking` | 64.6s | IDEA (owner-approved script, 2026-11-27): there's probably someone who's been in the same place in your life for years, and you stopped really seeing them a long time ago. Day. "Watch the cloud with me. That one. In the middle. It looks like a sleeping dog." One cloud has stayed in the middle of his window since morning while the others go past; he's fond of it ("I like that it stays.") and keeps checking. Same place for years, same chair, same "how was your day": you'd notice the day they weren't there. "I'm going to look at you. Just for a second." (the camera comes in on his face; the window is out of frame) ...back up to the window: it's gone. | 53 (already there; fixed 2026-11-27, was 52) | – | – | day, clouds passing | curious → awe → warm → drifting → melancholy → lonely → warm → unease → uncanny | **a cloud like a sleeping dog in the window (engine `window_hook`); arrives and leaves in this episode** | "It's gone. When did you last really look at them?" |
 | 54 | Shut (snail 1/4) | `coaxing` | 63.9s | IDEA (owner-approved script, 2026-11-30; the first episode under "The viewer and Nigel"): you've probably sat in a parked car outside your own home because you weren't ready to be a person yet. Morning after rain. "Get down low. Down here with me." He goes down onto his stomach, chin on the floor, level with a snail shut in its shell ("It wasn't here yesterday."); its trail runs in from the right-hand wall. Whispered: "It's shut. It's been shut since I found it. I'm not going to touch it. I'm just going to be here." His hand draws back. Somewhere you go when it's too much: the parked car, engine off, ten minutes. "Nobody could have talked you out. ...They could only wait." In the long silence the shell tips and it comes out: one horn, then two. "...Hello." | 54 (already there) | – | – | morning after rain, clearing | curious → awe → warm → drifting → melancholy → lonely → warm → awe → warm | **a snail (engine `draw_snail`, `draw_trail`); arrives; stays for the snail arc (D54–57)** | "...Hello. ...You went quiet too." |
+| 55 | On my hand (snail 2/4) | `holding` | 67.6s | IDEA: someone fell asleep on your arm once, and that might be the most anyone has ever needed you. Afternoon. "Hold your finger out. Like mine. Keep it still." — his arm goes straight out, finger pointing; the snail (on his upper arm since the knock) crosses his hand to the fingertip. "It's cold. And wet. I like it." "It doesn't weigh anything, and I can't move." He brings it up toward the glass: "Keep your finger there. Where mine is." One scene: someone asleep on your arm; it went dead and you stayed. Whispered line. In close, the snail stretches off his fingertip toward the lens; on "...There." a soft tap on our side of the glass (frame shiver). His arm starts to sink and shake. Voice done the old way (no accent tag), 2026-12-04. | 55 (already there) | – | – | afternoon → late gold | curious → awe → warm → drifting → curious → melancholy → lonely → awe → warm | the snail on his arm and fingertip; its horn taps the glass | "...I can't feel my arm. ...I don't mind." |
 
 ## Monetisation status (TikTok Creator Rewards; targets in BIBLE.md "The goal")
 Views come from the engagement reviews. The user tracks followers in TikTok's app; don't ask for them. AI label: never
@@ -134,6 +135,7 @@ emotional colour, or the tension mechanism (BIBLE.md, "The four required element
 | 52 | "Shh. Put your hand on your chest." | your body: the heart that keeps you going unasked | tender, frightening then calm | FEAR: his heartbeat slows, the gaps longer; will it stop? It settles into a calm beat |
 | 53 | "Watch the cloud with me. That one. In the middle." | the person who's always there | tender, then uneasy | LOVE: he's fond of the cloud that has kept him company all day; will it stay? It goes the one second he looks away |
 | 54 | "Get down low. Down here with me." | the place you go when it's too much | tender, patient | LOVE: a snail shut in its shell; will it come out while he waits? One horn, then two, at the end |
+| 55 | "Hold your finger out. Like mine. Keep it still." | someone asleep on your arm: being needed | tender, quietly strange | LOVE: will the snail reach the glass, at your finger? It taps on "There." |
 
 The planned C and T for D26–60 are in BIBLE.md, Chapter 2. Copy each one here when its episode is made, noting any
 change.
@@ -175,6 +177,7 @@ with "you do this too" plus a list, and seven of the eight ended on an aphorism 
 | 52 | caught (your hand on your chest, your heart under it right now) | flat fact ("Your heart has never once asked you for anything.", his hand on his chest; re-cut 2026-11-27) | yes (a heart doesn't ask) |
 | 53 | someone else (the person in the same place for years) | question ("When did you last really look at them?") | yes ("probably") |
 | 54 | one scene (a parked car outside your own home, engine off, ten minutes) | caught ("You went quiet too.") | yes ("probably") |
+| 55 | the test (you hold your finger still with him) + one scene (someone asleep on your arm) | admission ("I can't feel my arm. ...I don't mind.") | yes ("might be"; "once") |
 
 ## Upcoming
 **Re-synced to BIBLE.md on 2026-11-12 (user):** every episode belongs to an arc of 3–5 days in a row; nothing from
@@ -264,7 +267,7 @@ about or fond of. "Hope" is where Nigel is: steady, shaken, lost, back. Rows mar
 | Day | Lead feeling | Lever | At stake | Hope | The viewer does |
 |---|---|---|---|---|---|
 | 54 | LOVE | affection for a creature | the snail (will it come out) | steady | gets down low, goes quiet |
-| 55 *planned* | LOVE | affection; closeness | the snail on his hand | steady | holds a finger out, still |
+| 55 | LOVE | affection; closeness | the snail on his hand | steady | holds a finger out, still |
 | 56 *planned* | FEAR | creature in danger | the snail (under his foot?) | shaken | looks at the floor for him |
 | 57 *planned* | LOVE | affection; he is stuck here | the snail leaving | shaken | waves |
 | 58 *planned* | FEAR | Nigel in danger; closeness | Nigel (water at his ankles) | shaken | lifts their feet off the floor |
@@ -304,6 +307,7 @@ loss / letting go / last times at most one arc in three. Add a row for every epi
 | 52 | your body | it has never once asked you for anything |
 | 53 | attention: what you stop seeing | the person who's always there |
 | 54 | care: looking after something small | the place you go when it's too much, and who waited |
+| 55 | care: looking after something small | being needed by someone asleep on you |
 
 **D43–48 in hindsight:** the lamp was one prop, but the themes wandered (healing, holding on, strangers, kindness,
 last times, the dead), and four of D41–48 were loss. From D49 the theme stays put for the whole arc.
