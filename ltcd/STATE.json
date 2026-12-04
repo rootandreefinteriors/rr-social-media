@@ -1,20 +1,20 @@
 {
  "show": "let the comments decide",
- "day": 42,
+ "day": 43,
  "last_episode": {
-  "day": 42,
-  "type": "comment",
-  "folder": "episodes/ep042",
-  "video": "videos/day042.mp4",
-  "posted_at": "2026-12-03T19:00-05:00 (scheduled)",
+  "day": 43,
+  "type": "waiting",
+  "folder": "episodes/ep043",
+  "video": "videos/day043.mp4",
+  "posted_at": "2026-12-04T19:00-05:00 (scheduled)",
   "buffer": {
-   "tiktok": "6b11c2e8bc1152233c774adc",
-   "instagram": "6b11c2eabc1152233c774b5f"
+   "tiktok": "6b131144eeb274c85cfe5b66",
+   "instagram": "6b1311471925655da3b8200d"
   },
-  "note": "Buffer uses the commit-pinned raw URL @1fb1399."
+  "note": "Buffer uses the commit-pinned raw URL @c4d6b29."
  },
  "ask_since_day": 42,
- "waiting_streak": 0,
+ "waiting_streak": 1,
  "world": {
   "location": "A TINY PRIVATE ISLAND (day 42): ep042 island_world(): pale-to-blue sky (grad_bands), sea everywhere, a small sand island (top FLOOR_Y-280 back edge) with ONE palm at PALM_X=X_STOP+3470 (O.draw_palm s=2.2) and a PRIVATE ISLAND sign at PALM_X+500; a coconut on the sand at PALM_X+350. THE PRIVATE JET (ep042 draw_jet: white business jet, gold + navy cheatline, T-tail, rear engines, tail number N-JUST-ME) parked with its local origin at X_STOP=SEA+5200 (SEA=60000000), nose touching the palm, airstairs down onto the sand. JERRY at REX_I=X_STOP+250 facing right. Him at AXI=X_STOP+1130 (the ask). S.floor=False. The backyard (home) is left behind.",
   "companions": [
@@ -56,7 +56,7 @@
    "got a private jet (day 42, TikTok @tripod843d): a jet roared over the backyard; ran right through the hedge to a PRIVATE TERMINAL (red carpet, velvet ropes, RESERVED: PRIVATE JET, no jet); pulled a TOY jet from his hip, tossed it on the carpet - POP POP POP into a giant private jet (N-JUST-ME), stairs folded down onto the carpet; celebrity wave from the stairs to nobody; Jerry squeezed in (tail last); it's private so he was the pilot, the flight attendant and the only passenger: safety demo to an empty cabin, every time he left the cockpit the nose dipped (pour nuts, call button DING, hot towel, blur runs); raising one warm nut, the jet nosed over (zero-g), he swam back and pulled up; it skimmed the sea, skipped 3 times like a stone and landed on a tiny PRIVATE ISLAND, nose on the only palm (coconut bonk); Jerry corked out of the door; the lost nut rolled down the stairs and he ate it (small smile); tossed both hats back into the jet. Looks normal."
   ],
   "notes": "Justin, 2026-11-09: his 11-08 note meant don't END episodes with new characters unless the comment asks for them. The girlfriend, baby and kitten are back as of day 18. The kitten doesn't need to ride on his head. | 2026-11-22: days 24-30 aired as 'day N · still waiting' re-posts of the day 23 video (those runs never committed state); the day count now follows the public captions (day 31).",
-  "sign_line": "I'LL WAIT."
+  "sign_line": "STILL HERE."
  },
  "used_comments": [
   "Beat Mc in hardcore mode:)",
@@ -269,6 +269,11 @@
    "day": 42,
    "type": "comment",
    "summary": "TikTok @tripod843d (0 likes): 'Get a private jet' -> backyard: a jet roars over, shadow on the lawn; runs right with Jerry through the hedge -> PRIVATE TERMINAL: red carpet + ropes + RESERVED sign, no jet; toy jet from the hip, tossed on the carpet, POP car / POP bus (Jerry hops back) / POP giant private jet N-JUST-ME, stairs fold onto the carpet; celebrity wave at the top of the stairs to nobody; Jerry's tail zips into the door; takeoff; cutaway cabin: pilot cap, DING, hat swap to flight attendant, safety demo to an empty cabin (Jerry copies with tiny arms); nobody flying - the nose dips, the bowl slides, sprint back and pull up; faster: pours warm nuts / call button DING / hot towel / blur runs with hats swapping; one warm nut to the mouth, heartbeat, NOSE OVER: zero-g, ocean in the windows, swims to the yoke, pulls, everything slams down; outside: skims the sea, 3 skips, lands on a tiny PRIVATE ISLAND, nose on the palm, coconut bonk; stairs down, Jerry corks out; him at the top in both hats; the lost nut tik-tiks down the stairs to his feet, he eats it (crunch, small smile), tosses the hats back in; ask on the island (61.9 s)"
+  },
+  {
+   "day": 43,
+   "type": "waiting",
+   "summary": "No qualifying comment on the day 42 posts (only TikTok @fakedogessstack 'establish monopoly selling doge nfts' again - skipped as crypto/NFT self-promotion). Waiting episode on the PRIVATE ISLAND (ep042 island drawn frozen at its ask: jet N-JUST-ME, stairs, Jerry, sea); holds the sign, writes STILL HERE. (21.0 s)"
   }
  ]
 }
