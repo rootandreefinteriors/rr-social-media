@@ -268,6 +268,18 @@ waiting for the owner's approval in `drafts/2026-12-01-scripts-D55-58.md`; nothi
 script needs approval before voicing, and credits are ask-before-spend). Next to make: **D55**, from that file once
 approved.
 
+**2026-12-04 (owner):** (1) no more waiting for script approval: write, voice, make and schedule (PRODUCE §1, §3).
+(2) A TikTok comment on D53 said "#notmynigel" (the voice sounded different). The voice must be made exactly as before:
+Roboto, `eleven_v3`, one take, the plain tags only, **no accent tag** (PRODUCE §3 step 2). Checked: D43–53 all used the
+same voice, model and flow; D53's pitch and pace sit inside D43–52's range (median pitch 88.9 Hz against 85–93; 2.9
+words a second against 2.5–2.9), so nothing was changed for D53 itself; v3 varies a little take to take. D54's
+`[very slight Scottish accent]` test tag was the only deviation and is dropped. The old "ask before any credit spend"
+note is superseded by (1).
+**2026-12-04 (production):** D55–58 voiced (four takes, ~2,660 credits, the old way) and made from the 2026-12-01
+scripts; D55 `holding` (Dec 4), D56 `tiptoeing` (Dec 5), D57 `waving` (Dec 6), D58 `seeping` (Dec 7) scheduled. The
+snail arc ends on D57 (exit through the gap); the gap stays for the water arc. Next to make: **D59** (water 2/3, the
+lost-hope day).
+
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,
 "The viewer and Nigel"). Add a row for every episode from D54. "At stake" is the living thing the viewer is worried

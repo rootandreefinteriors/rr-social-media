@@ -117,7 +117,7 @@ unsettling, or deeply comforting without being corny or contrived. But the philo
 and command only serve as hooks to keep the viewer's attention as Nigel gives his monologue." None of D40–44 fit this.
 - Write the **observation first**: one line a viewer would screenshot or send to someone, true, about them. Then pick
   the action and prop that carry it. Arcs, R moves and closing-shape menus come second and never bend the idea.
-- **The owner approves every script before it is voiced** (until they say otherwise).
+- ~~The owner approves every script before it is voiced~~ **Retired by the owner, 2026-12-04: "do not wait on my approval to produce these videos."** Write, voice, make and schedule; the owner can still veto or ask for a redo before an episode airs.
 - **Arcs are a THEME plus a prop (user, 2026-11-22):** "we need to get back to arcs. 2–4 episodes that follow the same
   theme with the same prop / visual theme. These are just all random." Example: the theme is *your body* for 4
   episodes (never anywhere without it; it's always changing; nobody has the perfect one…), each a different angle on
@@ -279,14 +279,20 @@ flow `Hd8ptIktXVoBR4RvHhKB` (reuse it). Buffer (Nigel's own account): org `6ad3b
    first, then the bridge, then the scene; R moves and closing shapes are tools, not a checklist. Run the closing line
    and the central claim through the truth test, and write the words fresh, not from earlier scripts. **Check
    CATALOG.md before pitching (user, 2026-11-27):** search every earlier episode's prop, tension and idea; if the prop
-   or the tension mechanism has been done (D54's bee was D19's moth at the window again), it's out. **Send the
-   script to the owner and wait for approval before voicing.** Sound: Bible rule 11 (at most one
-   whispered stretch, one featured close sound; don't overdo the ASMR). v3 audio tags like `[thoughtful]`, `[softly]`, `[quietly]`,
+   or the tension mechanism has been done (D54's bee was D19's moth at the window again), it's out. (No approval wait:
+   owner, 2026-12-04.) Sound: Bible rule 11 (at most one
+   whispered stretch, one featured close sound; don't overdo the ASMR). v3 audio tags `[softly]`, `[quietly]`,
    `[uneasy]`, `[whispers]` work. Always start `[curious] Hello? Is anyone out there?`. Write the idea first. Before
    voicing, write down **the bridge** (what the prop literally does that the viewer's life also does; §1, 2026-11-22)
    and check the turn says it plainly. Run **the sense test** (§1, 2026-11-22) on every line. Check every line against §1: action + command right after the open, a prop, everything about *you*,
    implied lift, edged hook, one deliberate unsettling moment, and **reads cold for a first-time viewer**.
-2. **Voice — reuse before you generate.** If `episodes/epNNN_*/voice_raw.mp3` is already in the repo for this day
+2. **Voice: exactly the same way every time (owner, 2026-12-04, after a "#notmynigel" comment on D53).** Roboto
+   `f21WdrGXEaltX2j5JdUJ`, `eleven_v3`, the flow below, one take, `generations_count=1`. The prompt starts
+   `[curious] Hello? Is anyone out there?` and uses only the plain tags D43–53 used (`[softly]`, `[quietly]`,
+   `[whispers]`, `[uneasy]`). **No accent tags, no other models, no cloned or designed voices, no voice settings.**
+   (D54's `[very slight Scottish accent]` tag, from the Nov 30 tests, was the one deviation; dropped from D55 on.) The
+   take's own word timings (`creative_get_flow_run_status` → `media[].words`) can stand in for the transcribe step.
+   **Voice — reuse before you generate.** If `episodes/epNNN_*/voice_raw.mp3` is already in the repo for this day
    (with `script.txt` and `voice.json`), that day is already voiced: **don't spend credits re-voicing it.** Check the
    script against §1 and the Bible; use it unless it breaks a rule, and say in the report which recordings you reused.
    If `words_raw.json` is there too, skip step 3 as well. Otherwise: ElevenLabs `creative_generate_speech(model_id="eleven_v3", voice_id="f21WdrGXEaltX2j5JdUJ",

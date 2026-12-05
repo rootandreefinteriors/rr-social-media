@@ -128,7 +128,7 @@ but the philosophy is no longer the whole hook; it serves LOVE and FEAR (see the
    letting go / last times: at most one arc in three (D41, D44, D47 and D48 were all loss; that's the drift to avoid).
 7. **The menus below are tools, not a checklist.** The four elements, R moves, closing shapes and "Build on what works"
    help; none of them may bend a line out of sense. Plain beats varied.
-8. **The owner approves every script before it is voiced** (until they say otherwise).
+8. ~~The owner approves every script before it is voiced~~ (retired by the owner, 2026-12-04: no approval wait; the owner can still veto before an episode airs).
 
 ## The closing line (every episode's last line)
 It must be **about the viewer**, make them **think about their own life**, and leave them **a little unsettled**. It's
