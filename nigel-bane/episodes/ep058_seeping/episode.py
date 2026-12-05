@@ -78,7 +78,6 @@ def water(cr, t, pose, env):
         cr.move_to(CX - 4, gy - 8 + k * 7)
         cr.curve_to(CX - 4 + dx * 0.4, gy - 14 + k * 7 - 10 * s, CX - 4 + dx * 0.8, y - 2, CX - 4 + dx, y + 1)
         N.stroke_ink(cr, 1.6 + 1.2 * s, alpha=(0.55 + 0.3 * s) * (1 - ph * 0.6))
-    corner(cr)
     for k, ang in (("lhand", -1.2), ("rhand", -1.35)):       # his flat palms, pressed over the gap
         hx, hy = pose[k]
         if hy < F - 140 or hx < CX - 160:                    # only when his hands are down at the gap

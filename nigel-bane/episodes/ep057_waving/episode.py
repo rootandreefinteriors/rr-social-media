@@ -55,9 +55,9 @@ def snail(cr, t, pose, env):
     N.draw_snail(cr, 0, 0, t, face=1, scale=SC, out=1.0, horn_a=horn_tr.at(t), horn_b=horn_tr.at(t),
                  crawl=crawl_tr.at(t))
     cr.restore()
-    corner(cr, t, pose, env)
 
 def trail(cr, t, pose, env):
+    corner(cr, t, pose, env)                       # the corner is BEHIND him (drawn before Nigel)
     N.draw_trail(cr, [(560, F - 1), (x_tr.at(t) - 20, F - 1)], alpha=0.9)
 
 # ------------------------------------------------------------------ poses (world coords before the OX offset)

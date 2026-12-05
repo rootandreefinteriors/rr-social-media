@@ -721,13 +721,13 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **idea:** you were probably gentler with a stranger today than with whoever's closest to you.
 - **you:** strong. "You hold the door. You say sorry when they bump into you. And then you get home, and you snap at someone you love. Over a cup. Over nothing."
 - **first seconds:** frozen mid-step, one foot off the floor, whispering: "Don't move. Look at the floor for me. I can't look down."
-- **prop:** the snail, unseen until the end; its silver trail runs across the floor, up his leg and back to his head.
+- **prop:** the snail: on the floor right under his raised foot; it climbs his standing leg and body to his shoulder while he talks.
 - **tension:** strong, FEAR: is it under his foot? He lowers it through a long silence: nothing. The viewer can see where it is.
-- **visual:** one continuous shot; wide on the frozen pose; down to the foot as it lowers; up to his face; two horns rise over his head on the last line.
+- **visual:** one continuous shot; wide on the frozen pose and the snail under his foot; it climbs him in view; down to the foot as it lowers onto empty floor; up to his face, the snail on his shoulder. (Re-cut 2026-12-05.)
 - **dread:** no. Lead feeling: FEAR. Feel for Nigel: the frozen stare is the creepy part; his fear of hurting it the tender part.
 - **hook:** "...You were probably gentler with a stranger today than with whoever's closest to you." *Flat fact.*
 - **four elements:** C "Don't move. Look at the floor for me." · R the swap · E frightening, then tender · T is it under his foot?
-- **cover:** 17.2 s (frozen mid-step, the trail up his leg).
+- **cover:** 17.2 s (frozen mid-step, the snail under his raised foot).
 - **voice:** voiced 2026-12-04 exactly as D43–53 (no accent tag).
 - **script:** Hello? Is anyone out there? Don't move. Look at the floor for me. I can't look down. I've lost the snail. It was by my foot. If I put this foot down... Is it there? Under me? Look for me. ...I've been standing like this a long time. I'm being so careful. You're careful too. With someone you've only just met. You hold the door. You say sorry when they bump into you. And then you get home, and you snap at someone you love. Over a cup. Over nothing. ...I'm putting it down. Slowly. ...Nothing. It's not there. I was so careful with the floor. I never once checked myself. ...You were probably gentler with a stranger today than with whoever's closest to you.
 
