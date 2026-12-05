@@ -716,3 +716,31 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 33.7 s (his arm up, the snail on his fingertip, eyes on us).
 - **voice:** voiced 2026-12-04 exactly as D43–53 (Roboto, eleven_v3, no accent tag; owner's note after a "#notmynigel" comment on D53).
 - **script:** Hello? Is anyone out there? Hold your finger out. Like mine. Keep it still. ...The snail's on my hand. It's crossing. Slowly. It's cold. And wet. I like it. It doesn't weigh anything, and I can't move. I can't think about anything else. ...I'm bringing it up to the glass. Keep your finger there. Where mine is. ...This is what it's like. Someone fell asleep on you once. On your arm. Your arm went dead, and you stayed anyway. You didn't want to be the one who moved. That might be the most anyone has ever needed you. And you were just lying there. ...It's reaching. Off my finger. Toward yours. ...Nearly. ...There. ...I can't feel my arm. ...I don't mind.
+
+### D56 · tiptoeing · "Where is it" (snail 3/4) · 2026-12-05 (Sat) · 65.2 s
+- **idea:** you were probably gentler with a stranger today than with whoever's closest to you.
+- **you:** strong. "You hold the door. You say sorry when they bump into you. And then you get home, and you snap at someone you love. Over a cup. Over nothing."
+- **first seconds:** frozen mid-step, one foot off the floor, whispering: "Don't move. Look at the floor for me. I can't look down."
+- **prop:** the snail, unseen until the end; its silver trail runs across the floor, up his leg and back to his head.
+- **tension:** strong, FEAR: is it under his foot? He lowers it through a long silence: nothing. The viewer can see where it is.
+- **visual:** one continuous shot; wide on the frozen pose; down to the foot as it lowers; up to his face; two horns rise over his head on the last line.
+- **dread:** no. Lead feeling: FEAR. Feel for Nigel: the frozen stare is the creepy part; his fear of hurting it the tender part.
+- **hook:** "...You were probably gentler with a stranger today than with whoever's closest to you." *Flat fact.*
+- **four elements:** C "Don't move. Look at the floor for me." · R the swap · E frightening, then tender · T is it under his foot?
+- **cover:** 17.2 s (frozen mid-step, the trail up his leg).
+- **voice:** voiced 2026-12-04 exactly as D43–53 (no accent tag).
+- **script:** Hello? Is anyone out there? Don't move. Look at the floor for me. I can't look down. I've lost the snail. It was by my foot. If I put this foot down... Is it there? Under me? Look for me. ...I've been standing like this a long time. I'm being so careful. You're careful too. With someone you've only just met. You hold the door. You say sorry when they bump into you. And then you get home, and you snap at someone you love. Over a cup. Over nothing. ...I'm putting it down. Slowly. ...Nothing. It's not there. I was so careful with the floor. I never once checked myself. ...You were probably gentler with a stranger today than with whoever's closest to you.
+
+### D57 · waving · "Snail-sized" (snail 4/4, the snail leaves) · 2026-12-06 (Sun) · 67.0 s
+- **idea:** somebody let you help them once, when they didn't need it; that was them being kind to you.
+- **you:** strong. "Somebody let you help them once, when they didn't need it. That wasn't for them. That was them being kind to you."
+- **first seconds:** kneeling by the corner, waving: "Wave. Go on. It's leaving."
+- **prop:** the snail, crawling the last bit to a hairline gap at the foot of the corner; it goes through (exit). The gap stays.
+- **tension:** strong, LOVE: will it look back before it goes? "Look back. ...Please look back." It turns round, then goes.
+- **visual:** one continuous shot; in close on the snail at the gap; the turn; his finger at the gap that won't fit.
+- **dread:** no. Lead feeling: LOVE. Unsettling: there is a way out, and it is snail-sized.
+- **hook:** "...Who's letting you help them? ...Right now." *Question.*
+- **four elements:** C "Wave." · R the turn · E tender · T will it look back?
+- **cover:** 35.0 s (the snail at the gap in the corner).
+- **voice:** voiced 2026-12-04 exactly as D43–53 (no accent tag).
+- **script:** Hello? Is anyone out there? Wave. Go on. It's leaving. ...It's going to the corner. There's a gap there. A tiny one. I never saw it before. I gave it a lift. Most of the way. It didn't need me. It was getting there on its own. ...It let me anyway. It's at the gap now. Look back. ...Please look back. ...It did. Both horns. ...It's gone. There's air coming through. Cold. ...My finger doesn't fit. It's snail-sized. Somebody let you help them once, when they didn't need it. That wasn't for them. That was them being kind to you. ...Who's letting you help them? ...Right now.
