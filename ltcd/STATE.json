@@ -2,16 +2,16 @@
  "show": "let the comments decide",
  "day": 44,
  "last_episode": {
-  "day": 43,
-  "type": "waiting",
-  "folder": "episodes/ep043",
-  "video": "videos/day043.mp4",
-  "posted_at": "2026-12-04T19:00-05:00 (scheduled)",
+  "day": 44,
+  "type": "comment",
+  "folder": "episodes/ep044",
+  "video": "videos/day044.mp4",
+  "posted_at": "2026-12-05T19:00-05:00 (scheduled)",
   "buffer": {
-   "tiktok": "6b131144eeb274c85cfe5b66",
-   "instagram": "6b1311471925655da3b8200d"
+   "tiktok": "6b1467028f3fff7d72806e75",
+   "instagram": "6b1467051c202fc1dc184f20"
   },
-  "note": "Buffer uses the commit-pinned raw URL @c4d6b29."
+  "note": "Buffer uses the commit-pinned raw URL @df5426f."
  },
  "ask_since_day": 44,
  "waiting_streak": 0,
