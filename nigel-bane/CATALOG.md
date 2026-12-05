@@ -744,3 +744,17 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 35.0 s (the snail at the gap in the corner).
 - **voice:** voiced 2026-12-04 exactly as D43–53 (no accent tag).
 - **script:** Hello? Is anyone out there? Wave. Go on. It's leaving. ...It's going to the corner. There's a gap there. A tiny one. I never saw it before. I gave it a lift. Most of the way. It didn't need me. It was getting there on its own. ...It let me anyway. It's at the gap now. Look back. ...Please look back. ...It did. Both horns. ...It's gone. There's air coming through. Cold. ...My finger doesn't fit. It's snail-sized. Somebody let you help them once, when they didn't need it. That wasn't for them. That was them being kind to you. ...Who's letting you help them? ...Right now.
+
+### D58 · seeping · "Ankles" (water 1/3) · 2026-12-07 (Mon) · 65.9 s
+- **idea:** there's probably something you've held shut on your own so long, you forgot you could ask someone to hold it with you.
+- **you:** strong. "Check your jaw. It's shut tight, isn't it."
+- **first seconds:** crouched at the corner, palms over the gap: "Lift your feet up. Off the floor. ...It's coming in."
+- **prop:** rain coming in through the hairline gap at the foot of the corner (where the snail left, D57); water across the floor, one wavering line.
+- **tension:** strong, FEAR (Nigel at stake): will it stop if he holds it? It comes round his fingers; he lifts his hands and it spurts; ankles to shins.
+- **visual:** one continuous shot; rain on the window; in close on his palms at the gap; slow push for the line; out wide for the water at his shins.
+- **dread:** no. Lead feeling: FEAR. Feel for Nigel: in real trouble for the first time; he nearly asks us, and we can't reach.
+- **hook:** "My arms are tired. ...I'm not taking them off." *Admission.*
+- **four elements:** C "Lift your feet up." · R caught · E frightening, lonely · T will it stop if he holds it?
+- **cover:** 41.2 s (crouched, palms on the gap, water round him).
+- **voice:** voiced 2026-12-04 exactly as D43–53 (no accent tag).
+- **script:** Hello? Is anyone out there? Lift your feet up. Off the floor. ...It's coming in. It's the rain. Through the gap in the corner. A snail went out through it yesterday. I've got my hands over it. It's still coming. Round my fingers. It's at my ankles. ...If I take my hands off, it comes faster. I checked. ...Check your jaw. It's shut tight, isn't it. There's probably something you've held shut on your own so long, you forgot you could ask someone to hold it with you. I could ask you. ...You can't reach. ...It's at my shins now. My arms are tired. ...I'm not taking them off.

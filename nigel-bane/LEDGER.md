@@ -62,6 +62,7 @@ Update after every episode. "Tally" = marks on the wall at the END of the episod
 | 55 | On my hand (snail 2/4) | `holding` | 67.6s | IDEA: someone fell asleep on your arm once, and that might be the most anyone has ever needed you. Afternoon. "Hold your finger out. Like mine. Keep it still." — his arm goes straight out, finger pointing; the snail (on his upper arm since the knock) crosses his hand to the fingertip. "It's cold. And wet. I like it." "It doesn't weigh anything, and I can't move." He brings it up toward the glass: "Keep your finger there. Where mine is." One scene: someone asleep on your arm; it went dead and you stayed. Whispered line. In close, the snail stretches off his fingertip toward the lens; on "...There." a soft tap on our side of the glass (frame shiver). His arm starts to sink and shake. Voice done the old way (no accent tag), 2026-12-04. | 55 (already there) | – | – | afternoon → late gold | curious → awe → warm → drifting → curious → melancholy → lonely → awe → warm | the snail on his arm and fingertip; its horn taps the glass | "...I can't feel my arm. ...I don't mind." |
 | 56 | Where is it (snail 3/4) | `tiptoeing` | 65.2s | IDEA: you were probably gentler with a stranger today than with whoever's closest to you. Night. Whispered: "Don't move. Look at the floor for me. I can't look down." He is frozen mid-step, one foot off the floor, arms out, eyes wide on us; he's lost the snail and daren't put his foot down. We can see its silver trail running in across the floor, up his standing leg and his back to his head. Careful with someone you've only just met; then home, and you snap at someone you love. Over a cup. He lowers his foot through a long silence: nothing. Relief. "I was so careful with the floor. I never once checked myself." On the last line two horns rise over the top of his head; he doesn't know. | 56 (already there) | – | – | night, stars | curious → unease → drifting → melancholy → unease → warm → uncanny | the snail (unseen) on his head; its trail on him | "...You were probably gentler with a stranger today than with whoever's closest to you." |
 | 57 | Snail-sized (snail 4/4, the snail leaves) | `waving` | 67.0s | IDEA: somebody let you help them once when they didn't need it; that was them being kind to you. Bright day. "Wave. Go on. It's leaving." — he kneels by the corner (shown: a vertical line where the back wall meets the right-hand wall) and waves at the snail crawling to a hairline gap at its foot. "I gave it a lift. Most of the way. It didn't need me... It let me anyway." At the gap: whispered "Look back. ...Please look back." It turns round to him ("...It did. Both horns."), turns back and goes through; gone, on camera. He puts his fingertip to the gap: a draught; his finger doesn't fit: "It's snail-sized." He sits back and turns it on us. | 57 (already there) | – | – | bright day | curious → warm → drifting → lonely → awe → melancholy → uncanny → warm → drifting | **the snail leaves through the gap (exit on camera); snail arc ends**; the hairline gap in the corner stays (water arc D58–60) | "...Who's letting you help them? ...Right now." |
+| 58 | Ankles (water 1/3) | `seeping` | 65.9s | IDEA: there's probably something you've held shut on your own so long you forgot you could ask someone to hold it with you. Evening, hard rain. "Lift your feet up. Off the floor. ...It's coming in." He is crouched at the corner with both palms pressed over the hairline gap ("A snail went out through it yesterday."); water runs out round his fingers and lies across the floor, one wavering line, at his ankles. "If I take my hands off, it comes faster. I checked." — he lifts them and it spurts; hands straight back. Caught: "Check your jaw. It's shut tight, isn't it." Whispered: "I could ask you. ...You can't reach." Out wide: it's at his shins; his arms shake. | 58 (already there) | – | – | evening, hard rain | curious → unease → melancholy → unease → drifting → lonely → melancholy → unease → lonely | **water comes in through the gap (water arc D58–60)**: ankles → shins | "My arms are tired. ...I'm not taking them off." |
 
 ## Monetisation status (TikTok Creator Rewards; targets in BIBLE.md "The goal")
 Views come from the engagement reviews. The user tracks followers in TikTok's app; don't ask for them. AI label: never
@@ -140,6 +141,7 @@ emotional colour, or the tension mechanism (BIBLE.md, "The four required element
 | 55 | "Hold your finger out. Like mine. Keep it still." | someone asleep on your arm: being needed | tender, quietly strange | LOVE: will the snail reach the glass, at your finger? It taps on "There." |
 | 56 | "Don't move. Look at the floor for me." | the people closest to you, at home | quietly frightening, then tender | FEAR (the creature at stake): is it under his foot? He lowers it slowly: nothing; it's on him |
 | 57 | "Wave. Go on. It's leaving." | the people who let you help them | tender, a little strange | LOVE: will it look back before it goes? It does, then goes |
+| 58 | "Lift your feet up. Off the floor." | the thing you hold in alone | quietly frightening, lonely | FEAR (Nigel at stake): will it stop if he holds the gap? No: ankles to shins |
 
 The planned C and T for D26–60 are in BIBLE.md, Chapter 2. Copy each one here when its episode is made, noting any
 change.
@@ -184,6 +186,7 @@ with "you do this too" plus a list, and seven of the eight ended on an aphorism 
 | 55 | the test (you hold your finger still with him) + one scene (someone asleep on your arm) | admission ("I can't feel my arm. ...I don't mind.") | yes ("might be"; "once") |
 | 56 | the swap (he asks you to look, because he can't) | flat fact | yes ("probably"; "today") |
 | 57 | the turn (he only talks about the snail letting him help; the last lines turn it on you) | question | yes ("once") |
+| 58 | caught (your jaw, shut tight right now) | admission | yes ("probably"; the jaw is an instruction to check, then a question) |
 
 ## Upcoming
 **Re-synced to BIBLE.md on 2026-11-12 (user):** every episode belongs to an arc of 3–5 days in a row; nothing from
@@ -276,7 +279,7 @@ about or fond of. "Hope" is where Nigel is: steady, shaken, lost, back. Rows mar
 | 55 | LOVE | affection; closeness | the snail on his hand | steady | holds a finger out, still |
 | 56 | FEAR | creature in danger | the snail (under his foot?) | shaken | looks at the floor for him |
 | 57 | LOVE | affection; he is stuck here | the snail leaving | shaken | waves |
-| 58 *planned* | FEAR | Nigel in danger; closeness | Nigel (water at his ankles) | shaken | lifts their feet off the floor |
+| 58 | FEAR | Nigel in danger; closeness | Nigel (water at his ankles, then shins) | shaken | lifts their feet off the floor |
 | 59 *planned* | FEAR for him / LOVE | Nigel loses hope | Nigel (water at his chest) | lost | lies back |
 | 60 *planned* | LOVE | closeness payoff | Nigel (water at his chin) | back | knocks on the screen |
 
@@ -316,6 +319,7 @@ loss / letting go / last times at most one arc in three. Add a row for every epi
 | 55 | care: looking after something small | being needed by someone asleep on you |
 | 56 | care: looking after something small | gentler with strangers than with the closest |
 | 57 | care: looking after something small | someone let you help them |
+| 58 | asking for help: what you hold in alone | the thing you've held shut on your own |
 
 **D43–48 in hindsight:** the lamp was one prop, but the themes wandered (healing, holding on, strangers, kindness,
 last times, the dead), and four of D41–48 were loss. From D49 the theme stays put for the whole arc.
