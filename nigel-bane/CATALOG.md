@@ -758,3 +758,17 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 41.2 s (crouched, palms on the gap, water round him).
 - **voice:** voiced 2026-12-04 exactly as D43–53 (no accent tag).
 - **script:** Hello? Is anyone out there? Lift your feet up. Off the floor. ...It's coming in. It's the rain. Through the gap in the corner. A snail went out through it yesterday. I've got my hands over it. It's still coming. Round my fingers. It's at my ankles. ...If I take my hands off, it comes faster. I checked. ...Check your jaw. It's shut tight, isn't it. There's probably something you've held shut on your own so long, you forgot you could ask someone to hold it with you. I could ask you. ...You can't reach. ...It's at my shins now. My arms are tired. ...I'm not taking them off.
+
+### D59 · floating · "Lying back" (water 2/3, he loses hope) · 2026-12-08 (Tue) · 68.1 s
+- **idea:** the day you stopped trying for something, it probably didn't feel like losing; it felt like lying back.
+- **you:** strong. "The day you stopped trying for something, it probably didn't feel like losing. It felt like this." + the whispered question.
+- **first seconds:** standing in water to his chest after the knock, he leans back onto it: "Lie back. Let your arms go. ...Like this."
+- **prop:** the flood water (in through the gap in the corner); the tally on the left wall going under it.
+- **tension:** strong, FEAR (Nigel at stake): the water climbs his tally, the lower rows already under; will it cover his first days? It stops with the tips of the top row showing.
+- **visual:** one continuous shot; Nigel floating flat on the surface, face to us; pans to the tally and back; the water a grey-blue body that fades whatever is under it.
+- **dread:** no (the lost-hope day). Lead feeling: FEAR for him / LOVE from the viewer. Unsettling: his calm.
+- **hook:** "Okay. You can sit up. ...I'm going to stay like this a bit." *Flip.*
+- **four elements:** C "Lie back. Let your arms go." · R the question · E calm, flat, wrong underneath · T will it cover his first days?
+- **cover:** 53.5 s (floating beside the tally's top row, the water just under it).
+- **voice:** voiced 2026-12-06 the old way (Roboto, eleven_v3, the Nov flow, one take, plain tags, no accent tag).
+- **script:** Hello? Is anyone out there? Lie back. Let your arms go. ...Like this. ...The water's at my chest. It comes in through a gap in the corner. I held it shut for a whole day. It didn't help. So I lay down on it. And it holds me up. ...It's easy. That's the strange part. Those marks on the wall are my days. One for each. The water's going over them. ...There goes another one. The day you stopped trying for something, it probably didn't feel like losing. It felt like this. Like lying back. ...What did you stop trying for? ...It's nearly at the top ones. My first days. ...It stopped. ...Okay. You can sit up. ...I'm going to stay like this a bit.
