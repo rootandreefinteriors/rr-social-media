@@ -800,3 +800,17 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 45.4 s (sitting by the heap, the stream running from his fist).
 - **voice:** voiced 2026-12-06 the old way (no accent tag).
 - **script:** Hello? Is anyone out there? Watch. Right here, under my hand. ...It's sand. The water left it when it went down. A little hill, by the corner. I let it run out of my fist, like a clock. Every grain is a day. ...I can't tell one from the next. They just go. ...You've lived thousands of days. You've forgotten almost all of them. Not just the dull ones. Whole birthdays. ...You're standing on them anyway. ...I want to catch the last one. Today's. ...Nearly. ...Got it. ...That's today. ...You won't remember it either. ...It's still in the hill.
+
+### D62 · hurrying · "Faster" (sand 2/3) · 2026-12-11 (Fri) · 67.1 s
+- **idea:** your years go faster because nothing new happens in them for the days to snag on.
+- **you:** strong. "That's why your years go faster now. There's nothing new in them for the days to snag on." + the dare and the closing question.
+- **first seconds:** straight to us: "Do something you've never done. Right now. Anything. ...I'll wait." (the week's one dare; he waits through it).
+- **prop:** the heap of sand by the corner (D61), smaller; a trickle of grains across the floor into the gap.
+- **tension:** strong, FEAR: the trickle runs faster when he keeps still and slower when he does something new (stands on one foot; turns round slowly); he runs out of new things and it speeds up; a little is left.
+- **visual:** one continuous shot; the trickle on the floor; him dead still, then on one foot, then a slow turn on the spot; close on what's left.
+- **dread:** no. Lead feeling: FEAR. Feel for Nigel: his deadpan, slightly desperate new things.
+- **hook:** "...When did you last do something for the first time?" *Question.*
+- **four elements:** C "Do something you've never done." · R the test · E uneasy, deadpan · T will any be left?
+- **cover:** 36.4 s (up on one foot, the trickle running to the gap).
+- **voice:** voiced 2026-12-06 the old way (no accent tag).
+- **script:** Hello? Is anyone out there? Do something you've never done. Right now. Anything. ...I'll wait. ...See the sand? The water left it, by the corner. There's a draught from the gap, and it's taking it. Grain by grain. It goes faster when I keep still. ...Watch. ...Now watch. ...Slower. It slows down when something's new. ...I've never turned round slowly. ...Slower. That's why your years go faster now. There's nothing new in them for the days to snag on. ...I'm running out of new things. ...It's speeding up. ...There's a little left. ...When did you last do something for the first time?

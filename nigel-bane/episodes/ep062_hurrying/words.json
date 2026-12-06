@@ -1,0 +1,512 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.369,
+  "end": 0.56
+ },
+ {
+  "text": "Is",
+  "start": 0.96,
+  "end": 1.34
+ },
+ {
+  "text": "anyone",
+  "start": 1.397,
+  "end": 1.74
+ },
+ {
+  "text": "out",
+  "start": 1.8,
+  "end": 1.98
+ },
+ {
+  "text": "there?",
+  "start": 2.02,
+  "end": 2.38
+ },
+ {
+  "text": "Do",
+  "start": 2.745,
+  "end": 3.16
+ },
+ {
+  "text": "something",
+  "start": 3.232,
+  "end": 3.88
+ },
+ {
+  "text": "you've",
+  "start": 3.94,
+  "end": 4.2
+ },
+ {
+  "text": "never",
+  "start": 4.253,
+  "end": 4.52
+ },
+ {
+  "text": "done.",
+  "start": 4.616,
+  "end": 5.08
+ },
+ {
+  "text": "Right",
+  "start": 5.293,
+  "end": 5.94
+ },
+ {
+  "text": "now.",
+  "start": 6.04,
+  "end": 6.42
+ },
+ {
+  "text": "Anything.",
+  "start": 6.633,
+  "end": 7.77
+ },
+ {
+  "text": "...I'll",
+  "start": 8.555,
+  "end": 8.97
+ },
+ {
+  "text": "wait.",
+  "start": 9.05,
+  "end": 9.855
+ },
+ {
+  "text": "...See",
+  "start": 11.855,
+  "end": 12.34
+ },
+ {
+  "text": "the",
+  "start": 12.36,
+  "end": 12.42
+ },
+ {
+  "text": "sand?",
+  "start": 12.532,
+  "end": 13.14
+ },
+ {
+  "text": "The",
+  "start": 13.48,
+  "end": 13.87
+ },
+ {
+  "text": "water",
+  "start": 13.937,
+  "end": 14.27
+ },
+ {
+  "text": "left",
+  "start": 14.334,
+  "end": 14.59
+ },
+ {
+  "text": "it,",
+  "start": 14.67,
+  "end": 14.91
+ },
+ {
+  "text": "by",
+  "start": 15.07,
+  "end": 15.39
+ },
+ {
+  "text": "the",
+  "start": 15.43,
+  "end": 15.55
+ },
+ {
+  "text": "corner.",
+  "start": 15.63,
+  "end": 16.19
+ },
+ {
+  "text": "There's",
+  "start": 16.443,
+  "end": 16.99
+ },
+ {
+  "text": "a",
+  "start": 17.07,
+  "end": 17.15
+ },
+ {
+  "text": "draught",
+  "start": 17.23,
+  "end": 17.71
+ },
+ {
+  "text": "from",
+  "start": 17.742,
+  "end": 17.87
+ },
+ {
+  "text": "the",
+  "start": 17.91,
+  "end": 18.03
+ },
+ {
+  "text": "gap,",
+  "start": 18.15,
+  "end": 18.59
+ },
+ {
+  "text": "and",
+  "start": 18.79,
+  "end": 19.36
+ },
+ {
+  "text": "it's",
+  "start": 19.44,
+  "end": 19.68
+ },
+ {
+  "text": "taking",
+  "start": 19.737,
+  "end": 20.08
+ },
+ {
+  "text": "it.",
+  "start": 20.187,
+  "end": 20.48
+ },
+ {
+  "text": "Grain",
+  "start": 20.733,
+  "end": 21.59
+ },
+ {
+  "text": "by",
+  "start": 21.67,
+  "end": 21.83
+ },
+ {
+  "text": "grain.",
+  "start": 21.937,
+  "end": 22.55
+ },
+ {
+  "text": "It",
+  "start": 22.95,
+  "end": 23.34
+ },
+ {
+  "text": "goes",
+  "start": 23.42,
+  "end": 23.74
+ },
+ {
+  "text": "faster",
+  "start": 23.843,
+  "end": 24.46
+ },
+ {
+  "text": "when",
+  "start": 24.524,
+  "end": 24.78
+ },
+ {
+  "text": "I",
+  "start": 24.9,
+  "end": 25.02
+ },
+ {
+  "text": "keep",
+  "start": 25.068,
+  "end": 25.26
+ },
+ {
+  "text": "still.",
+  "start": 25.34,
+  "end": 25.9
+ },
+ {
+  "text": "...Watch.",
+  "start": 27.075,
+  "end": 27.96
+ },
+ {
+  "text": "...Now",
+  "start": 29.825,
+  "end": 30.31
+ },
+ {
+  "text": "watch.",
+  "start": 30.417,
+  "end": 31.03
+ },
+ {
+  "text": "...Slower.",
+  "start": 32.455,
+  "end": 33.49
+ },
+ {
+  "text": "It",
+  "start": 35.055,
+  "end": 35.46
+ },
+ {
+  "text": "slows",
+  "start": 35.54,
+  "end": 35.94
+ },
+ {
+  "text": "down",
+  "start": 36.02,
+  "end": 36.34
+ },
+ {
+  "text": "when",
+  "start": 36.388,
+  "end": 36.58
+ },
+ {
+  "text": "something's",
+  "start": 36.628,
+  "end": 37.14
+ },
+ {
+  "text": "new.",
+  "start": 37.24,
+  "end": 37.7
+ },
+ {
+  "text": "...I've",
+  "start": 38.095,
+  "end": 38.49
+ },
+ {
+  "text": "never",
+  "start": 38.557,
+  "end": 38.89
+ },
+ {
+  "text": "turned",
+  "start": 38.947,
+  "end": 39.29
+ },
+ {
+  "text": "round",
+  "start": 39.37,
+  "end": 39.77
+ },
+ {
+  "text": "slowly.",
+  "start": 39.873,
+  "end": 40.65
+ },
+ {
+  "text": "...Slower.",
+  "start": 42.535,
+  "end": 43.59
+ },
+ {
+  "text": "That's",
+  "start": 45.532,
+  "end": 45.7
+ },
+ {
+  "text": "why",
+  "start": 45.73,
+  "end": 45.82
+ },
+ {
+  "text": "your",
+  "start": 45.868,
+  "end": 46.06
+ },
+ {
+  "text": "years",
+  "start": 46.14,
+  "end": 46.54
+ },
+ {
+  "text": "go",
+  "start": 46.62,
+  "end": 46.78
+ },
+ {
+  "text": "faster",
+  "start": 46.86,
+  "end": 47.34
+ },
+ {
+  "text": "now.",
+  "start": 47.44,
+  "end": 47.82
+ },
+ {
+  "text": "There's",
+  "start": 48.06,
+  "end": 48.67
+ },
+ {
+  "text": "nothing",
+  "start": 48.72,
+  "end": 49.07
+ },
+ {
+  "text": "new",
+  "start": 49.15,
+  "end": 49.39
+ },
+ {
+  "text": "in",
+  "start": 49.443,
+  "end": 49.55
+ },
+ {
+  "text": "them",
+  "start": 49.598,
+  "end": 49.79
+ },
+ {
+  "text": "for",
+  "start": 49.89,
+  "end": 50.19
+ },
+ {
+  "text": "the",
+  "start": 50.21,
+  "end": 50.27
+ },
+ {
+  "text": "days",
+  "start": 50.366,
+  "end": 50.75
+ },
+ {
+  "text": "to",
+  "start": 50.803,
+  "end": 50.91
+ },
+ {
+  "text": "snag",
+  "start": 51.022,
+  "end": 51.47
+ },
+ {
+  "text": "on.",
+  "start": 51.577,
+  "end": 51.87
+ },
+ {
+  "text": "...I'm",
+  "start": 52.305,
+  "end": 52.71
+ },
+ {
+  "text": "running",
+  "start": 52.76,
+  "end": 53.11
+ },
+ {
+  "text": "out",
+  "start": 53.17,
+  "end": 53.35
+ },
+ {
+  "text": "of",
+  "start": 53.377,
+  "end": 53.43
+ },
+ {
+  "text": "new",
+  "start": 53.49,
+  "end": 53.67
+ },
+ {
+  "text": "things.",
+  "start": 53.75,
+  "end": 54.39
+ },
+ {
+  "text": "...It's",
+  "start": 55.79,
+  "end": 56.24
+ },
+ {
+  "text": "speeding",
+  "start": 56.293,
+  "end": 56.72
+ },
+ {
+  "text": "up.",
+  "start": 56.827,
+  "end": 57.2
+ },
+ {
+  "text": "...There's",
+  "start": 58.605,
+  "end": 59.04
+ },
+ {
+  "text": "a",
+  "start": 59.06,
+  "end": 59.08
+ },
+ {
+  "text": "little",
+  "start": 59.126,
+  "end": 59.4
+ },
+ {
+  "text": "left.",
+  "start": 59.496,
+  "end": 60.04
+ },
+ {
+  "text": "...When",
+  "start": 61.415,
+  "end": 61.635
+ },
+ {
+  "text": "did",
+  "start": 61.675,
+  "end": 61.795
+ },
+ {
+  "text": "you",
+  "start": 61.835,
+  "end": 61.955
+ },
+ {
+  "text": "last",
+  "start": 62.035,
+  "end": 62.355
+ },
+ {
+  "text": "do",
+  "start": 62.408,
+  "end": 62.515
+ },
+ {
+  "text": "something",
+  "start": 62.571,
+  "end": 63.075
+ },
+ {
+  "text": "for",
+  "start": 63.175,
+  "end": 63.475
+ },
+ {
+  "text": "the",
+  "start": 63.495,
+  "end": 63.555
+ },
+ {
+  "text": "first",
+  "start": 63.622,
+  "end": 63.955
+ },
+ {
+  "text": "time?",
+  "start": 64.035,
+  "end": 64.595
+ }
+]
