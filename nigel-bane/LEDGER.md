@@ -76,6 +76,7 @@ Views come from the engagement reviews. The user tracks followers in TikTok's ap
 | 2026-11-21 | ~22,800 (24,627 all-time minus 1,804 at the Oct 23 snapshot; plus ~10,600 from five non-Nigel "Gary vs Larry" posts on the same TikTok, Nov 13–17) | ~820 |
 | 2026-11-26 | ~25,300 (28,019 all-time minus 2,723 at the Oct 26 snapshot; the Gary vs Larry posts now have 11,632 and are left out) | ~700 |
 | 2026-12-01 | ~26,500 (33,950 all-time minus 7,405 at the Nov 1 snapshot; Gary vs Larry left out) | ~1,150 |
+| 2026-12-06 | ~25,500 (37,283 all-time minus 11,735 at the Nov 6 snapshot; Gary vs Larry left out) | ~750 |
 
 ## Four elements (C / R / E / T)
 Check this before scripting. Within any 3 days, don't repeat the command's wording, the area of life R lands on, the
@@ -286,6 +287,13 @@ D57–58: the corner line was drawn over Nigel; it is now behind him. Rule: anyt
 corners, the gap) draws BEFORE Nigel (`under_hook`); only things on him or in front of him (a creature on his body,
 water he stands in) draw after him (`draw_hook`).
 
+**2026-12-06 (cloud review, Days 51–55):** no under-performers; D51 (+1.13), D54 (+1.08) and D55 (+1.00) clear over;
+D51 drew 70 Instagram shares (the show's best by far). The snail's first two episodes (D54–55) both scored clear
+over. But TikTok views fell to ~750 a day: D51, D53 and D54 reached only 320–560 TikTok viewers. BIBLE: "Where we
+are" updated; new "Build on what works" notes (a creature he's tender with; rates up, reach patchy; D51's shares);
+verdicts on the love/fear rules. **Chapter 3's first arc written: the sand (D61–63)**, because D61 airs Dec 10 and there
+was no bank. Variation flags to avoid next: "one scene" two days running (D54–55); more hand commands.
+
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,
 "The viewer and Nigel"). Add a row for every episode from D54. "At stake" is the living thing the viewer is worried
@@ -300,6 +308,9 @@ about or fond of. "Hope" is where Nigel is: steady, shaken, lost, back. Rows mar
 | 58 | FEAR | Nigel in danger; closeness | Nigel (water at his ankles, then shins) | shaken | lifts their feet off the floor |
 | 59 *planned* | FEAR for him / LOVE | Nigel loses hope | Nigel (water at his chest) | lost | lies back |
 | 60 *planned* | LOVE | closeness payoff | Nigel (water at his chin) | back | knocks on the screen |
+| 61 *planned* | LOVE | tenderness (one grain) | the last grain, "today's" | back | watches under his hand |
+| 62 *planned* | FEAR | Nigel's days running out; a dare | the sand (will any be left) | shaken | does something new |
+| 63 *planned* | LOVE | letting go, gently | the last grain | steady | stays with him |
 
 Run D54–60: 4 LOVE-led, 2 FEAR-led, 1 both.
 

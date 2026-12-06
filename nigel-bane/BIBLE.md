@@ -18,11 +18,12 @@ confirm them in TikTok Studio → Creator Rewards before relying on them:
 - **AI label: never (user's decision, 2026-11-05, final).** Posts go out with the AI label off. Don't raise it
   again, and don't recommend turning it on.
 
-**Where we are (2026-12-01):**
-- TikTok: about 34,000 views in total for the show, about 26,500 of them in the last 30 days, gaining about 1,150 a
-  day (up from ~700; every one of D46–50 drew 900–1,000 views, the most even run so far).
+**Where we are (2026-12-06):**
+- TikTok: about 37,300 views in total for the show, about 25,500 of them in the last 30 days, gaining about 750 a day
+  (down from ~1,150: three of D51–55 drew only 320–560 TikTok views, though their like and watch rates were the best
+  the show has had).
 - Followers: the user tracks them in TikTok's app. Don't ask for them.
-- Needed: about 3,300 TikTok views a day, so roughly three times the current rate.
+- Needed: about 3,300 TikTok views a day, so roughly four times the current rate.
 - Followers come from viewers wanting the next episode. That is why prop arcs and recurring beats matter (see "Build on
   what works").
 
@@ -243,10 +244,20 @@ Compound what has already worked, rather than adding a new kind of thing each da
   **Strongest when Nigel himself is at stake on our side (review 2026-12-01):** D48 (he holds his breath until his
   fog clears from our screen; +0.88, best of D46–50, most Instagram views, saves and comments) and D49 (he needs your
   hand to stay till the line closes, "Please"; top TikTok views and shares of the batch). Low–medium confidence.
+- **A creature he's tender with (review 2026-12-06).** The first two episodes made under "The viewer and Nigel",
+  D54 (he waits on his stomach for the snail to come out; +1.08) and D55 (the snail crosses his hand to your finger on
+  the glass; +1.00, the best Instagram watch since D43), both scored clear over. Confirms the owner's "affection for
+  creatures" lever. Keep it about one arc in five so it stays special. Low–medium confidence (both young).
+- **Rates up, TikTok reach patchy (review 2026-12-06).** D51–55 have the best TikTok like and watch rates of the show,
+  but D51, D53 and D54 reached only 320–560 TikTok viewers against ~900–1,000 for D46–50, D52 and D55. Nothing in the
+  episodes separates the two groups (low confidence that the D53–54 voice differences played a part; the voice is
+  back to the old way since Dec 4). Judge episodes on rates; watch whether reach comes back.
 - **Catch the viewer in the act (review 2026-11-06).** A line about what the viewer is doing *right now*, while
   watching: "the face you're making right now, watching this" (D24), "Try to stop watching me" (D18), "it was you"
   (D20), "most people only ever see the word for you" (D12). These four have the highest shares/saves of the show and
-  average +0.99 overall. Put one in every episode's R. The three weakest episodes (D3, D9, D14) are about Nigel's own
+  average +0.99 overall. Put one in every episode's R. D51's "There's probably a photo of you like that. A summer,
+  years ago. Someone said you looked good." drew 70 Instagram shares, three times the show's best (review 2026-12-06;
+  one episode, low confidence): lines about how the viewer once looked to someone travel. The three weakest episodes (D3, D9, D14) are about Nigel's own
   situation instead.
 - **Dares and tests the viewer can actually do** (D18 "Try to stop watching me"). Confirmed by D41 (the viewer counts
   the steps out loud with him; +0.99, the best of Days 41–45, best watch on both platforms) and D42 (arms out to your
@@ -257,7 +268,9 @@ Compound what has already worked, rather than adding a new kind of thing each da
   overall / +0.32 TikTok against +0.29 / +0.16 for D36–42 (fresh numbers); TikTok likes per view 9.2% against 8.5%.
   A small improvement, mostly on TikTok (low–medium confidence). Avoid two "turn" episodes in a row. (D44's dip was
   first put down to loss themes close together; D47–48 were loss back to back and D48 was the batch best, so the
-  theme likely wasn't it. The one-arc-in-three cap on loss stays as a craft rule.)
+  theme likely wasn't it. The one-arc-in-three cap on loss stays as a craft rule.) **Judged 2026-12-06:** the love/fear
+  tension rule (D49 on) averages +0.58 overall / +0.67 TikTok for D49–53 against +0.38 / +0.28 for D43–48, and "The
+  viewer and Nigel" (D54 on) +1.04 / +0.72 for D54–55; both improvements, low–medium and low confidence.
 - **Tension from form:** D16's repeated open was an over-performer and got the most comments of any dread day. Use it
   on dread days. The first two dread days were positive overall (D16 +0.67, D23 +0.22); the next two were in the normal
   range but below the batch (D35 −0.07, D39 −0.25, the lowest TikTok views of Days 31–40), both quiet, flat-grey and
@@ -677,6 +690,41 @@ autopilot has lived more of your life than you have* · *you've already had your
 *Sunday night is grief for a day that isn't over*. Dread: the window is bricked over ("They bricked it up. Or I did. In
 my sleep.") · he hears his own voice whispering the opener when he isn't talking. Landing D90: he chooses the repeating
 day anyway; first gold eyes (flicker ~D84, full ~D88).
+
+### Ch 3 opening arc: the sand (D61–63, 3 episodes) — theme: *the days you won't remember* (written by the 2026-12-06 run; the owner can veto any episode before it airs)
+Levers: tenderness with something small (a single grain), a dare the viewer can do, letting go; the water arc before
+it carried danger, lost hope and the viewer reaching him, so the two arcs together cover all four. Lead feelings:
+LOVE, FEAR, LOVE. Theme family: time / your days (new). Prop: a small heap of sand by the corner, left behind when the
+flood went down (D60); it is new to the show. Each episode shows and names it ("The water left it."). It leaves on
+camera on D63, blown grain by grain through the hairline gap in the corner by the draught (D57: "There's air coming
+through."). Every grain is a day; he says so in each episode, so it reads cold.
+- **61 · `sifting` The hill (SAND 1/3, arrival) · LOVE** — *You've forgotten almost every day you've ever lived. You're
+  standing on all of them.* Morning, the floor dry. He sits by the little heap with a fistful of sand held up, letting
+  it run from the bottom of his fist in a thin stream onto the heap: an hourglass made of his hand. **Bridge:** every
+  grain is a day; he can't tell one from the next, and they all made the hill → the days you forgot are what you're
+  standing on. He wants to catch the last grain, "today's", on his fingertip.
+  **C:** "Watch. Right here, under my hand." · **T (love):** will he catch the last grain before it drops? He does,
+  holds it up to the glass: "That's today."
+  **R:** the turn · **Ending:** action + flat fact ("...You won't remember it either. ...It's still in the hill.")
+  **Feel for Nigel:** his care over one grain; something the flood left him.
+- **62 · `hurrying` Faster (SAND 2/3) · FEAR** — *Your years go faster because nothing new happens in them to snag on.*
+  Afternoon. A thin trickle of sand runs from the heap across the floor to the gap: the draught is taking it. It runs
+  faster whenever he keeps still. When he does something new (stands on one foot; hums a note he's never hummed;
+  lies down the wrong way round) it slows. **Bridge:** it goes slower when something's new → that's why your years go
+  faster: nothing new for them to snag on. He runs out of new things; it speeds up; a small heap is left at the cut.
+  **C:** "Do something you've never done. Right now. Anything." (the week's one dare) · **T (fear):** will any be left?
+  A little.
+  **R:** the test (he waits while you do it) · **Ending:** question ("When did you last do something for the first
+  time?")
+  **Feel for Nigel:** his frantic, deadpan new things; he is scared it all goes.
+- **63 · `slipping` Somebody has it (SAND 3/3, the sand leaves) · LOVE** — *There's a day you've forgotten completely
+  that someone else still remembers.* Evening. Only a few grains left, a thin line to the gap. He lies on his side by
+  it and stops trying to keep it. **Bridge:** the grains go out through the gap to somewhere he can't see, and they're
+  still somewhere → the days you forgot are still kept, by someone else. The last grain sits on his fingertip at the
+  gap; he lets the draught take it (exit).
+  **C:** "Stay with me. It's nearly gone." · **T (love):** will he let the last one go? He does.
+  **R:** someone else · **Ending:** caught ("...You just thought of someone. ...Didn't you.")
+  **Feel for Nigel:** he lets go of something he loved, gently, and is all right.
 
 **Ch 4 — The Other Window (D91–120) · Are there other minds?** Sonder, empathy, the people you'll never know. Prop: a far
 window across the way; a light; a figure (stays). Seeds: *everyone you passed today has a head as loud as yours* · *you're
