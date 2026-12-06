@@ -309,6 +309,12 @@ are" updated; new "Build on what works" notes (a creature he's tender with; rate
 verdicts on the love/fear rules. **Chapter 3's first arc written: the sand (D61–63)**, because D61 airs Dec 10 and there
 was no bank. Variation flags to avoid next: "one scene" two days running (D54–55); more hand commands.
 
+**2026-12-06 (cloud run, production):** D59 `floating`, D60 `surfacing` (Chapter 2 ends; the water drains after two
+knocks from our side), D61 `sifting`, D62 `hurrying`, D63 `slipping` (the sand arc, Chapter 3's opener, D61–63)
+voiced (five takes, ~3,080 credits, the old way) and made. D59–61 scheduled (Dec 8–10); D62–63 saved as dated drafts
+(Dec 11–12) because Buffer's 10 scheduled slots are full. The sand leaves on D63; the gap in the corner stays.
+**Next to make: D64**, the first episode after the sand arc; Chapter 3's next arc needs writing (BIBLE, Ch 3).
+
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,
 "The viewer and Nigel"). Add a row for every episode from D54. "At stake" is the living thing the viewer is worried
