@@ -814,3 +814,17 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 36.4 s (up on one foot, the trickle running to the gap).
 - **voice:** voiced 2026-12-06 the old way (no accent tag).
 - **script:** Hello? Is anyone out there? Do something you've never done. Right now. Anything. ...I'll wait. ...See the sand? The water left it, by the corner. There's a draught from the gap, and it's taking it. Grain by grain. It goes faster when I keep still. ...Watch. ...Now watch. ...Slower. It slows down when something's new. ...I've never turned round slowly. ...Slower. That's why your years go faster now. There's nothing new in them for the days to snag on. ...I'm running out of new things. ...It's speeding up. ...There's a little left. ...When did you last do something for the first time?
+
+### D63 · slipping · "Somebody has it" (sand 3/3, the sand leaves) · 2026-12-12 (Sat) · 64.0 s
+- **idea:** there's a day you've forgotten completely that someone else probably still has, word for word.
+- **you:** strong. "There's a day you've forgotten completely. Someone else probably still has it. Word for word. What you said. What you were wearing."
+- **first seconds:** going down onto his stomach by the last grains: "Stay with me. It's nearly gone."
+- **prop:** the last grains of the sand heap (D61–62), in a line to the hairline gap; they go one by one; the last one off his fingertip (exit).
+- **tension:** medium–strong, LOVE: will he let the last grain go? "...Go on." The draught takes it.
+- **visual:** one continuous shot at floor level; grains sliding into the gap one at a time; close on his fingertip at the gap.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: he lets go of something he loved, gently, and is all right.
+- **hook:** "...You just thought of someone. ...Didn't you." *Caught.*
+- **four elements:** C "Stay with me." · R someone else · E tender, melancholy · T will he let the last one go?
+- **cover:** 49.3 s (on his stomach by the last grain, eyes on it).
+- **voice:** voiced 2026-12-06 the old way (no accent tag).
+- **script:** Hello? Is anyone out there? Stay with me. It's nearly gone. ...There was a hill of sand here. The water left it. A draught's been taking it out through a gap in the corner, a grain at a time. These are the last ones. ...I tried to keep it. I can't. ...It's going somewhere I can't see. It's still somewhere. ...There's a day you've forgotten completely. Someone else probably still has it. Word for word. What you said. What you were wearing. ...Last one. On my finger. ...Go on. ...You just thought of someone. ...Didn't you.

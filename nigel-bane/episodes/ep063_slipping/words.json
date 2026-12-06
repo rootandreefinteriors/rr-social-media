@@ -1,0 +1,482 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.369,
+  "end": 0.56
+ },
+ {
+  "text": "Is",
+  "start": 0.96,
+  "end": 1.33
+ },
+ {
+  "text": "anyone",
+  "start": 1.387,
+  "end": 1.73
+ },
+ {
+  "text": "out",
+  "start": 1.79,
+  "end": 1.97
+ },
+ {
+  "text": "there?",
+  "start": 2.01,
+  "end": 2.37
+ },
+ {
+  "text": "Stay",
+  "start": 3.206,
+  "end": 3.27
+ },
+ {
+  "text": "with",
+  "start": 3.318,
+  "end": 3.51
+ },
+ {
+  "text": "me.",
+  "start": 3.617,
+  "end": 3.91
+ },
+ {
+  "text": "It's",
+  "start": 4.23,
+  "end": 4.76
+ },
+ {
+  "text": "nearly",
+  "start": 4.806,
+  "end": 5.08
+ },
+ {
+  "text": "gone.",
+  "start": 5.192,
+  "end": 6.085
+ },
+ {
+  "text": "...There",
+  "start": 7.085,
+  "end": 7.47
+ },
+ {
+  "text": "was",
+  "start": 7.53,
+  "end": 7.71
+ },
+ {
+  "text": "a",
+  "start": 7.79,
+  "end": 7.87
+ },
+ {
+  "text": "hill",
+  "start": 7.934,
+  "end": 8.19
+ },
+ {
+  "text": "of",
+  "start": 8.243,
+  "end": 8.35
+ },
+ {
+  "text": "sand",
+  "start": 8.478,
+  "end": 8.99
+ },
+ {
+  "text": "here.",
+  "start": 9.07,
+  "end": 9.55
+ },
+ {
+  "text": "The",
+  "start": 9.75,
+  "end": 10.16
+ },
+ {
+  "text": "water",
+  "start": 10.253,
+  "end": 10.72
+ },
+ {
+  "text": "left",
+  "start": 10.8,
+  "end": 11.12
+ },
+ {
+  "text": "it.",
+  "start": 11.2,
+  "end": 11.44
+ },
+ {
+  "text": "A",
+  "start": 12.355,
+  "end": 12.66
+ },
+ {
+  "text": "draught's",
+  "start": 12.76,
+  "end": 13.38
+ },
+ {
+  "text": "been",
+  "start": 13.412,
+  "end": 13.54
+ },
+ {
+  "text": "taking",
+  "start": 13.609,
+  "end": 14.02
+ },
+ {
+  "text": "it",
+  "start": 14.047,
+  "end": 14.1
+ },
+ {
+  "text": "out",
+  "start": 14.18,
+  "end": 14.42
+ },
+ {
+  "text": "through",
+  "start": 14.45,
+  "end": 14.66
+ },
+ {
+  "text": "a",
+  "start": 14.7,
+  "end": 14.74
+ },
+ {
+  "text": "gap",
+  "start": 14.84,
+  "end": 15.14
+ },
+ {
+  "text": "in",
+  "start": 15.193,
+  "end": 15.3
+ },
+ {
+  "text": "the",
+  "start": 15.32,
+  "end": 15.38
+ },
+ {
+  "text": "corner,",
+  "start": 15.46,
+  "end": 16.1
+ },
+ {
+  "text": "a",
+  "start": 16.42,
+  "end": 16.74
+ },
+ {
+  "text": "grain",
+  "start": 16.847,
+  "end": 17.38
+ },
+ {
+  "text": "at",
+  "start": 17.46,
+  "end": 17.62
+ },
+ {
+  "text": "a",
+  "start": 17.66,
+  "end": 17.7
+ },
+ {
+  "text": "time.",
+  "start": 17.812,
+  "end": 18.34
+ },
+ {
+  "text": "These",
+  "start": 19.393,
+  "end": 20.0
+ },
+ {
+  "text": "are",
+  "start": 20.04,
+  "end": 20.16
+ },
+ {
+  "text": "the",
+  "start": 20.18,
+  "end": 20.24
+ },
+ {
+  "text": "last",
+  "start": 20.336,
+  "end": 20.72
+ },
+ {
+  "text": "ones.",
+  "start": 20.816,
+  "end": 21.28
+ },
+ {
+  "text": "...I",
+  "start": 22.66,
+  "end": 23.02
+ },
+ {
+  "text": "tried",
+  "start": 23.1,
+  "end": 23.5
+ },
+ {
+  "text": "to",
+  "start": 23.527,
+  "end": 23.58
+ },
+ {
+  "text": "keep",
+  "start": 23.644,
+  "end": 23.9
+ },
+ {
+  "text": "it.",
+  "start": 24.007,
+  "end": 24.3
+ },
+ {
+  "text": "I",
+  "start": 25.215,
+  "end": 25.54
+ },
+ {
+  "text": "can't.",
+  "start": 25.64,
+  "end": 26.34
+ },
+ {
+  "text": "...It's",
+  "start": 27.66,
+  "end": 28.13
+ },
+ {
+  "text": "going",
+  "start": 28.197,
+  "end": 28.53
+ },
+ {
+  "text": "somewhere",
+  "start": 28.586,
+  "end": 29.09
+ },
+ {
+  "text": "I",
+  "start": 29.21,
+  "end": 29.33
+ },
+ {
+  "text": "can't",
+  "start": 29.41,
+  "end": 29.73
+ },
+ {
+  "text": "see.",
+  "start": 29.87,
+  "end": 30.37
+ },
+ {
+  "text": "It's",
+  "start": 30.743,
+  "end": 31.23
+ },
+ {
+  "text": "still",
+  "start": 31.31,
+  "end": 31.71
+ },
+ {
+  "text": "somewhere.",
+  "start": 31.798,
+  "end": 32.591
+ },
+ {
+  "text": "...There's",
+  "start": 34.01,
+  "end": 34.45
+ },
+ {
+  "text": "a",
+  "start": 34.53,
+  "end": 34.61
+ },
+ {
+  "text": "day",
+  "start": 34.69,
+  "end": 34.93
+ },
+ {
+  "text": "you've",
+  "start": 34.99,
+  "end": 35.25
+ },
+ {
+  "text": "forgotten",
+  "start": 35.322,
+  "end": 35.97
+ },
+ {
+  "text": "completely.",
+  "start": 36.05,
+  "end": 37.01
+ },
+ {
+  "text": "Someone",
+  "start": 37.17,
+  "end": 37.96
+ },
+ {
+  "text": "else",
+  "start": 38.04,
+  "end": 38.36
+ },
+ {
+  "text": "probably",
+  "start": 38.431,
+  "end": 39.0
+ },
+ {
+  "text": "still",
+  "start": 39.053,
+  "end": 39.32
+ },
+ {
+  "text": "has",
+  "start": 39.42,
+  "end": 39.72
+ },
+ {
+  "text": "it.",
+  "start": 39.8,
+  "end": 40.12
+ },
+ {
+  "text": "Word",
+  "start": 40.876,
+  "end": 41.62
+ },
+ {
+  "text": "for",
+  "start": 41.68,
+  "end": 41.86
+ },
+ {
+  "text": "word.",
+  "start": 41.972,
+  "end": 42.5
+ },
+ {
+  "text": "What",
+  "start": 42.74,
+  "end": 43.36
+ },
+ {
+  "text": "you",
+  "start": 43.42,
+  "end": 43.6
+ },
+ {
+  "text": "said.",
+  "start": 43.712,
+  "end": 44.24
+ },
+ {
+  "text": "What",
+  "start": 44.496,
+  "end": 45.14
+ },
+ {
+  "text": "you",
+  "start": 45.18,
+  "end": 45.3
+ },
+ {
+  "text": "were",
+  "start": 45.332,
+  "end": 45.46
+ },
+ {
+  "text": "wearing.",
+  "start": 45.54,
+  "end": 46.18
+ },
+ {
+  "text": "...Last",
+  "start": 48.105,
+  "end": 48.52
+ },
+ {
+  "text": "one.",
+  "start": 48.64,
+  "end": 49.16
+ },
+ {
+  "text": "On",
+  "start": 49.545,
+  "end": 49.91
+ },
+ {
+  "text": "my",
+  "start": 49.99,
+  "end": 50.15
+ },
+ {
+  "text": "finger.",
+  "start": 50.219,
+  "end": 50.79
+ },
+ {
+  "text": "...Go",
+  "start": 52.185,
+  "end": 52.61
+ },
+ {
+  "text": "on.",
+  "start": 52.717,
+  "end": 53.09
+ },
+ {
+  "text": "...You",
+  "start": 56.53,
+  "end": 56.83
+ },
+ {
+  "text": "just",
+  "start": 56.958,
+  "end": 57.47
+ },
+ {
+  "text": "thought",
+  "start": 57.55,
+  "end": 58.11
+ },
+ {
+  "text": "of",
+  "start": 58.137,
+  "end": 58.19
+ },
+ {
+  "text": "someone.",
+  "start": 58.26,
+  "end": 58.83
+ },
+ {
+  "text": "...Didn't",
+  "start": 60.39,
+  "end": 61.02
+ },
+ {
+  "text": "you.",
+  "start": 61.08,
+  "end": 61.42
+ }
+]
