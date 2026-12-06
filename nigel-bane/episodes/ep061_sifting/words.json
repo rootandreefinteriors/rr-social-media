@@ -1,0 +1,497 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.427,
+  "end": 0.64
+ },
+ {
+  "text": "Is",
+  "start": 0.987,
+  "end": 1.44
+ },
+ {
+  "text": "anyone",
+  "start": 1.497,
+  "end": 1.84
+ },
+ {
+  "text": "out",
+  "start": 1.9,
+  "end": 2.08
+ },
+ {
+  "text": "there?",
+  "start": 2.133,
+  "end": 2.48
+ },
+ {
+  "text": "Watch.",
+  "start": 3.607,
+  "end": 4.145
+ },
+ {
+  "text": "Right",
+  "start": 4.145,
+  "end": 4.61
+ },
+ {
+  "text": "here,",
+  "start": 4.69,
+  "end": 5.09
+ },
+ {
+  "text": "under",
+  "start": 5.25,
+  "end": 5.98
+ },
+ {
+  "text": "my",
+  "start": 6.06,
+  "end": 6.22
+ },
+ {
+  "text": "hand.",
+  "start": 6.3,
+  "end": 6.7
+ },
+ {
+  "text": "...It's",
+  "start": 8.095,
+  "end": 8.7
+ },
+ {
+  "text": "sand.",
+  "start": 8.812,
+  "end": 9.5
+ },
+ {
+  "text": "The",
+  "start": 9.84,
+  "end": 10.15
+ },
+ {
+  "text": "water",
+  "start": 10.23,
+  "end": 10.63
+ },
+ {
+  "text": "left",
+  "start": 10.71,
+  "end": 11.03
+ },
+ {
+  "text": "it",
+  "start": 11.083,
+  "end": 11.19
+ },
+ {
+  "text": "when",
+  "start": 11.238,
+  "end": 11.43
+ },
+ {
+  "text": "it",
+  "start": 11.457,
+  "end": 11.51
+ },
+ {
+  "text": "went",
+  "start": 11.558,
+  "end": 11.75
+ },
+ {
+  "text": "down.",
+  "start": 11.846,
+  "end": 12.39
+ },
+ {
+  "text": "A",
+  "start": 12.755,
+  "end": 13.03
+ },
+ {
+  "text": "little",
+  "start": 13.076,
+  "end": 13.35
+ },
+ {
+  "text": "hill,",
+  "start": 13.446,
+  "end": 14.15
+ },
+ {
+  "text": "by",
+  "start": 14.257,
+  "end": 14.47
+ },
+ {
+  "text": "the",
+  "start": 14.51,
+  "end": 14.63
+ },
+ {
+  "text": "corner.",
+  "start": 14.71,
+  "end": 15.27
+ },
+ {
+  "text": "I",
+  "start": 15.655,
+  "end": 15.96
+ },
+ {
+  "text": "let",
+  "start": 16.02,
+  "end": 16.2
+ },
+ {
+  "text": "it",
+  "start": 16.253,
+  "end": 16.36
+ },
+ {
+  "text": "run",
+  "start": 16.44,
+  "end": 16.68
+ },
+ {
+  "text": "out",
+  "start": 16.72,
+  "end": 16.84
+ },
+ {
+  "text": "of",
+  "start": 16.893,
+  "end": 17.0
+ },
+ {
+  "text": "my",
+  "start": 17.053,
+  "end": 17.16
+ },
+ {
+  "text": "fist,",
+  "start": 17.288,
+  "end": 17.88
+ },
+ {
+  "text": "like",
+  "start": 17.96,
+  "end": 18.28
+ },
+ {
+  "text": "a",
+  "start": 18.32,
+  "end": 18.36
+ },
+ {
+  "text": "clock.",
+  "start": 18.48,
+  "end": 19.16
+ },
+ {
+  "text": "Every",
+  "start": 20.24,
+  "end": 20.93
+ },
+ {
+  "text": "grain",
+  "start": 21.01,
+  "end": 21.41
+ },
+ {
+  "text": "is",
+  "start": 21.463,
+  "end": 21.57
+ },
+ {
+  "text": "a",
+  "start": 21.61,
+  "end": 21.65
+ },
+ {
+  "text": "day.",
+  "start": 21.81,
+  "end": 22.37
+ },
+ {
+  "text": "...I",
+  "start": 23.745,
+  "end": 24.14
+ },
+ {
+  "text": "can't",
+  "start": 24.2,
+  "end": 24.54
+ },
+ {
+  "text": "tell",
+  "start": 24.588,
+  "end": 24.78
+ },
+ {
+  "text": "one",
+  "start": 24.86,
+  "end": 25.1
+ },
+ {
+  "text": "from",
+  "start": 25.148,
+  "end": 25.34
+ },
+ {
+  "text": "the",
+  "start": 25.36,
+  "end": 25.42
+ },
+ {
+  "text": "next.",
+  "start": 25.564,
+  "end": 26.3
+ },
+ {
+  "text": "They",
+  "start": 26.492,
+  "end": 27.03
+ },
+ {
+  "text": "just",
+  "start": 27.094,
+  "end": 27.35
+ },
+ {
+  "text": "go.",
+  "start": 27.537,
+  "end": 27.99
+ },
+ {
+  "text": "...You've",
+  "start": 29.645,
+  "end": 30.14
+ },
+ {
+  "text": "lived",
+  "start": 30.207,
+  "end": 30.54
+ },
+ {
+  "text": "thousands",
+  "start": 30.612,
+  "end": 31.26
+ },
+ {
+  "text": "of",
+  "start": 31.313,
+  "end": 31.42
+ },
+ {
+  "text": "days.",
+  "start": 31.548,
+  "end": 32.22
+ },
+ {
+  "text": "You've",
+  "start": 32.44,
+  "end": 33.01
+ },
+ {
+  "text": "forgotten",
+  "start": 33.066,
+  "end": 33.57
+ },
+ {
+  "text": "almost",
+  "start": 33.639,
+  "end": 34.05
+ },
+ {
+  "text": "all",
+  "start": 34.11,
+  "end": 34.29
+ },
+ {
+  "text": "of",
+  "start": 34.343,
+  "end": 34.45
+ },
+ {
+  "text": "them.",
+  "start": 34.514,
+  "end": 34.93
+ },
+ {
+  "text": "Not",
+  "start": 35.23,
+  "end": 35.67
+ },
+ {
+  "text": "just",
+  "start": 35.734,
+  "end": 35.99
+ },
+ {
+  "text": "the",
+  "start": 36.03,
+  "end": 36.15
+ },
+ {
+  "text": "dull",
+  "start": 36.214,
+  "end": 36.47
+ },
+ {
+  "text": "ones.",
+  "start": 36.582,
+  "end": 37.19
+ },
+ {
+  "text": "Whole",
+  "start": 37.337,
+  "end": 38.07
+ },
+ {
+  "text": "birthdays.",
+  "start": 38.174,
+  "end": 39.27
+ },
+ {
+  "text": "...You're",
+  "start": 40.365,
+  "end": 40.79
+ },
+ {
+  "text": "standing",
+  "start": 40.861,
+  "end": 41.43
+ },
+ {
+  "text": "on",
+  "start": 41.483,
+  "end": 41.59
+ },
+ {
+  "text": "them",
+  "start": 41.622,
+  "end": 41.75
+ },
+ {
+  "text": "anyway.",
+  "start": 41.83,
+  "end": 42.39
+ },
+ {
+  "text": "...I",
+  "start": 43.985,
+  "end": 44.29
+ },
+ {
+  "text": "want",
+  "start": 44.354,
+  "end": 44.61
+ },
+ {
+  "text": "to",
+  "start": 44.637,
+  "end": 44.69
+ },
+ {
+  "text": "catch",
+  "start": 44.757,
+  "end": 45.09
+ },
+ {
+  "text": "the",
+  "start": 45.13,
+  "end": 45.25
+ },
+ {
+  "text": "last",
+  "start": 45.314,
+  "end": 45.57
+ },
+ {
+  "text": "one.",
+  "start": 45.65,
+  "end": 46.13
+ },
+ {
+  "text": "Today's.",
+  "start": 46.357,
+  "end": 47.995
+ },
+ {
+  "text": "...Nearly.",
+  "start": 48.995,
+  "end": 50.09
+ },
+ {
+  "text": "...Got",
+  "start": 52.166,
+  "end": 52.386
+ },
+ {
+  "text": "it.",
+  "start": 52.493,
+  "end": 52.866
+ },
+ {
+  "text": "...That's",
+  "start": 54.255,
+  "end": 54.876
+ },
+ {
+  "text": "today.",
+  "start": 54.956,
+  "end": 55.516
+ },
+ {
+  "text": "...You",
+  "start": 56.916,
+  "end": 57.326
+ },
+ {
+  "text": "won't",
+  "start": 57.366,
+  "end": 57.566
+ },
+ {
+  "text": "remember",
+  "start": 57.619,
+  "end": 58.046
+ },
+ {
+  "text": "it",
+  "start": 58.099,
+  "end": 58.206
+ },
+ {
+  "text": "either.",
+  "start": 58.275,
+  "end": 58.766
+ },
+ {
+  "text": "...It's",
+  "start": 59.946,
+  "end": 60.516
+ },
+ {
+  "text": "still",
+  "start": 60.569,
+  "end": 60.836
+ },
+ {
+  "text": "in",
+  "start": 60.889,
+  "end": 60.996
+ },
+ {
+  "text": "the",
+  "start": 61.016,
+  "end": 61.076
+ },
+ {
+  "text": "hill.",
+  "start": 61.156,
+  "end": 61.716
+ }
+]

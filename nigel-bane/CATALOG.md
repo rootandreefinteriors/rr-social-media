@@ -772,3 +772,31 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 53.5 s (floating beside the tally's top row, the water just under it).
 - **voice:** voiced 2026-12-06 the old way (Roboto, eleven_v3, the Nov flow, one take, plain tags, no accent tag).
 - **script:** Hello? Is anyone out there? Lie back. Let your arms go. ...Like this. ...The water's at my chest. It comes in through a gap in the corner. I held it shut for a whole day. It didn't help. So I lay down on it. And it holds me up. ...It's easy. That's the strange part. Those marks on the wall are my days. One for each. The water's going over them. ...There goes another one. The day you stopped trying for something, it probably didn't feel like losing. It felt like this. Like lying back. ...What did you stop trying for? ...It's nearly at the top ones. My first days. ...It stopped. ...Okay. You can sit up. ...I'm going to stay like this a bit.
+
+### D60 · surfacing · "Knock" (water 3/3, CHAPTER 2 END; the water leaves) · 2026-12-09 (Wed) · 63.7 s
+- **idea:** there's probably somebody who'd answer if you knocked; you just haven't knocked in a while.
+- **you:** strong. "There's probably somebody who'd answer if you knocked. You just haven't knocked in a while. It's been so long it feels too late."
+- **first seconds:** on his toes, the water at his chin: "Knock on your screen. Please. Twice."
+- **prop:** the flood water (in through the gap in the corner); it drains away on camera (exit); the tally comes back out of it.
+- **tension:** strong, FEAR then LOVE: will anyone answer before it reaches his mouth? In the silence after "...Knock." two knocks come from our side of the glass.
+- **visual:** one continuous shot; close in for the silence; the frame shivers with each knock; his palm on the glass (a print stays); out wide as the water drains to a wet floor; rain stops, stars.
+- **dread:** no. Lead feeling: LOVE (the closeness payoff). First knock from our side since D20. Never explained.
+- **hook:** "Here is just wherever somebody answers." *Aphorism* (the chapter landing; the one allowed in this stretch).
+- **four elements:** C "Knock on your screen." · R the test · E frightened, then tender · T will anyone answer before it reaches his mouth?
+- **cover:** 31.5 s (close on his face in the silence after the knocks, eyes wide, water at his chin).
+- **voice:** voiced 2026-12-06 the old way (no accent tag).
+- **script:** Hello? Is anyone out there? Knock on your screen. Please. Twice. ...The water's at my chin. It comes in through the corner, and it hasn't stopped. I'm on my toes. ...I'm not asking you to get me out. You can't. Nobody can reach in here. I just want to know somebody's there. ...Knock. ...Was that you? ...That was you. ...I felt it, through the glass. ...It's going down. Past my neck. My chest. My hands. ...There's the floor. There's probably somebody who'd answer if you knocked. You just haven't knocked in a while. It's been so long it feels too late. ...Here is just wherever somebody answers.
+
+### D61 · sifting · "The hill" (sand 1/3, arrival; Chapter 3 opens) · 2026-12-10 (Thu) · 64.2 s
+- **idea:** you've lived thousands of days and forgotten almost all of them; you're standing on them anyway.
+- **you:** strong. "You've lived thousands of days. You've forgotten almost all of them. Not just the dull ones. Whole birthdays."
+- **first seconds:** sitting down by the heap, a fist held over it, sand running out of the bottom: "Watch. Right here, under my hand."
+- **prop:** a small heap of sand by the corner, left when the flood went down (new to the show); arrives here, leaves through the gap on D63.
+- **tension:** medium–strong, LOVE: will he catch the last grain, "today's", before it drops? His fingertip under the fist; the stream thins; it lands on his finger.
+- **visual:** one continuous shot; the stream from his fist onto the heap (an hourglass made of his hand); close on the fist and finger for the catch; the grain held up to the glass.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: his care over one grain.
+- **hook:** "...You won't remember it either. ...It's still in the hill." *Action + flat fact.*
+- **four elements:** C "Watch. Right here, under my hand." · R the turn · E tender, hushed · T will he catch the last grain?
+- **cover:** 45.4 s (sitting by the heap, the stream running from his fist).
+- **voice:** voiced 2026-12-06 the old way (no accent tag).
+- **script:** Hello? Is anyone out there? Watch. Right here, under my hand. ...It's sand. The water left it when it went down. A little hill, by the corner. I let it run out of my fist, like a clock. Every grain is a day. ...I can't tell one from the next. They just go. ...You've lived thousands of days. You've forgotten almost all of them. Not just the dull ones. Whole birthdays. ...You're standing on them anyway. ...I want to catch the last one. Today's. ...Nearly. ...Got it. ...That's today. ...You won't remember it either. ...It's still in the hill.
