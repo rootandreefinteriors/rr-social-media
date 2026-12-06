@@ -1,20 +1,20 @@
 {
  "show": "let the comments decide",
- "day": 44,
+ "day": 45,
  "last_episode": {
-  "day": 44,
-  "type": "comment",
-  "folder": "episodes/ep044",
-  "video": "videos/day044.mp4",
-  "posted_at": "2026-12-05T19:00-05:00 (scheduled)",
+  "day": 45,
+  "type": "waiting",
+  "folder": "episodes/ep045",
+  "video": "videos/day045.mp4",
+  "posted_at": "2026-12-06T19:00-05:00 (scheduled)",
   "buffer": {
-   "tiktok": "6b1467028f3fff7d72806e75",
-   "instagram": "6b1467051c202fc1dc184f20"
+   "tiktok": "6b15b35953f3e69d92e251e9",
+   "instagram": "6b15b35c53f3e69d92e2525b"
   },
-  "note": "Buffer uses the commit-pinned raw URL @df5426f."
+  "note": "Buffer uses the commit-pinned raw URL @027d015."
  },
  "ask_since_day": 44,
- "waiting_streak": 0,
+ "waiting_streak": 1,
  "world": {
   "location": "THE OBSERVATION DECK OF THE TALLEST TOWER IN BIG CITY, AT NIGHT (day 44): ep044 deck_world(): night sky with stars, panorama() of the endless lit city (horizon at FLOOR_Y-900, night=1, lights=1), dark deck floor at FLOOR_Y-140 with a railing; the deck ELEVATOR box at ELV_X=DECK-1400 (DECK=110000000; floor 200). JERRY at REX_D=DECK-700 facing right. Him at HXD=DECK+520 (the ask). S.floor=False. The tower (TX in BIG CITY, ep044 tower_city) stands on the harbour promenade; the private island is far out at sea (left behind).",
   "companions": [
@@ -58,7 +58,7 @@
    "climbed the tallest tower in BIG CITY (day 44): rode Jerry across the sea from the private island (a seagull sat on his head), the elevator line was 6 HRS so he climbed the outside with suction cups (an office worker stared at him over his coffee; a gust popped a cup and he dangled), hauled himself onto the spire's tip, looked out at a city that goes to the horizon, eyes wide, real small smile; watched the sun set and the lights come on; king-of-the-world pose. Jerry took the elevator. Looks normal."
   ],
   "notes": "Justin, 2026-11-09: his 11-08 note meant don't END episodes with new characters unless the comment asks for them. The girlfriend, baby and kitten are back as of day 18. The kitten doesn't need to ride on his head. | 2026-11-22: days 24-30 aired as 'day N · still waiting' re-posts of the day 23 video (those runs never committed state); the day count now follows the public captions (day 31).",
-  "sign_line": "STILL HERE."
+  "sign_line": "STILL UP HERE."
  },
  "used_comments": [
   "Beat Mc in hardcore mode:)",
@@ -282,6 +282,11 @@
    "day": 44,
    "type": "comment",
    "summary": "TikTok @rymanyegrovo (0 likes): 'go to a city climb the tallest tower and admire how big the city is' -> private island: reads the card, a skyline peeks over the jet; rides Jerry across the sea (seagull on his head) -> BIG CITY harbour, Jerry shakes off like a dog; THE TALLEST TOWER: camera tilts up 200 floors; elevator line WAIT 6 HRS (Jerry queues); suction cups from the hip; climbs the glass: office worker sips coffee and stares; Jerry can't climb (tiny arms); faster through the clouds; gust pops a cup, dangles (wide: a speck on the tower), slaps it back; sprint; hauls onto the spire tip, wobble; pull-out: the city to the horizon, the island a speck at sea; close-up: eyes widen, real smile; sunset, the lights come on across the city; king-of-the-world pose; DING - Jerry corks out of the deck elevator; he drops down beside it; ask on the observation deck at night (61.3 s)"
+  },
+  {
+   "day": 45,
+   "type": "waiting",
+   "summary": "No qualifying comment on the day 44 posts (only TikTok @squidstockbob 'Travel to America and see the World Trade Center' - hidden by the platform and references a real attack; skipped). Waiting episode on the OBSERVATION DECK at night (ep044 deck drawn frozen at its ask; camera on him + the lit city, Jerry/elevator just off frame left); holds the sign, writes STILL UP HERE. (21.0 s)"
   }
  ]
 }
