@@ -1,300 +1,305 @@
 {
- "show": "let the comments decide",
- "day": 46,
- "last_episode": {
-  "day": 46,
-  "type": "comment",
-  "folder": "episodes/ep046",
-  "video": "videos/day046.mp4",
-  "posted_at": "2026-12-07T19:00-05:00 (scheduled)",
-  "buffer": {
-   "tiktok": "6b170874bfc51c0582ed0857",
-   "instagram": "6b170877ae38af81a413cf13"
+  "show": "let the comments decide",
+  "day": 47,
+  "last_episode": {
+    "day": 47,
+    "type": "waiting",
+    "folder": "episodes/ep047",
+    "video": "videos/day047.mp4",
+    "posted_at": "2026-12-08T19:00-05:00 (scheduled)",
+    "buffer": {
+      "tiktok": "6b185799a80e1f4a25d3195c",
+      "instagram": "6b18579da80e1f4a25d31b5e"
+    },
+    "note": "Buffer uses the commit-pinned raw URL @65df790."
   },
-  "note": "Buffer uses the commit-pinned raw URL @a3511e3."
- },
- "ask_since_day": 46,
- "waiting_streak": 0,
- "world": {
-  "location": "THE END OF THE ANTENNA, IN SPACE, AT SUNRISE (day 46): ep046 tip_world(): black space + stars, the sun upper right (TIPX+760, FLOOR_Y-1640), the day-side EARTH filling the lower frame (earth(), top at EARTH_TOP=FLOOR_Y-1500, R=5200), the red/white mast going down out of frame below a grey cap at FLOOR_Y+10, the blinking red beacon on a stalk at TIPX+330 with the END OF ANTENNA plate, his FLAG planted at FLAG_X=TIPX+175 (his own face on it), the SPACE STATION drifting at (SX1, SY) upper left with the astronaut's blind down. TIPX=160000000; him at TIPX (the ask). S.floor=False. Keep his limbs in front of the bright Earth (black ink disappears on black space). The antenna rises from the tallest tower in BIG CITY (now ~a hair-thin line from the city to space).",
-  "companions": [
-   "JERRY, his T. rex (O.draw_trex, scale 1.35) - named day 34; HELLO MY NAME IS JERRY sticker; SADDLE; loves potatoes; scared of asteroids and aliens; no helmet since day 41; squeezed into the private jet's door and corked out onto the island (day 42); waded him across the sea to BIG CITY, can't climb (tiny arms), took the elevator to the observation deck and corked out of it (day 44); day 46: pressed the antenna's EXTEND button with his snout (tiny arms) and is still on the observation deck at the bottom of the antenna, far below (not with him)",
-   "at home in the backyard (left behind, not shown): TATER (alien kitty, day 41) and TOT (black kitten), asleep in Jerry's old fishbowl helmet next to their cat house; his wife + baby inside the house",
-   "left behind (never going back): the backyard/home, the PRIVATE TERMINAL tarmac; Mars (truck depot, alien kitty rescue, barber-bot, rover); on Earth: the pterodactyls, the goth girls, his son"
+  "ask_since_day": 46,
+  "waiting_streak": 1,
+  "world": {
+    "location": "THE END OF THE ANTENNA, IN SPACE, AT SUNRISE (day 46): ep046 tip_world(): black space + stars, the sun upper right (TIPX+760, FLOOR_Y-1640), the day-side EARTH filling the lower frame (earth(), top at EARTH_TOP=FLOOR_Y-1500, R=5200), the red/white mast going down out of frame below a grey cap at FLOOR_Y+10, the blinking red beacon on a stalk at TIPX+330 with the END OF ANTENNA plate, his FLAG planted at FLAG_X=TIPX+175 (his own face on it), the SPACE STATION drifting at (SX1, SY) upper left with the astronaut's blind down. TIPX=160000000; him at TIPX (the ask). S.floor=False. Keep his limbs in front of the bright Earth (black ink disappears on black space). The antenna rises from the tallest tower in BIG CITY (now ~a hair-thin line from the city to space).",
+    "companions": [
+      "JERRY, his T. rex (O.draw_trex, scale 1.35) - named day 34; HELLO MY NAME IS JERRY sticker; SADDLE; loves potatoes; scared of asteroids and aliens; no helmet since day 41; squeezed into the private jet's door and corked out onto the island (day 42); waded him across the sea to BIG CITY, can't climb (tiny arms), took the elevator to the observation deck and corked out of it (day 44); day 46: pressed the antenna's EXTEND button with his snout (tiny arms) and is still on the observation deck at the bottom of the antenna, far below (not with him)",
+      "at home in the backyard (left behind, not shown): TATER (alien kitty, day 41) and TOT (black kitten), asleep in Jerry's old fishbowl helmet next to their cat house; his wife + baby inside the house",
+      "left behind (never going back): the backyard/home, the PRIVATE TERMINAL tarmac; Mars (truck depot, alien kitty rescue, barber-bot, rover); on Earth: the pterodactyls, the goth girls, his son"
+    ],
+    "props": [
+      "day 46: a FLAG with his own face on it, planted at the end of the antenna; the END OF ANTENNA plate + red beacon at the tip; the antenna EXTEND/RETRACT panel is on the observation deck (Jerry at it)",
+      "THE PRIVATE JET (N-JUST-ME): parked on the private island, nose on the palm (left behind, visible as a speck from the tower top)",
+      "a western saddle - on Jerry",
+      "two red SUCTION CUPS: stuck on the tower's spire (left there, day 44)",
+      "left at home: the rocket, the cat house, two fishbowl helmets; MARS TRUCKING CO. left on Mars; the RING IS DESTROYED (day 10); the DARK MAGIC spellbook was used up (day 22)"
+    ],
+    "traits": [
+      "beat the block game on hardcore with half a heart (day 4)",
+      "ate a billion burgers, which launched him into space on a cartoon poop jet; belly deflated back to a stick (day 5)",
+      "rocked a mom's baby to sleep and fell asleep holding it; she kissed him on the cheek and he blushed (day 6). The mom (O.draw_mom: long brown hair + bun, pink dress) shops at the burger place - callback possible",
+      "EXPELLED FOREVER from wizard school (day 7): read his acceptance letter, sprinted into the 9 3/4 wall and bounced off, used the door in the wall instead, the giant talking hat found no brain in his head (hello... echoed) and blasted him into the empty white room",
+      "flew a plane (day 8): took off from the FLIGHT SCHOOL airfield, looped until he went green, climbed out of the atmosphere into space, puked a zero-g blob (back to normal), fell back down on fire and planted the plane nose-first in the field; the flaming puke landed next to him. He looks completely normal again (no soot, no tint).",
+      "went to green hill (day 9): collected rings deadpan, ran until his legs were a blur wheel, ran a giant loop, RINGS 999, blasted past the GOAL sign and skidded to a stop; victory stance with a peace sign; the most harmless little ladybug robot puttered up, poked him and knocked him flat on his back; every ring burst out of him (RINGS 0). Looks normal.",
+      "took the ring to mordor (day 10, re-cut 2): snatched the last ring on green hill, ran to the black gate (ONE DOES NOT SIMPLY WALK INTO MORDOR), whistled up a giant eagle; when the eye's searchlight closed in he put the ring on and went invisible, so the beam locked on the eagle carrying a floating ring, and the eagle dropped him into the volcano; he dropped the ring into the lava and nearly went in after it (speed-game reflex), it melted; the eye blew up, the tower fell, the volcano fired him out into the rubble; the eagle showed up after it was all over. He lives in Mordor now. Looks normal.",
+      "built a CAT RESCUE SHELTER and was happy about it (day 11, re-cut): ran out of Mordor into a sunny town, found a black kitten in a FREE KITTEN box (slow blinks), built the shelter, rescued a cat from a tree and a line of kittens, fed them (one can - every head turned), they chose the box over the fancy bed, a cat pushed his mug off the shelf (he caught it), on adoption day the mom from day 6 adopted the orange cat, he stamped ADOPTED on every photo - the last was the kitten's, so he adopted it. Real smile. It rides on his head now. Looks normal.",
+      "took his cat to the theme park (day 12): ran from the town into FUN PARK; teacups - the kitten batted the wheel until it spun crazy fast and he laughed for real, then dizzy; YOU MUST BE THIS TALL - short by a hair until the kitten sat up on his head (DING); THE BIG ONE coaster: lift hill, hang at the top, the kitten's slow blink gave him the nerve, arms up (despite KEEP ARMS AND LEGS INSIDE), drop, two loops, airtime, FLASH; the RIDE PHOTO shows him screaming with joy and the kitten bored. Looks normal.",
+      "went to the movies (day 13): ran out of FUN PARK's back gate (BYE NOW!) to MEGAPLEX 30 (EXPLOSION 7, TONIGHT ONLY); NO PETS - he put a tiny cowboy hat on the kitten and the usher stared him down but let it slide; SMALL popcorn $47.50, taller than him; the card reader asked for a tip and he pressed 30% ($61.75) under the cashier's stare; in an empty theater a giant in a top hat sat right in front of him (leaning didn't help); 47 previews, ate all the popcorn before the movie; pulled out a periscope and watched EXPLOSION 7 over the hat (car, building blows up, car jumps the fireball); the tall guy got up and left at THE END. Looks normal.",
+      "went to the white party (day 14): a black car took him up an endless driveway to a mansion; the doors opened by themselves; passed the ALL WHITE dress code by being a white stick figure; ate one canape; the host (white suit, shades, gold chain) tapped him on the shoulder, staredown, pulled out a bottle of baby oil and chased him through the west wing doors; he slid under the champagne table, the host wiped out into the champagne tower; he escaped into the car; the party favor was a tiny baby oil, tossed out the window. Looks normal.",
+      "was told to be happy (day 15, 'Seja feliz'): the black car dropped him at a sunny beach and left; he couldn't smile, a finger smile flopped, a seagull stole his whole ice-cream cone, a little rain cloud appeared over his head and followed him, lightning hit the sand next to him; he sat in the rain; the cloud's gust gave him the idea of a kite; it yanked him up through the cloud into the sun - he laughed for real, looped; the abandoned cloud rained out into a rainbow, the wind died, he slid down the rainbow and landed in the sand; the seagull dropped the same cone back, he caught it and ate it. Huge real grin. Looks normal.",
+      "got a girlfriend and had a baby - and lost them (day 17, alt cut): ran off the beach into a park; she walked past his rose; the spaghetti kiss; the stork made him SIGN HERE and dropped the baby in his lap; montage: SOLD sign, slow dance, fridge photo, couch cuddle; record scratch; he gamed while she bounced the crying baby; he put one more plate on the tower of dishes; she vacuumed in front of his game and the cord unplugged the TV; he snuck in at 3 AM and she clicked on the lamp; the argument; WE NEED TO TALK; she left with the baby, then came back for the couch. He shrugged and sat down on the floor to play video games. Looks normal.",
+      "hit the lottery for 10 million and got his family back (day 18, re-cut): one $1 ticket at a corner store, every number matched on the store TV (4 8 15 16 23 42), JACKPOT; the clerk fainted and came back with a giant check; he held it over his head under her window - she shut the curtain; he dropped his game controller in the trash and proposed with a ring box; she said yes; they carried the couch back home together; the black kitten wandered in and curled up between them. Looks normal.",
+      "raised his kid to be the next LeBron (day 19): took the baby to a neighbourhood court; days and nights whipped by and the kid grew each time - toddler granny shot bonked Dad, the crossover broke Dad's ankles, THE CHOSEN ONE cover slapped Dad's face, the teen dunked, the grown kid chased Dad down and pinned his layup on the board; at THE FINALS the chalk toss swallowed Dad (still white), GAME 7 down one at 0:05, the kid took off from the free-throw line and shattered the backboard, 102-101; he handed Dad the trophy and it flattened him. Small real smile. Looks normal.",
+      "took his wife out on a date (day 20): ran from the Finals (late - she waited under the street clock at 9:47), gave her a rose and this time she took it; LE FANCY: WATER $40, AIR (FRENCH) $95, one violinist then three crammed around his chair, one pea each under silver domes, a receipt that unrolled out of the room, TOTAL $4,817.00; he paid $1, the waiter pointed at the door, he was thrown out in a cannonball into a hot dog cart (KABOOM, hot dogs rained down); she came out and laughed for real, sat with him on the curb eating hot dogs, head on his shoulder; the violinists followed them out. Looks normal.",
+      "bought the console and the game (day 21, '@thatboypiwko: Go buy a ps5 and gta 6'): ran from the LE FANCY curb (she nodded go) to GAME CAVE; it was NOV 12 and the game comes out NOV 19, so he sat down first in line; days flickered by, the line grew, pizza boxes stacked up; at 11:59 the clerk came out with a sign: DELAYED (heartbeat, push-in, eye twitch) - wrong side: OPEN, 12:00; the line stampeded right over him; inside only the LAST ONE was left, $569.98; he paid with a sock of pennies that buried the counter and the clerk; lifted the boxes overhead in a beam of light (small real smile); at the demo TV: UPDATE 1 OF 47, 150 GB, then UPDATE 2 OF 47. Looks normal.",
+      "used dark magic to turn the world into the game (day 22, '@alex03330_: Use dark magic to transform the world into gta 6 except your the main character...'): the update shot to 47 OF 47 / PRESS START, the blast turned everything into a neon crime-game city with a HUD; he flirted with the leading lady (leaned on a palm - it bent and he fell; finger guns; a boombox with a synthwave groove; a money cheat code - $999,999,999 rained down; DATE 99%); a baby cried, five wanted stars lit up one by one: his wife with the baby; finger guns didn't work on her; the leading lady shrugged and drove off; the wife walked out with the baby, came back for the boombox; the last dollar landed on his head; WASTED; then his cousin called to go bowling and he declined. Looks normal.",
+      "bought a luxury car and went for the goth girls (day 31, IG @panque.4): scooped the $999,999,999 off the neon sidewalk into a $ sack, ran out through a purple fog wall into the dark side of town; the PRESTIGE MOTORS salesman looked him up and down and turned his back, so he buried him to the neck in money and got the keys; gold hypercar, scissor doors, launched to THE CRYPT; three goth girls ignored him - car alarm, exhaust fireballs (one yawned), DRESS CODE: ALL BLACK so he painted the car matte black in one throw (one glanced, went back to her nails); he floored it through the cemetery gate, off a tombstone ramp, front-flipped into an open grave - KABOOM, a thousand bats out of the mausoleum; the girls came over, one gave him a black rose, group shot in the lightning, a bat settled on his curl. Looks normal.",
+      "brought dinosaurs back to life and rode one (day 32, IG @cr1ms0n_h0rnet): the rose fell out of his teeth, ran from the cemetery through the fog to the MUSEUM OF NATURAL HISTORY; amber with a mosquito, a DNA syringe, a jab in the T. rex skeleton's toe; nothing; the water cup rippled, the bones glowed, FLASH - a living T. rex; the EXTINCT plaque fell off; it stepped down, he froze, it sniffed him and ROARED in his face (the bat blew off his curl); he pulled a saddle, it stared; he rode it bucking through the hall, out through the giant glass wall, down the street; three pterodactyls came alive and caught up; it stopped at a red light; its tiny arms couldn't scratch its nose so he did. Small real smile on the ride. Looks normal.",
+      "named the dinosaur Jerry (day 34, IG @cr1ms0n_h0rnet): a Mars dust storm chased them off the landing site into MARS BASE 1 (POP. 0); HELLO MY NAME IS sticker, JERRY, slapped on its belly (its tiny arms can't reach it); it ignored JERRY! and JERRY!!! (yawned, its tail nearly took his head off); a giant greenhouse potato worked - CHOMP; only with a potato; potato on a stick: the chase stomped JERRY across Mars, visible from space; it caught the potato; JERRY? - it nuzzled him, small real smile; the rover caught up holding its own blank name tag. Looks normal.",
+      "found extraterrestrial life (day 36, IG @nicolascechettoschuller): left Cydonia on Jerry through a dust devil to JEZERO CRATER; magnifying glass on a rock (nothing), the rover drilled (dust) while little green men peeked over the ridge and ducked every time he turned; Jerry couldn't warn him (tiny arms); a giant radio dish printed 6EQUJ5 - Wow!; four aliens tiptoed up and tapped his shoulder; TAKE ME TO YOUR LEADER - he pointed at Jerry; the alien called a giant mothership; a tractor beam took him up, a giant alien eye studied him through a giant magnifying glass, BZZT, they dropped him on his butt and left; a sign landed next to him: NO INTELLIGENT LIFE FOUND. Looks normal.",
+      "got a fade (day 37, TikTok @hellllpppppp): a flyer slapped onto his helmet at Jezero (FRESH FADES - MARS'S ONLY BARBER); rode Jerry through a dust devil to the barbershop dome; the BARBER-BOT scanned him: HAIR COUNT: 1; he pulled a HAIR GROWTH bottle (USE 1 DROP) and poured the whole thing on his head - a giant afro filled the shop and burst out the door; six clipper arms, faster and faster; the hair out the door buried Jerry; the line-up; Jerry sneezed, near miss; mirror reveal: a crisp flat-top skin fade with a tiny Jerry shaved in the back; small real smile; his photo went on the FRESH CUTS wall; paid $25 with a potato; outside, a dust devil took the whole fade - back to his one curl. Looks normal.",
+      "made a poop (day 38): no public restroom at the barbershop; rode Jerry to the MARS POTATO FARM and the LAST TOILET FOR 140,000,000 MILES; OCCUPIED - waited, knocked (knock back), potty dance; an alien walked out reading MARS DAILY; inside: an empty roll, so he pulled a giant roll from his hip; the strain (red, gone after); plop. The FERTILIZER tank went FULL, the dead farm sprouted and popped potatoes everywhere, a giant potato lifted the potty into the sky, it tipped and he tumbled out onto a pile of potatoes; Jerry ate the giant potato and now eyes the tiny potty. Looks normal.",
+      "adopted an alien kitty and took it home (day 41, IG @bloody_reckless_1995): ran from the depot through a dust devil to the MARS ALIEN KITTY RESCUE (ADOPT DON'T SHOP); a pen kitty floated up and booped his helmet; the lonely one in a box slow-blinked with three eyes, he slow-blinked back (small smile); ADOPTION FORM - NEW HOME: EARTH, ADOPTED stamp; it knocked the volunteer's mug off the table with its antennae and pointed at Earth; he pulled a rocket from his hip, Jerry's tail stuck out of the hatch; re-entry, a tiny parachute then a huge one, landed in his backyard; Jerry popped out like a cork; helmets off; the black kitten came out the cat flap, standoff, nose boop, friends; he hammered together a cat house, painted TATER and TOT; Jerry licked its lips; the kittens slept in Jerry's helmet instead. Small real smile. Looks normal, no helmet.",
+      "got a private jet (day 42, TikTok @tripod843d): a jet roared over the backyard; ran right through the hedge to a PRIVATE TERMINAL (red carpet, velvet ropes, RESERVED: PRIVATE JET, no jet); pulled a TOY jet from his hip, tossed it on the carpet - POP POP POP into a giant private jet (N-JUST-ME), stairs folded down onto the carpet; celebrity wave from the stairs to nobody; Jerry squeezed in (tail last); it's private so he was the pilot, the flight attendant and the only passenger: safety demo to an empty cabin, every time he left the cockpit the nose dipped (pour nuts, call button DING, hot towel, blur runs); raising one warm nut, the jet nosed over (zero-g), he swam back and pulled up; it skimmed the sea, skipped 3 times like a stone and landed on a tiny PRIVATE ISLAND, nose on the only palm (coconut bonk); Jerry corked out of the door; the lost nut rolled down the stairs and he ate it (small smile); tossed both hats back into the jet. Looks normal.",
+      "climbed the tallest tower in BIG CITY (day 44): rode Jerry across the sea from the private island (a seagull sat on his head), the elevator line was 6 HRS so he climbed the outside with suction cups (an office worker stared at him over his coffee; a gust popped a cup and he dangled), hauled himself onto the spire's tip, looked out at a city that goes to the horizon, eyes wide, real small smile; watched the sun set and the lights come on; king-of-the-world pose. Jerry took the elevator. Looks normal.",
+      "climbed to the end of the antenna (day 46): the spire's antenna was 2 ft tall (plate: END OF ANTENNA); he had Jerry press EXTEND on the deck panel (snout - tiny arms), went out the ROOF ACCESS door, grabbed the antenna - CLUNK - it telescoped up and he climbed while it kept extending: clouds, Santa's sleigh pulled alongside and checked its list, frost + icicles, slipped on an icy rung and hung by one hand, space, a satellite clipped his curl, the sunrise melted the frost (normal again), CLUNK - it ran out; he climbed the last rungs to the plate, balanced on the tip; planted a flag with his own face on it and saluted; an astronaut in a passing space station stared over a drink pouch and pulled the blind down. Lives at the end of the antenna in space now."
+    ],
+    "notes": "Justin, 2026-11-09: his 11-08 note meant don't END episodes with new characters unless the comment asks for them. The girlfriend, baby and kitten are back as of day 18. The kitten doesn't need to ride on his head. | 2026-11-22: days 24-30 aired as 'day N · still waiting' re-posts of the day 23 video (those runs never committed state); the day count now follows the public captions (day 31).",
+    "sign_line": "NO AIR UP HERE."
+  },
+  "used_comments": [
+    "Beat Mc in hardcore mode:)",
+    "Eat a billion big Mac’s",
+    "Rock a baby to sleep. (My mom said this)",
+    "Join Hogwarts.",
+    "Fly a plane",
+    "Go to green hill",
+    "Pick up a ring and take it to mordor",
+    "Build a cat shelter and be happy about it",
+    "Take your cat to the theme park and go on rides, have fun",
+    "Go to the movies!",
+    "Go to diddy party",
+    "Seja feliz",
+    "Get a girlfriend and have a baby",
+    "Hit the lottery for 10 million and get your family back",
+    "Raise your kid to be the next LeBron james",
+    "Take your wife out on a date",
+    "Go buy a ps5 and gta 6",
+    "Use dark magic to transform the world into gta 6 except your the main character and you get to crack Lucia",
+    "Buy a luxury car then go for the goth girls",
+    "Make dinosaurs come back to life and ride one",
+    "Go to mars",
+    "Name the dinosaur Jerry",
+    "Smile",
+    "Try find extraterrestrial life",
+    "give it a fade",
+    "Make a poop",
+    "make a trucking empire",
+    "Adopt an alien kitty, fly home so it can go live with your other kitty and make them a little house with stuff to climb and name them",
+    "Get a private jet",
+    "go to a city climb the tallest tower and admire how big the city is",
+    "climb much more higher to the end of antenna"
   ],
-  "props": [
-   "day 46: a FLAG with his own face on it, planted at the end of the antenna; the END OF ANTENNA plate + red beacon at the tip; the antenna EXTEND/RETRACT panel is on the observation deck (Jerry at it)",
-   "THE PRIVATE JET (N-JUST-ME): parked on the private island, nose on the palm (left behind, visible as a speck from the tower top)",
-   "a western saddle - on Jerry",
-   "two red SUCTION CUPS: stuck on the tower's spire (left there, day 44)",
-   "left at home: the rocket, the cat house, two fishbowl helmets; MARS TRUCKING CO. left on Mars; the RING IS DESTROYED (day 10); the DARK MAGIC spellbook was used up (day 22)"
-  ],
-  "traits": [
-   "beat the block game on hardcore with half a heart (day 4)",
-   "ate a billion burgers, which launched him into space on a cartoon poop jet; belly deflated back to a stick (day 5)",
-   "rocked a mom's baby to sleep and fell asleep holding it; she kissed him on the cheek and he blushed (day 6). The mom (O.draw_mom: long brown hair + bun, pink dress) shops at the burger place - callback possible",
-   "EXPELLED FOREVER from wizard school (day 7): read his acceptance letter, sprinted into the 9 3/4 wall and bounced off, used the door in the wall instead, the giant talking hat found no brain in his head (hello... echoed) and blasted him into the empty white room",
-   "flew a plane (day 8): took off from the FLIGHT SCHOOL airfield, looped until he went green, climbed out of the atmosphere into space, puked a zero-g blob (back to normal), fell back down on fire and planted the plane nose-first in the field; the flaming puke landed next to him. He looks completely normal again (no soot, no tint).",
-   "went to green hill (day 9): collected rings deadpan, ran until his legs were a blur wheel, ran a giant loop, RINGS 999, blasted past the GOAL sign and skidded to a stop; victory stance with a peace sign; the most harmless little ladybug robot puttered up, poked him and knocked him flat on his back; every ring burst out of him (RINGS 0). Looks normal.",
-   "took the ring to mordor (day 10, re-cut 2): snatched the last ring on green hill, ran to the black gate (ONE DOES NOT SIMPLY WALK INTO MORDOR), whistled up a giant eagle; when the eye's searchlight closed in he put the ring on and went invisible, so the beam locked on the eagle carrying a floating ring, and the eagle dropped him into the volcano; he dropped the ring into the lava and nearly went in after it (speed-game reflex), it melted; the eye blew up, the tower fell, the volcano fired him out into the rubble; the eagle showed up after it was all over. He lives in Mordor now. Looks normal.",
-   "built a CAT RESCUE SHELTER and was happy about it (day 11, re-cut): ran out of Mordor into a sunny town, found a black kitten in a FREE KITTEN box (slow blinks), built the shelter, rescued a cat from a tree and a line of kittens, fed them (one can - every head turned), they chose the box over the fancy bed, a cat pushed his mug off the shelf (he caught it), on adoption day the mom from day 6 adopted the orange cat, he stamped ADOPTED on every photo - the last was the kitten's, so he adopted it. Real smile. It rides on his head now. Looks normal.",
-   "took his cat to the theme park (day 12): ran from the town into FUN PARK; teacups - the kitten batted the wheel until it spun crazy fast and he laughed for real, then dizzy; YOU MUST BE THIS TALL - short by a hair until the kitten sat up on his head (DING); THE BIG ONE coaster: lift hill, hang at the top, the kitten's slow blink gave him the nerve, arms up (despite KEEP ARMS AND LEGS INSIDE), drop, two loops, airtime, FLASH; the RIDE PHOTO shows him screaming with joy and the kitten bored. Looks normal.",
-   "went to the movies (day 13): ran out of FUN PARK's back gate (BYE NOW!) to MEGAPLEX 30 (EXPLOSION 7, TONIGHT ONLY); NO PETS - he put a tiny cowboy hat on the kitten and the usher stared him down but let it slide; SMALL popcorn $47.50, taller than him; the card reader asked for a tip and he pressed 30% ($61.75) under the cashier's stare; in an empty theater a giant in a top hat sat right in front of him (leaning didn't help); 47 previews, ate all the popcorn before the movie; pulled out a periscope and watched EXPLOSION 7 over the hat (car, building blows up, car jumps the fireball); the tall guy got up and left at THE END. Looks normal.",
-   "went to the white party (day 14): a black car took him up an endless driveway to a mansion; the doors opened by themselves; passed the ALL WHITE dress code by being a white stick figure; ate one canape; the host (white suit, shades, gold chain) tapped him on the shoulder, staredown, pulled out a bottle of baby oil and chased him through the west wing doors; he slid under the champagne table, the host wiped out into the champagne tower; he escaped into the car; the party favor was a tiny baby oil, tossed out the window. Looks normal.",
-   "was told to be happy (day 15, 'Seja feliz'): the black car dropped him at a sunny beach and left; he couldn't smile, a finger smile flopped, a seagull stole his whole ice-cream cone, a little rain cloud appeared over his head and followed him, lightning hit the sand next to him; he sat in the rain; the cloud's gust gave him the idea of a kite; it yanked him up through the cloud into the sun - he laughed for real, looped; the abandoned cloud rained out into a rainbow, the wind died, he slid down the rainbow and landed in the sand; the seagull dropped the same cone back, he caught it and ate it. Huge real grin. Looks normal.",
-   "got a girlfriend and had a baby - and lost them (day 17, alt cut): ran off the beach into a park; she walked past his rose; the spaghetti kiss; the stork made him SIGN HERE and dropped the baby in his lap; montage: SOLD sign, slow dance, fridge photo, couch cuddle; record scratch; he gamed while she bounced the crying baby; he put one more plate on the tower of dishes; she vacuumed in front of his game and the cord unplugged the TV; he snuck in at 3 AM and she clicked on the lamp; the argument; WE NEED TO TALK; she left with the baby, then came back for the couch. He shrugged and sat down on the floor to play video games. Looks normal.",
-   "hit the lottery for 10 million and got his family back (day 18, re-cut): one $1 ticket at a corner store, every number matched on the store TV (4 8 15 16 23 42), JACKPOT; the clerk fainted and came back with a giant check; he held it over his head under her window - she shut the curtain; he dropped his game controller in the trash and proposed with a ring box; she said yes; they carried the couch back home together; the black kitten wandered in and curled up between them. Looks normal.",
-   "raised his kid to be the next LeBron (day 19): took the baby to a neighbourhood court; days and nights whipped by and the kid grew each time - toddler granny shot bonked Dad, the crossover broke Dad's ankles, THE CHOSEN ONE cover slapped Dad's face, the teen dunked, the grown kid chased Dad down and pinned his layup on the board; at THE FINALS the chalk toss swallowed Dad (still white), GAME 7 down one at 0:05, the kid took off from the free-throw line and shattered the backboard, 102-101; he handed Dad the trophy and it flattened him. Small real smile. Looks normal.",
-   "took his wife out on a date (day 20): ran from the Finals (late - she waited under the street clock at 9:47), gave her a rose and this time she took it; LE FANCY: WATER $40, AIR (FRENCH) $95, one violinist then three crammed around his chair, one pea each under silver domes, a receipt that unrolled out of the room, TOTAL $4,817.00; he paid $1, the waiter pointed at the door, he was thrown out in a cannonball into a hot dog cart (KABOOM, hot dogs rained down); she came out and laughed for real, sat with him on the curb eating hot dogs, head on his shoulder; the violinists followed them out. Looks normal.",
-   "bought the console and the game (day 21, '@thatboypiwko: Go buy a ps5 and gta 6'): ran from the LE FANCY curb (she nodded go) to GAME CAVE; it was NOV 12 and the game comes out NOV 19, so he sat down first in line; days flickered by, the line grew, pizza boxes stacked up; at 11:59 the clerk came out with a sign: DELAYED (heartbeat, push-in, eye twitch) - wrong side: OPEN, 12:00; the line stampeded right over him; inside only the LAST ONE was left, $569.98; he paid with a sock of pennies that buried the counter and the clerk; lifted the boxes overhead in a beam of light (small real smile); at the demo TV: UPDATE 1 OF 47, 150 GB, then UPDATE 2 OF 47. Looks normal.",
-   "used dark magic to turn the world into the game (day 22, '@alex03330_: Use dark magic to transform the world into gta 6 except your the main character...'): the update shot to 47 OF 47 / PRESS START, the blast turned everything into a neon crime-game city with a HUD; he flirted with the leading lady (leaned on a palm - it bent and he fell; finger guns; a boombox with a synthwave groove; a money cheat code - $999,999,999 rained down; DATE 99%); a baby cried, five wanted stars lit up one by one: his wife with the baby; finger guns didn't work on her; the leading lady shrugged and drove off; the wife walked out with the baby, came back for the boombox; the last dollar landed on his head; WASTED; then his cousin called to go bowling and he declined. Looks normal.",
-   "bought a luxury car and went for the goth girls (day 31, IG @panque.4): scooped the $999,999,999 off the neon sidewalk into a $ sack, ran out through a purple fog wall into the dark side of town; the PRESTIGE MOTORS salesman looked him up and down and turned his back, so he buried him to the neck in money and got the keys; gold hypercar, scissor doors, launched to THE CRYPT; three goth girls ignored him - car alarm, exhaust fireballs (one yawned), DRESS CODE: ALL BLACK so he painted the car matte black in one throw (one glanced, went back to her nails); he floored it through the cemetery gate, off a tombstone ramp, front-flipped into an open grave - KABOOM, a thousand bats out of the mausoleum; the girls came over, one gave him a black rose, group shot in the lightning, a bat settled on his curl. Looks normal.",
-   "brought dinosaurs back to life and rode one (day 32, IG @cr1ms0n_h0rnet): the rose fell out of his teeth, ran from the cemetery through the fog to the MUSEUM OF NATURAL HISTORY; amber with a mosquito, a DNA syringe, a jab in the T. rex skeleton's toe; nothing; the water cup rippled, the bones glowed, FLASH - a living T. rex; the EXTINCT plaque fell off; it stepped down, he froze, it sniffed him and ROARED in his face (the bat blew off his curl); he pulled a saddle, it stared; he rode it bucking through the hall, out through the giant glass wall, down the street; three pterodactyls came alive and caught up; it stopped at a red light; its tiny arms couldn't scratch its nose so he did. Small real smile on the ride. Looks normal.",
-   "named the dinosaur Jerry (day 34, IG @cr1ms0n_h0rnet): a Mars dust storm chased them off the landing site into MARS BASE 1 (POP. 0); HELLO MY NAME IS sticker, JERRY, slapped on its belly (its tiny arms can't reach it); it ignored JERRY! and JERRY!!! (yawned, its tail nearly took his head off); a giant greenhouse potato worked - CHOMP; only with a potato; potato on a stick: the chase stomped JERRY across Mars, visible from space; it caught the potato; JERRY? - it nuzzled him, small real smile; the rover caught up holding its own blank name tag. Looks normal.",
-   "found extraterrestrial life (day 36, IG @nicolascechettoschuller): left Cydonia on Jerry through a dust devil to JEZERO CRATER; magnifying glass on a rock (nothing), the rover drilled (dust) while little green men peeked over the ridge and ducked every time he turned; Jerry couldn't warn him (tiny arms); a giant radio dish printed 6EQUJ5 - Wow!; four aliens tiptoed up and tapped his shoulder; TAKE ME TO YOUR LEADER - he pointed at Jerry; the alien called a giant mothership; a tractor beam took him up, a giant alien eye studied him through a giant magnifying glass, BZZT, they dropped him on his butt and left; a sign landed next to him: NO INTELLIGENT LIFE FOUND. Looks normal.",
-   "got a fade (day 37, TikTok @hellllpppppp): a flyer slapped onto his helmet at Jezero (FRESH FADES - MARS'S ONLY BARBER); rode Jerry through a dust devil to the barbershop dome; the BARBER-BOT scanned him: HAIR COUNT: 1; he pulled a HAIR GROWTH bottle (USE 1 DROP) and poured the whole thing on his head - a giant afro filled the shop and burst out the door; six clipper arms, faster and faster; the hair out the door buried Jerry; the line-up; Jerry sneezed, near miss; mirror reveal: a crisp flat-top skin fade with a tiny Jerry shaved in the back; small real smile; his photo went on the FRESH CUTS wall; paid $25 with a potato; outside, a dust devil took the whole fade - back to his one curl. Looks normal.",
-   "made a poop (day 38): no public restroom at the barbershop; rode Jerry to the MARS POTATO FARM and the LAST TOILET FOR 140,000,000 MILES; OCCUPIED - waited, knocked (knock back), potty dance; an alien walked out reading MARS DAILY; inside: an empty roll, so he pulled a giant roll from his hip; the strain (red, gone after); plop. The FERTILIZER tank went FULL, the dead farm sprouted and popped potatoes everywhere, a giant potato lifted the potty into the sky, it tipped and he tumbled out onto a pile of potatoes; Jerry ate the giant potato and now eyes the tiny potty. Looks normal.",
-   "adopted an alien kitty and took it home (day 41, IG @bloody_reckless_1995): ran from the depot through a dust devil to the MARS ALIEN KITTY RESCUE (ADOPT DON'T SHOP); a pen kitty floated up and booped his helmet; the lonely one in a box slow-blinked with three eyes, he slow-blinked back (small smile); ADOPTION FORM - NEW HOME: EARTH, ADOPTED stamp; it knocked the volunteer's mug off the table with its antennae and pointed at Earth; he pulled a rocket from his hip, Jerry's tail stuck out of the hatch; re-entry, a tiny parachute then a huge one, landed in his backyard; Jerry popped out like a cork; helmets off; the black kitten came out the cat flap, standoff, nose boop, friends; he hammered together a cat house, painted TATER and TOT; Jerry licked its lips; the kittens slept in Jerry's helmet instead. Small real smile. Looks normal, no helmet.",
-   "got a private jet (day 42, TikTok @tripod843d): a jet roared over the backyard; ran right through the hedge to a PRIVATE TERMINAL (red carpet, velvet ropes, RESERVED: PRIVATE JET, no jet); pulled a TOY jet from his hip, tossed it on the carpet - POP POP POP into a giant private jet (N-JUST-ME), stairs folded down onto the carpet; celebrity wave from the stairs to nobody; Jerry squeezed in (tail last); it's private so he was the pilot, the flight attendant and the only passenger: safety demo to an empty cabin, every time he left the cockpit the nose dipped (pour nuts, call button DING, hot towel, blur runs); raising one warm nut, the jet nosed over (zero-g), he swam back and pulled up; it skimmed the sea, skipped 3 times like a stone and landed on a tiny PRIVATE ISLAND, nose on the only palm (coconut bonk); Jerry corked out of the door; the lost nut rolled down the stairs and he ate it (small smile); tossed both hats back into the jet. Looks normal.",
-   "climbed the tallest tower in BIG CITY (day 44): rode Jerry across the sea from the private island (a seagull sat on his head), the elevator line was 6 HRS so he climbed the outside with suction cups (an office worker stared at him over his coffee; a gust popped a cup and he dangled), hauled himself onto the spire's tip, looked out at a city that goes to the horizon, eyes wide, real small smile; watched the sun set and the lights come on; king-of-the-world pose. Jerry took the elevator. Looks normal.",
-   "climbed to the end of the antenna (day 46): the spire's antenna was 2 ft tall (plate: END OF ANTENNA); he had Jerry press EXTEND on the deck panel (snout - tiny arms), went out the ROOF ACCESS door, grabbed the antenna - CLUNK - it telescoped up and he climbed while it kept extending: clouds, Santa's sleigh pulled alongside and checked its list, frost + icicles, slipped on an icy rung and hung by one hand, space, a satellite clipped his curl, the sunrise melted the frost (normal again), CLUNK - it ran out; he climbed the last rungs to the plate, balanced on the tip; planted a flag with his own face on it and saluted; an astronaut in a passing space station stared over a drink pouch and pulled the blind down. Lives at the end of the antenna in space now."
-  ],
-  "notes": "Justin, 2026-11-09: his 11-08 note meant don't END episodes with new characters unless the comment asks for them. The girlfriend, baby and kitten are back as of day 18. The kitten doesn't need to ride on his head. | 2026-11-22: days 24-30 aired as 'day N · still waiting' re-posts of the day 23 video (those runs never committed state); the day count now follows the public captions (day 31).",
-  "sign_line": "STILL UP HERE."
- },
- "used_comments": [
-  "Beat Mc in hardcore mode:)",
-  "Eat a billion big Mac’s",
-  "Rock a baby to sleep. (My mom said this)",
-  "Join Hogwarts.",
-  "Fly a plane",
-  "Go to green hill",
-  "Pick up a ring and take it to mordor",
-  "Build a cat shelter and be happy about it",
-  "Take your cat to the theme park and go on rides, have fun",
-  "Go to the movies!",
-  "Go to diddy party",
-  "Seja feliz",
-  "Get a girlfriend and have a baby",
-  "Hit the lottery for 10 million and get your family back",
-  "Raise your kid to be the next LeBron james",
-  "Take your wife out on a date",
-  "Go buy a ps5 and gta 6",
-  "Use dark magic to transform the world into gta 6 except your the main character and you get to crack Lucia",
-  "Buy a luxury car then go for the goth girls",
-  "Make dinosaurs come back to life and ride one",
-  "Go to mars",
-  "Name the dinosaur Jerry",
-  "Smile",
-  "Try find extraterrestrial life",
-  "give it a fade",
-  "Make a poop",
-  "make a trucking empire",
-  "Adopt an alien kitty, fly home so it can go live with your other kitty and make them a little house with stuff to climb and name them",
-  "Get a private jet",
-  "go to a city climb the tallest tower and admire how big the city is",
-  "climb much more higher to the end of antenna"
- ],
- "history": [
-  {
-   "day": 1,
-   "type": "ask",
-   "summary": "walks in, pulls giant clipboard from where a pocket would be, writes TELL ME WHAT TO DO NEXT IN THE COMMENTS, holds it up, blinks"
-  },
-  {
-   "day": 2,
-   "type": "waiting",
-   "summary": "no comments on day 1; holds the sign, turns it, writes I'LL WAIT. under the message, dead stare (21 s)"
-  },
-  {
-   "day": 3,
-   "type": "waiting",
-   "summary": "still no comments on days 1-2; holds the sign (with I'LL WAIT. on it), turns it, writes STILL HERE. under the message, dead stare (21 s)"
-  },
-  {
-   "day": 4,
-   "type": "comment",
-   "summary": "@neoblade75 (IG): 'Beat Mc in hardcore mode:)' -> full-screen cards: DAY 1 punches a log out of a tree (top floats); NIGHT 1 in a dirt pillar; DAY 41 drops into the floor portal; STILL DAY 41: black blocky dragon swipes him to half a heart, he pulls a pixel sword, flurry of hits, one last tap, it dissolves; victory text scrolls beside him; drops the sword and does the ask right there in the End (71.8 s)"
-  },
-  {
-   "day": 5,
-   "type": "comment",
-   "summary": "@nerdbpy (IG): 'Eat a billion big Mac’s' -> RE-CUT on Justin's outline: reads the card in the End, walks right into a new world with a red/yellow burger place; a dump truck backs in and dumps 1 BILLION BURGERS on him; head pops out of the pile; unwraps and eats them one bite each, faster and faster (BURGERS LEFT counter), belly swelling, wrappers piling up; struggles through the last two; huge belly, exhausted; eyes go wide; a cartoon poop jet launches him into the sky (loops, flips, a twirl past clouds and stars) while the belly deflates; falls and lands on his butt; stands; deadpan ask in front of the store (69.2 s)"
-  },
-  {
-   "day": 6,
-   "type": "comment",
-   "summary": "@nerdbpy (IG): 'Rock a baby to sleep. (My mom said this)' -> RE-CUT on Justin's outline: a mom hands him her baby and runs into the burger place; it cries, he's frazzled; he cradles and rocks it to sleep, then falls asleep too (Zzz); she comes back, eats a burger in one bite, takes the baby, kisses his cheek; he blushes; she runs off; deadpan ask, blushing (56.5 s)"
-  },
-  {
-   "day": 7,
-   "type": "comment",
-   "summary": "@nerdbpy (IG): 'Join Hogwarts.' -> RE-CUT 2 on Justin's notes: owl drops the letter; he reads it, shows us YOU'RE IN.; owl points; he sprints into the 9 3/4 brick wall, bounces off, stars; owl points again: a DOOR TO WIZARD SCHOOL in the same wall; through it to the castle; the giant talking hat checks his head (hello... echoes): THERE'S NO BRAIN IN THIS HEAD. EXPELLED. FOREVER. -> blasts him into the empty white room; the letter follows him down, EXPELLED stamped across it; deadpan ask (72.6 s)"
-  },
-  {
-   "day": 8,
-   "type": "comment",
-   "summary": "@second_degree_burn (IG): 'Fly a plane' -> RE-CUT on Justin's notes: white room -> airfield; takeoff; loops until his face goes green; keeps climbing into space; engine dies in the silence; pukes a zero-g blob (back to normal); long stare; plane drops; re-entry on fire; crashes nose-first into the airfield (giant dust cloud); flung out onto his butt; the flaming puke splats beside him; deadpan ask on the airfield (65.6 s)"
-  },
-  {
-   "day": 9,
-   "type": "comment",
-   "summary": "@nicolascechettoschuller (IG): 'Go to green hill' -> RE-CUT on Justin's notes: airfield -> walks into a generic green hill (music kicks in); rings; run; blur legs; giant loop; RINGS 999; blasts past the GOAL sign, skids; sign spins and lands on his face; victory stance + peace sign, jingle; a tiny ladybug robot putters up very slowly, pokes him and knocks him flat on his back; every ring bursts out (RINGS 0); bug leaves; he sits up, stands; deadpan ask (57.8 s). Original Mega Drive-style FM music + game-style SFX."
-  },
-  {
-   "day": 10,
-   "type": "comment",
-   "summary": "@second_degree_burn (IG): 'Pick up a ring and take it to mordor' -> RE-CUT 2: snatches the last ring (RINGS 1); sprints to the black gate (ONE DOES NOT SIMPLY WALK INTO MORDOR); whistle -> giant eagle flies him over the wall; the eye's searchlight sweeps (heartbeat), closes in; he puts the ring on and vanishes; the beam locks on the eagle carrying a floating ring; the eagle looks at its empty talons, at the eye, drops him and bolts; the ring falls into the volcano; he lands invisible on the ledge, takes it off; holds it over the lava, lets go (RINGS 0); lunges after it on reflex and teeters on the edge, arms windmilling, as it melts; rumble, lava rises; the volcano fires him out; the eye shakes and blows up, the tower collapses; he crash-lands in the rubble; a chunk lands next to him; the burnt-out eyeball rolls up beside him; the eagle shows up now that it's over; deadpan ask in the ruins with the eagle (61.1 s)"
-  },
-  {
-   "day": 11,
-   "type": "comment",
-   "summary": "@angela.tgz (IG): 'Build a cat shelter and be happy about it' -> RE-CUT on Justin's notes: reads it in Mordor, hears a mew, runs right into a sunny town; a black kitten in a FREE KITTEN box; slow blinks; he picks it up, stiff smile, it purrs, the smile softens; strays everywhere; the kitten climbs onto his head; hammer; build cloud -> CAT RESCUE SHELTER; rescues a tree cat and a line of kittens; inside: the can (every head turns), the box over the fancy bed, the mug pushed off the shelf (caught); ADOPTION DAY - the mom adopts the orange cat; he stamps ADOPTED on every photo, the last is the kitten's - he adopts it, hug, real smile; ask: TO HELP SAVE REAL CATS, PLEASE DONATE TO THE CAT HOUSE ON THE KINGS AT CATHOUSEONTHEKINGS.COM -> page flip -> TELL ME WHAT TO DO NEXT IN THE COMMENTS (68.3 s)"
-  },
-  {
-   "day": 12,
-   "type": "comment",
-   "summary": "@bloody_reckless_1995 (IG): 'Take your cat to the theme park and go on rides, have fun' -> reads it in the town, a coaster rumble far off, kitten perks up; runs right through the FUN PARK arch; teacups: the kitten hops onto the wheel and bats it, faster and faster, he laughs; dizzy; the kitten stares up at THE BIG ONE; YOU MUST BE THIS TALL: short by a hair even on tiptoe, the kitten sits up -> DING; KEEP ARMS AND LEGS INSIDE, lap bar; lift hill clack, hang at the top (heartbeat), the kitten slow-blinks, arms up; drop, loop, airtime, loop 2, FLASH, brakes, biggest smile; RIDE PHOTO: him screaming with joy, the kitten bored; the photo prints, the kitten keeps it; ask at the exit (63.1 s)"
-  },
-  {
-   "day": 13,
-   "type": "comment",
-   "summary": "@second_degree_burn (IG): 'Go to the movies!' -> RE-CUT on Justin's notes: runs out the park's back gate to MEGAPLEX 30; NO PETS: tiny cowboy hat on the kitten, the usher stares him down, waves him in; SMALL popcorn $47.50; tip screen, the cashier stares, he presses 30% ($61.75); tosses the hat in the theater; a giant in a top hat sits right in front, leans when he leans; 47 previews, eats it all before the movie; the movie starts, he can't see it -> pulls out a periscope, raises it over the hat, watches the car jump the explosion; THE END - the tall guy gets up and leaves; ask in the aisle (68.0 s)"
-  },
-  {
-   "day": 14,
-   "type": "comment",
-   "summary": "@sohomnilesh (IG): 'Go to diddy party' (Justin's pick + outline) -> theater EXIT -> black car -> endless driveway -> mansion doors open by themselves -> ALL WHITE dress code (he passes) -> canape -> the host in a white suit + shades taps his shoulder, staredown, BABY OIL -> chase through the west wing doors -> oil slick: he slides under the table, the host wipes out into the champagne tower -> escape to the car -> party favor: tiny baby oil, tossed -> ask in the back seat (63.2 s). Racetrack cut archived, never aired."
-  },
-  {
-   "day": 15,
-   "type": "comment",
-   "summary": "@nicolascechettoschuller (IG): 'Seja feliz' -> back seat, brakes; out at a beach (mosaic sidewalk), the car reverses away for good; forced smile sags; finger smile flops; ice cream - a seagull steals the whole cone; a rain cloud pops over his head, follows him, lightning hits the sand next to him; he sits in the rain; the cloud's gust -> kite -> yanked up through the cloud into the sun, smiles, laughs, loop-de-loop past the cable car; the cloud rains out -> rainbow, wind dies, he slides down the rainbow, lands in the sand; the gull drops the same cone back, he catches it and eats it, a huge real grin; ask on the beach with a small smile (62.9 s, re-cut)"
-  },
-  {
-   "day": 16,
-   "type": "waiting",
-   "summary": "no qualifying comment on day 15 (TikTok @hmmmmm_ooo0 'cool' is a remark, not a request; IG: none); on the beach, rainbow behind him, kite on the sand: holds the sign, turns it, writes I'LL WAIT HERE. under the message, dead stare (21 s)"
-  },
-  {
-   "day": 17,
-   "type": "comment",
-   "summary": "@elijah_paradise (IG): 'Get a girlfriend and have a baby' -> ALT CUT on Justin's notes (posted ~8 PM after the original went out at 7 by mistake): beach -> park: rose ignored; spaghetti kiss; the stork: SIGN HERE, baby in his lap; montage (SOLD, slow dance, fridge photo, couch); record scratch; he games while she bounces the crying baby; one more plate on the dish tower; she vacuums in front of his game, the cord unplugs the TV; 3 AM, dark, her angry eyes, he sneaks in, CLICK; argument bubbles; WE NEED TO TALK; she leaves with the baby; comes back for the couch; he shrugs, sits on the floor, plays; push into the TV: TELL ME WHAT TO DO NEXT IN THE COMMENTS (66.0 s)"
-  },
-  {
-   "day": 18,
-   "type": "comment",
-   "summary": "@_taun_taun (IG): 'Hit the lottery for 10 million and get your family back' -> RE-CUT on Justin's direction (the dinosaur cut never aired): empty house -> corner store: $1 ticket, the draw on the store TV, heartbeat, the ticket insert, 42 -> JACKPOT $10,000,000; curl springs, slow grin; the clerk faints, pops up with a giant check; thought: the family photo -> her window: check overhead, she shuts the curtain; check droops -> controller in the trash; ring box, one knee; she comes out with the baby: yes; hug -> home: they carry the couch back in; the black kitten wanders in and curls up between them; ask on the TV (61.6 s)"
-  },
-  {
-   "day": 19,
-   "type": "comment",
-   "summary": "@nevaehells (IG): 'Raise your kid to be the next LeBron james' -> RE-CUT on Justin's call (the routine had skipped it for naming a real person; a waiting cut never aired): couch -> he takes the baby, runs out right -> neighbourhood court: baby + ball, deadpan; day/night time-lapse: toddler granny shot bonks Dad; crossover ankle-breaker + swish; THE CHOSEN ONE magazine on Dad's face; teen dunk; grown kid's chase-down block pins Dad's layup; THE FINALS: WITNESS banner, chalk toss cloud swallows Dad, GAME 7 100-101 0:05, free-throw-line dunk shatters the backboard, 102-101 FINAL, confetti, Dad's small smile; the trophy flattens Dad; ask at centre court (60.3 s) | RE-CUT 2: the son's high-top; the green team on the last play (#7 ankles, #11 flown over, #4 dunked on); no ask cut - the trophy lands upright on Dad's belly and the camera pushes in on its plaque: TELL ME WHAT TO DO NEXT IN THE COMMENTS"
-  },
-  {
-   "day": 20,
-   "type": "comment",
-   "summary": "@second_degree_burn (IG): 'Take your wife out on a date' -> arena: flat under the trophy, reads it, he's late -> LE FANCY street: she waits, clock 9:47, rose (taken) -> inside: menu insert (AIR (FRENCH) $95), violinist closer, then three; one pea under silver domes; receipt unrolls off screen, TOTAL $4,817.00 insert; pays $1; waiter points -> cannonball out the door into a hot dog cart, KABOOM, hot dog rain; she laughs, hot dogs on the curb, head on his shoulder; violinists follow them out; ask on the curb (60.9 s)"
-  },
-  {
-   "day": 21,
-   "type": "comment",
-   "summary": "TikTok @thatboypiwko: 'Go buy a ps5 and gta 6' -> LE FANCY curb (she nods) -> GAME CAVE strip mall, COMING NOV 19 / TODAY NOV 12; sits first in line; 7-day time-lapse (line grows, pizza boxes); 11:59 DELAYED sign fake-out (heartbeat, push-in) -> OPEN at 12:00; stampede flattens him; LAST ONE console + game, $569.98 insert; sock of pennies buries the counter + clerk, KA-CHING; boxes overhead, light beam, choir; demo TV: UPDATE 1 OF 47 -> 2 OF 47; ask in the store (62.9 s)"
-  },
-  {
-   "day": 22,
-   "type": "comment",
-   "summary": "IG @alex03330_ (2 likes): 'Use dark magic to transform the world into gta 6 except your the main character...' (Justin's call; card trimmed before the innuendo clause; the routine's waiting cut never aired) -> GAME CAVE: DARK MAGIC spellbook from the hip, UPDATE 47 OF 47 -> PRESS START, magic blast -> runs out into a neon crime-game city, HUD pops in; the leading lady (original) by a pink convertible: palm lean (it bends, he falls) 0%, finger guns 5%, boombox synthwave 40%, cheat code -> CHEAT ACTIVATED, money rain $999,999,999, 90-99%; baby cries, wanted stars 1..5: his wife with the baby; finger guns on the wife; leading lady drives off; wife leaves with the baby, comes back for the boombox; last dollar on his head; WASTED; his phone buzzes at his hip, he digs it out: COUSIN calling... he stares at us and lets it ring, declines without looking, the text comes anyway: LET'S GO BOWLING!, he drops the phone at his feet; ask on the street (67.6 s)"
-  },
-  {
-   "day": 23,
-   "type": "waiting",
-   "summary": "No comments on the day 22 posts (TikTok 0, IG 0). Neon game city sidewalk (bent palm, money on the ground, phone at his feet, HUD + 5 flashing stars); holds the sign, writes STILL WANTED. (21.0 s)"
-  },
-  {
-   "day": 24,
-   "type": "fallback (days 24-30)",
-   "summary": "Days 24-30 (2026-11-15..21) aired as re-posts of the day 23 video, caption 'day N · still waiting 👇'. Not recorded by those runs; reconstructed from Buffer on 2026-11-22."
-  },
-  {
-   "day": 31,
-   "type": "comment",
-   "summary": "IG @panque.4 (2 likes): 'Buy a luxury car then go for the goth girls' -> neon sidewalk: $ sack from the hip, scoops the money (cut), runs out through purple fog -> PRESTIGE MOTORS: snobby salesman, money avalanche buries him, keys; gold hypercar, scissor door, exhaust flames, launch -> THE CRYPT: three goth girls (original); car alarm, exhaust fireballs (yawn), DRESS CODE: ALL BLACK -> matte black paint in one throw (one glance); looks at the cemetery; floors it through the gate, tombstone ramp, front flip into the open grave, KABOOM, bats fill the screen; the girls come over, black rose, group shot in the lightning, a bat on his curl; ask in the cemetery, rose in his teeth (61.2 s)"
-  },
-  {
-   "day": 32,
-   "type": "comment",
-   "summary": "IG @cr1ms0n_h0rnet (0 likes): 'Make dinosaurs come back to life and ride one' -> cemetery: rose drops from his teeth, runs right through the fog -> MUSEUM OF NATURAL HISTORY plaza -> DINOSAUR HALL: T. rex skeleton, amber mosquito, DNA syringe, toe jab, nothing; tail twitch, water cup ripples, heartbeat, bones glow, FLASH: living T. rex, EXTINCT plaque falls; it steps down (cup jumps), he freezes, sniff x3, ROAR (bat blown off his curl), wipe; saddle, the stare; rides it bucking through the hall (posts fly, pterosaur skeletons swing), SMASH through the glass wall, leap onto the street, gallop, small smile, three pterodactyls catch up; red light skid; tiny arms can't reach the itch, he scratches its snout; ask on the sidewalk with his T. rex (65.0 s)"
-  },
-  {
-   "day": 33,
-   "type": "comment",
-   "summary": "IG @nicolascechettoschuller (0 likes): 'Go to mars' -> night street: red dot by the moon; rides the T. rex right through a fog bank -> LAUNCH SITE: giant rocket, countdown board; fishbowl helmet from the hip, then a GIANT one for the rex; cramped capsule, 3-2-1, big red button; liftoff, space over the Earth; an ASTEROID - the rex panics (tiny pupils, sweat); he yanks the stick, near miss; pulls the shade, pats its helmet; flips over Mars, flame sputters out, crash landing, red dust cloud; one small step (footprint), the rex jumps down (big print), floats up in low gravity; a lonely rover rolls in, beeps happy birthday to itself, selfie (he doesn't smile, the rex does); ask on Mars (62.4 s)"
-  },
-  {
-   "day": 34,
-   "type": "comment",
-   "summary": "IG @cr1ms0n_h0rnet (0 likes): 'Name the dinosaur Jerry' -> Mars landing site: reads it, looks at the rex; a red dust storm rolls in; rides out right past the rocket, the storm behind -> MARS BASE 1 (POP. 0): HELLO MY NAME IS sticker from the hip, writes JERRY, slaps it on its belly; tiny arms can't reach it; JERRY! sign (it looks at the moons, yawns); JERRY!!! (it turns, tail near-miss, he ducks); stare; greenhouse -> giant potato; the rex whips round, stomps over, CHOMP; JERRY without potato -> it looks away; potato on a stick -> satellite view: the chase stomps J-E-R-R-Y; the planet from space with JERRY on it; it catches the potato; JERRY? -> it nuzzles him, small smile; the rover rolls in holding a blank name tag; ask at the base (61.0 s)"
-  },
-  {
-   "day": 35,
-   "type": "comment",
-   "summary": "TikTok @irdlubuhsmmp (0 likes): 'Smile' -> Mars Base 1: tries, quivers, creak, nothing; the rover beeps and points right; rides Jerry through a dust devil -> CYDONIA, the Face on Mars (as flat as him), an orbiter crosses the sky; fingers to his mouth - tok, tok on the helmet; hand mirror from the hip - it cracks, drops, shatters; Jerry tickles him with a feather - one eyebrow twitch; the rover dances to its happy-birthday beeps, wheelie, tips over; idea -> jackhammer from the hip, carves a giant grin into the face, faster and faster; tries to copy it, strain builds; RUMBLE, the face's eyes grind open, heartbeat; it LAUGHS - every HA bounces the ground, rover flipped upright, he's launched, flips, lands on his butt; he smiles, then laughs for real; hard cut wide, flat again, the orbiter's FLASH: grainy b/w frame 35A72 - everyone laughing, him flat with eyes shut; ask at Cydonia (61.1 s)"
-  },
-  {
-   "day": 36,
-   "type": "comment",
-   "summary": "IG @nicolascechettoschuller (0 likes): 'Try find extraterrestrial life' -> Cydonia: nothing alive, the rover points right; rides Jerry through a dust devil -> JEZERO CRATER (ANCIENT LAKE BED); magnifying glass from the hip, insert: his giant eye over a rock, flips it: nothing; a green head peeks over the ridge, ducks as he turns; the rover drills, sample cup: dust, sad boop; three heads peek; Jerry sweats, tiny arms can't tap him, heads duck again; drops the glass, giant radio dish from the hip; insert: printout 6EQUJ5, circled, Wow!; four aliens tiptoe up behind him (heartbeat), Jerry hides behind the dish; tap tap; face to face; TAKE ME TO YOUR LEADER - he points at Jerry, who steps out and waves; remote beep, hum, a giant mothership rises over the crater rim; tractor beam: aliens float up, then him; under the ship a giant eye studies him through a giant magnifying glass, scan line, BZZT; dropped on his butt; the ship zooms away; NO INTELLIGENT LIFE FOUND sign stabs in beside him; ask at Jezero (61.0 s)"
-  },
-  {
-   "day": 37,
-   "type": "comment",
-   "summary": "TikTok @hellllpppppp (0 likes): 'give it a fade' -> Jezero: a flyer slaps his helmet (FRESH FADES / MARS'S ONLY BARBER / 1 MILE); rides Jerry through a dust devil -> the BARBERSHOP dome (giant barber pole, FADES, WALK-INS WELCOME, LAST BARBER FOR 140,000,000 MILES); inside: BARBER-BOT, FADES chart (he points at SKIN), clippers revved, scan: HAIR COUNT: 1; close on the one curl, clippers sputter; he pulls HAIR GROWTH (insert: USE 1 DROP), pours the whole bottle; curl twitch, rumble, heartbeat; FOOMP: giant afro fills the shop; outside hair bursts out the door/windows, pole tilts, Jerry jumps; chair + cape, six clipper arms, slow then frenzy, clippings pile, robot steams; outside the hair snowblows onto Jerry (buried to the helmet); poof; the line-up with a trimmer (heartbeat); Jerry ACHOO, the shop shakes, trimmer freezes by his brow; tik; blow, duster, cape snap; spin -> mirror reveal: flat-top skin fade; hand mirror insert: tiny Jerry in the back; small real smile; photo FLASH onto FRESH CUTS; $25 -> potato -> ...OK; outside with his helmet, a dust devil takes the fade, curl springs up; ask outside the barbershop (64.1 s)"
-  },
-  {
-   "day": 38,
-   "type": "comment",
-   "summary": "TikTok @gage_monster (1 like): 'Make a poop' -> barbershop: belly gurgle, NO PUBLIC RESTROOM flips over WALK-INS; rides Jerry through a dust devil -> MARS POTATO FARM (SOL 1: NEED FERTILIZER), FERTILIZER tank (EMPTY), porta-potty LAST TOILET FOR 140,000,000 MILES; rattle: OCCUPIED (insert); waits, heartbeat, knock knock / knock knock back; Jerry sniffs the vent, recoils; potty dance; FLUSH, an alien steps out reading MARS DAILY, stare, walks off; he goes in, slam; inside: empty roll spins, giant roll pulled from the hip; strain (red heat, quiver, walls bulge, potty shakes outside); silence; plop; relief; bulge down the pipe, gauge EMPTY->FULL ding; the farm sprouts and pops potatoes; a giant potato lifts the potty into the sky; it tips, he tumbles out (TP streamer), lands on a potato pile, potty lands upright beside him; potato tonks his helmet; Jerry eats the giant potato; Jerry's belly gurgles, it looks at the potty: VACANT (insert); ask at the farm (62.1 s)"
-  },
-  {
-   "day": 39,
-   "type": "comment",
-   "summary": "TikTok @andreykrasikov81 (0 likes): 'make a trucking empire' -> potato farm: eyes the potato mound, pulls a whole red semi from his hip; reverses BEEP BEEP, crushes the porta-potty flat, bumps the mound - the top tumbles into the trailer; Jerry hops on, eats one; drives out right through a dust devil -> HIGHWAY 1 depot: aliens with POTATOES?, air brakes, dumps the load, gets a sack of $; MARS TRUCKING CO. rolled onto the shed sign, FLEET 1->2; trucks stream past faster, FLEET 16->128->1,000->50,000->1,000,000 - cuts to cab windows: it's him driving every truck, coffee cups stacking, lids heavier, BREAKER 1-9; traffic jam; space: Mars ringed by trucks; a kid alien does the arm-pump, he pulls the horn cord: HONK; a million trucks honk back - shockwave around the planet, blast launches him onto the potato pile; the kid pumps again; tiny bike horn: honk.; Jerry tries the arm-pump; ask at the depot (60.8 s)"
-  },
-  {
-   "day": 40,
-   "type": "waiting",
-   "summary": "No qualifying comment on the day 39 posts (only TikTok @fakedogessstack 'establish monopoly selling doge nfts' - skipped as likely crypto/NFT self-promotion). Waiting episode at the HIGHWAY 1 truck depot (ep039 depot drawn frozen at its ask: FLEET 1,000,000, potato pile, aliens, alien kid), helmet on; holds the sign, writes I'LL WAIT. (21.0 s)"
-  },
-  {
-   "day": 41,
-   "type": "comment",
-   "summary": "IG @bloody_reckless_1995 (1 like): 'Adopt an alien kitty, fly home so it can go live with your other kitty and make them a little house with stuff to climb and name them' -> depot: reads, runs right through a dust devil -> MARS ALIEN KITTY RESCUE: pen of three-eyed kitties, one floats up and boops his helmet; the lonely one in a box: three-eyed slow blink, he blinks back; insert ADOPTION FORM (NEW HOME: EARTH) + ADOPTED stamp; holding it, its antennae glow and push the volunteer's mug off the table; it points an antenna at Earth (insert: the blue dot); hops on his helmet; rocket from the hip; wide: Jerry hides behind a boulder; launch (Jerry's tail out of the hatch), space, re-entry heartbeat, tiny chute then huge chute; lands in his backyard; Jerry pops out like a cork, helmet flies off; he takes his helmet off; the black kitten comes out of the cat flap; standoff -> nose boop -> head-bump; hammer + build cloud -> cat house with stuff to climb; they climb it; insert: he paints TATER and TOT; Jerry licks its lips; the kittens sleep in Jerry's helmet; small smile; ask with the Cat House on the Kings donation page (71.9 s)"
-  },
-  {
-   "day": 42,
-   "type": "comment",
-   "summary": "TikTok @tripod843d (0 likes): 'Get a private jet' -> backyard: a jet roars over, shadow on the lawn; runs right with Jerry through the hedge -> PRIVATE TERMINAL: red carpet + ropes + RESERVED sign, no jet; toy jet from the hip, tossed on the carpet, POP car / POP bus (Jerry hops back) / POP giant private jet N-JUST-ME, stairs fold onto the carpet; celebrity wave at the top of the stairs to nobody; Jerry's tail zips into the door; takeoff; cutaway cabin: pilot cap, DING, hat swap to flight attendant, safety demo to an empty cabin (Jerry copies with tiny arms); nobody flying - the nose dips, the bowl slides, sprint back and pull up; faster: pours warm nuts / call button DING / hot towel / blur runs with hats swapping; one warm nut to the mouth, heartbeat, NOSE OVER: zero-g, ocean in the windows, swims to the yoke, pulls, everything slams down; outside: skims the sea, 3 skips, lands on a tiny PRIVATE ISLAND, nose on the palm, coconut bonk; stairs down, Jerry corks out; him at the top in both hats; the lost nut tik-tiks down the stairs to his feet, he eats it (crunch, small smile), tosses the hats back in; ask on the island (61.9 s)"
-  },
-  {
-   "day": 43,
-   "type": "waiting",
-   "summary": "No qualifying comment on the day 42 posts (only TikTok @fakedogessstack 'establish monopoly selling doge nfts' again - skipped as crypto/NFT self-promotion). Waiting episode on the PRIVATE ISLAND (ep042 island drawn frozen at its ask: jet N-JUST-ME, stairs, Jerry, sea); holds the sign, writes STILL HERE. (21.0 s)"
-  },
-  {
-   "day": 44,
-   "type": "comment",
-   "summary": "TikTok @rymanyegrovo (0 likes): 'go to a city climb the tallest tower and admire how big the city is' -> private island: reads the card, a skyline peeks over the jet; rides Jerry across the sea (seagull on his head) -> BIG CITY harbour, Jerry shakes off like a dog; THE TALLEST TOWER: camera tilts up 200 floors; elevator line WAIT 6 HRS (Jerry queues); suction cups from the hip; climbs the glass: office worker sips coffee and stares; Jerry can't climb (tiny arms); faster through the clouds; gust pops a cup, dangles (wide: a speck on the tower), slaps it back; sprint; hauls onto the spire tip, wobble; pull-out: the city to the horizon, the island a speck at sea; close-up: eyes widen, real smile; sunset, the lights come on across the city; king-of-the-world pose; DING - Jerry corks out of the deck elevator; he drops down beside it; ask on the observation deck at night (61.3 s)"
-  },
-  {
-   "day": 45,
-   "type": "waiting",
-   "summary": "No qualifying comment on the day 44 posts (only TikTok @squidstockbob 'Travel to America and see the World Trade Center' - hidden by the platform and references a real attack; skipped). Waiting episode on the OBSERVATION DECK at night (ep044 deck drawn frozen at its ask; camera on him + the lit city, Jerry/elevator just off frame left); holds the sign, writes STILL UP HERE. (21.0 s)"
-  },
-  {
-   "day": 46,
-   "type": "comment",
-   "summary": "TikTok @andrafobia (0 likes): 'climb much more higher to the end of antenna' -> observation deck: reads, looks up; insert: the spire's antenna is 2 ft tall with an END OF ANTENNA plate; runs right to the core wall: ANTENNA panel (EXTEND/RETRACT), points Jerry at EXTEND, out the ROOF ACCESS door into the wind; Jerry can't reach (tiny arms), presses it with his snout; spire tip: grabs the tiny antenna, CLUNK, it telescopes and yanks him up; climb on the red/white mast while it extends: city lights fall away, clouds, Santa's sleigh alongside checks its list (tick), frost/icicles/shiver, icy rung slip - hangs by one hand (heartbeat), wide: speck on a hair-thin line, back on, space + Earth curve, satellite clips his curl (boing), sunrise melts the frost, CLUNK out of antenna, last rungs to the plate; hauls onto the tip, wobble; pull-out to the curve of the Earth; flag with his own face planted, salute; space station astronaut stares over a drink pouch, coffee blob floats, blind down; ask at the end of the antenna (61.2 s)"
-  }
- ]
+  "history": [
+    {
+      "day": 1,
+      "type": "ask",
+      "summary": "walks in, pulls giant clipboard from where a pocket would be, writes TELL ME WHAT TO DO NEXT IN THE COMMENTS, holds it up, blinks"
+    },
+    {
+      "day": 2,
+      "type": "waiting",
+      "summary": "no comments on day 1; holds the sign, turns it, writes I'LL WAIT. under the message, dead stare (21 s)"
+    },
+    {
+      "day": 3,
+      "type": "waiting",
+      "summary": "still no comments on days 1-2; holds the sign (with I'LL WAIT. on it), turns it, writes STILL HERE. under the message, dead stare (21 s)"
+    },
+    {
+      "day": 4,
+      "type": "comment",
+      "summary": "@neoblade75 (IG): 'Beat Mc in hardcore mode:)' -> full-screen cards: DAY 1 punches a log out of a tree (top floats); NIGHT 1 in a dirt pillar; DAY 41 drops into the floor portal; STILL DAY 41: black blocky dragon swipes him to half a heart, he pulls a pixel sword, flurry of hits, one last tap, it dissolves; victory text scrolls beside him; drops the sword and does the ask right there in the End (71.8 s)"
+    },
+    {
+      "day": 5,
+      "type": "comment",
+      "summary": "@nerdbpy (IG): 'Eat a billion big Mac’s' -> RE-CUT on Justin's outline: reads the card in the End, walks right into a new world with a red/yellow burger place; a dump truck backs in and dumps 1 BILLION BURGERS on him; head pops out of the pile; unwraps and eats them one bite each, faster and faster (BURGERS LEFT counter), belly swelling, wrappers piling up; struggles through the last two; huge belly, exhausted; eyes go wide; a cartoon poop jet launches him into the sky (loops, flips, a twirl past clouds and stars) while the belly deflates; falls and lands on his butt; stands; deadpan ask in front of the store (69.2 s)"
+    },
+    {
+      "day": 6,
+      "type": "comment",
+      "summary": "@nerdbpy (IG): 'Rock a baby to sleep. (My mom said this)' -> RE-CUT on Justin's outline: a mom hands him her baby and runs into the burger place; it cries, he's frazzled; he cradles and rocks it to sleep, then falls asleep too (Zzz); she comes back, eats a burger in one bite, takes the baby, kisses his cheek; he blushes; she runs off; deadpan ask, blushing (56.5 s)"
+    },
+    {
+      "day": 7,
+      "type": "comment",
+      "summary": "@nerdbpy (IG): 'Join Hogwarts.' -> RE-CUT 2 on Justin's notes: owl drops the letter; he reads it, shows us YOU'RE IN.; owl points; he sprints into the 9 3/4 brick wall, bounces off, stars; owl points again: a DOOR TO WIZARD SCHOOL in the same wall; through it to the castle; the giant talking hat checks his head (hello... echoes): THERE'S NO BRAIN IN THIS HEAD. EXPELLED. FOREVER. -> blasts him into the empty white room; the letter follows him down, EXPELLED stamped across it; deadpan ask (72.6 s)"
+    },
+    {
+      "day": 8,
+      "type": "comment",
+      "summary": "@second_degree_burn (IG): 'Fly a plane' -> RE-CUT on Justin's notes: white room -> airfield; takeoff; loops until his face goes green; keeps climbing into space; engine dies in the silence; pukes a zero-g blob (back to normal); long stare; plane drops; re-entry on fire; crashes nose-first into the airfield (giant dust cloud); flung out onto his butt; the flaming puke splats beside him; deadpan ask on the airfield (65.6 s)"
+    },
+    {
+      "day": 9,
+      "type": "comment",
+      "summary": "@nicolascechettoschuller (IG): 'Go to green hill' -> RE-CUT on Justin's notes: airfield -> walks into a generic green hill (music kicks in); rings; run; blur legs; giant loop; RINGS 999; blasts past the GOAL sign, skids; sign spins and lands on his face; victory stance + peace sign, jingle; a tiny ladybug robot putters up very slowly, pokes him and knocks him flat on his back; every ring bursts out (RINGS 0); bug leaves; he sits up, stands; deadpan ask (57.8 s). Original Mega Drive-style FM music + game-style SFX."
+    },
+    {
+      "day": 10,
+      "type": "comment",
+      "summary": "@second_degree_burn (IG): 'Pick up a ring and take it to mordor' -> RE-CUT 2: snatches the last ring (RINGS 1); sprints to the black gate (ONE DOES NOT SIMPLY WALK INTO MORDOR); whistle -> giant eagle flies him over the wall; the eye's searchlight sweeps (heartbeat), closes in; he puts the ring on and vanishes; the beam locks on the eagle carrying a floating ring; the eagle looks at its empty talons, at the eye, drops him and bolts; the ring falls into the volcano; he lands invisible on the ledge, takes it off; holds it over the lava, lets go (RINGS 0); lunges after it on reflex and teeters on the edge, arms windmilling, as it melts; rumble, lava rises; the volcano fires him out; the eye shakes and blows up, the tower collapses; he crash-lands in the rubble; a chunk lands next to him; the burnt-out eyeball rolls up beside him; the eagle shows up now that it's over; deadpan ask in the ruins with the eagle (61.1 s)"
+    },
+    {
+      "day": 11,
+      "type": "comment",
+      "summary": "@angela.tgz (IG): 'Build a cat shelter and be happy about it' -> RE-CUT on Justin's notes: reads it in Mordor, hears a mew, runs right into a sunny town; a black kitten in a FREE KITTEN box; slow blinks; he picks it up, stiff smile, it purrs, the smile softens; strays everywhere; the kitten climbs onto his head; hammer; build cloud -> CAT RESCUE SHELTER; rescues a tree cat and a line of kittens; inside: the can (every head turns), the box over the fancy bed, the mug pushed off the shelf (caught); ADOPTION DAY - the mom adopts the orange cat; he stamps ADOPTED on every photo, the last is the kitten's - he adopts it, hug, real smile; ask: TO HELP SAVE REAL CATS, PLEASE DONATE TO THE CAT HOUSE ON THE KINGS AT CATHOUSEONTHEKINGS.COM -> page flip -> TELL ME WHAT TO DO NEXT IN THE COMMENTS (68.3 s)"
+    },
+    {
+      "day": 12,
+      "type": "comment",
+      "summary": "@bloody_reckless_1995 (IG): 'Take your cat to the theme park and go on rides, have fun' -> reads it in the town, a coaster rumble far off, kitten perks up; runs right through the FUN PARK arch; teacups: the kitten hops onto the wheel and bats it, faster and faster, he laughs; dizzy; the kitten stares up at THE BIG ONE; YOU MUST BE THIS TALL: short by a hair even on tiptoe, the kitten sits up -> DING; KEEP ARMS AND LEGS INSIDE, lap bar; lift hill clack, hang at the top (heartbeat), the kitten slow-blinks, arms up; drop, loop, airtime, loop 2, FLASH, brakes, biggest smile; RIDE PHOTO: him screaming with joy, the kitten bored; the photo prints, the kitten keeps it; ask at the exit (63.1 s)"
+    },
+    {
+      "day": 13,
+      "type": "comment",
+      "summary": "@second_degree_burn (IG): 'Go to the movies!' -> RE-CUT on Justin's notes: runs out the park's back gate to MEGAPLEX 30; NO PETS: tiny cowboy hat on the kitten, the usher stares him down, waves him in; SMALL popcorn $47.50; tip screen, the cashier stares, he presses 30% ($61.75); tosses the hat in the theater; a giant in a top hat sits right in front, leans when he leans; 47 previews, eats it all before the movie; the movie starts, he can't see it -> pulls out a periscope, raises it over the hat, watches the car jump the explosion; THE END - the tall guy gets up and leaves; ask in the aisle (68.0 s)"
+    },
+    {
+      "day": 14,
+      "type": "comment",
+      "summary": "@sohomnilesh (IG): 'Go to diddy party' (Justin's pick + outline) -> theater EXIT -> black car -> endless driveway -> mansion doors open by themselves -> ALL WHITE dress code (he passes) -> canape -> the host in a white suit + shades taps his shoulder, staredown, BABY OIL -> chase through the west wing doors -> oil slick: he slides under the table, the host wipes out into the champagne tower -> escape to the car -> party favor: tiny baby oil, tossed -> ask in the back seat (63.2 s). Racetrack cut archived, never aired."
+    },
+    {
+      "day": 15,
+      "type": "comment",
+      "summary": "@nicolascechettoschuller (IG): 'Seja feliz' -> back seat, brakes; out at a beach (mosaic sidewalk), the car reverses away for good; forced smile sags; finger smile flops; ice cream - a seagull steals the whole cone; a rain cloud pops over his head, follows him, lightning hits the sand next to him; he sits in the rain; the cloud's gust -> kite -> yanked up through the cloud into the sun, smiles, laughs, loop-de-loop past the cable car; the cloud rains out -> rainbow, wind dies, he slides down the rainbow, lands in the sand; the gull drops the same cone back, he catches it and eats it, a huge real grin; ask on the beach with a small smile (62.9 s, re-cut)"
+    },
+    {
+      "day": 16,
+      "type": "waiting",
+      "summary": "no qualifying comment on day 15 (TikTok @hmmmmm_ooo0 'cool' is a remark, not a request; IG: none); on the beach, rainbow behind him, kite on the sand: holds the sign, turns it, writes I'LL WAIT HERE. under the message, dead stare (21 s)"
+    },
+    {
+      "day": 17,
+      "type": "comment",
+      "summary": "@elijah_paradise (IG): 'Get a girlfriend and have a baby' -> ALT CUT on Justin's notes (posted ~8 PM after the original went out at 7 by mistake): beach -> park: rose ignored; spaghetti kiss; the stork: SIGN HERE, baby in his lap; montage (SOLD, slow dance, fridge photo, couch); record scratch; he games while she bounces the crying baby; one more plate on the dish tower; she vacuums in front of his game, the cord unplugs the TV; 3 AM, dark, her angry eyes, he sneaks in, CLICK; argument bubbles; WE NEED TO TALK; she leaves with the baby; comes back for the couch; he shrugs, sits on the floor, plays; push into the TV: TELL ME WHAT TO DO NEXT IN THE COMMENTS (66.0 s)"
+    },
+    {
+      "day": 18,
+      "type": "comment",
+      "summary": "@_taun_taun (IG): 'Hit the lottery for 10 million and get your family back' -> RE-CUT on Justin's direction (the dinosaur cut never aired): empty house -> corner store: $1 ticket, the draw on the store TV, heartbeat, the ticket insert, 42 -> JACKPOT $10,000,000; curl springs, slow grin; the clerk faints, pops up with a giant check; thought: the family photo -> her window: check overhead, she shuts the curtain; check droops -> controller in the trash; ring box, one knee; she comes out with the baby: yes; hug -> home: they carry the couch back in; the black kitten wanders in and curls up between them; ask on the TV (61.6 s)"
+    },
+    {
+      "day": 19,
+      "type": "comment",
+      "summary": "@nevaehells (IG): 'Raise your kid to be the next LeBron james' -> RE-CUT on Justin's call (the routine had skipped it for naming a real person; a waiting cut never aired): couch -> he takes the baby, runs out right -> neighbourhood court: baby + ball, deadpan; day/night time-lapse: toddler granny shot bonks Dad; crossover ankle-breaker + swish; THE CHOSEN ONE magazine on Dad's face; teen dunk; grown kid's chase-down block pins Dad's layup; THE FINALS: WITNESS banner, chalk toss cloud swallows Dad, GAME 7 100-101 0:05, free-throw-line dunk shatters the backboard, 102-101 FINAL, confetti, Dad's small smile; the trophy flattens Dad; ask at centre court (60.3 s) | RE-CUT 2: the son's high-top; the green team on the last play (#7 ankles, #11 flown over, #4 dunked on); no ask cut - the trophy lands upright on Dad's belly and the camera pushes in on its plaque: TELL ME WHAT TO DO NEXT IN THE COMMENTS"
+    },
+    {
+      "day": 20,
+      "type": "comment",
+      "summary": "@second_degree_burn (IG): 'Take your wife out on a date' -> arena: flat under the trophy, reads it, he's late -> LE FANCY street: she waits, clock 9:47, rose (taken) -> inside: menu insert (AIR (FRENCH) $95), violinist closer, then three; one pea under silver domes; receipt unrolls off screen, TOTAL $4,817.00 insert; pays $1; waiter points -> cannonball out the door into a hot dog cart, KABOOM, hot dog rain; she laughs, hot dogs on the curb, head on his shoulder; violinists follow them out; ask on the curb (60.9 s)"
+    },
+    {
+      "day": 21,
+      "type": "comment",
+      "summary": "TikTok @thatboypiwko: 'Go buy a ps5 and gta 6' -> LE FANCY curb (she nods) -> GAME CAVE strip mall, COMING NOV 19 / TODAY NOV 12; sits first in line; 7-day time-lapse (line grows, pizza boxes); 11:59 DELAYED sign fake-out (heartbeat, push-in) -> OPEN at 12:00; stampede flattens him; LAST ONE console + game, $569.98 insert; sock of pennies buries the counter + clerk, KA-CHING; boxes overhead, light beam, choir; demo TV: UPDATE 1 OF 47 -> 2 OF 47; ask in the store (62.9 s)"
+    },
+    {
+      "day": 22,
+      "type": "comment",
+      "summary": "IG @alex03330_ (2 likes): 'Use dark magic to transform the world into gta 6 except your the main character...' (Justin's call; card trimmed before the innuendo clause; the routine's waiting cut never aired) -> GAME CAVE: DARK MAGIC spellbook from the hip, UPDATE 47 OF 47 -> PRESS START, magic blast -> runs out into a neon crime-game city, HUD pops in; the leading lady (original) by a pink convertible: palm lean (it bends, he falls) 0%, finger guns 5%, boombox synthwave 40%, cheat code -> CHEAT ACTIVATED, money rain $999,999,999, 90-99%; baby cries, wanted stars 1..5: his wife with the baby; finger guns on the wife; leading lady drives off; wife leaves with the baby, comes back for the boombox; last dollar on his head; WASTED; his phone buzzes at his hip, he digs it out: COUSIN calling... he stares at us and lets it ring, declines without looking, the text comes anyway: LET'S GO BOWLING!, he drops the phone at his feet; ask on the street (67.6 s)"
+    },
+    {
+      "day": 23,
+      "type": "waiting",
+      "summary": "No comments on the day 22 posts (TikTok 0, IG 0). Neon game city sidewalk (bent palm, money on the ground, phone at his feet, HUD + 5 flashing stars); holds the sign, writes STILL WANTED. (21.0 s)"
+    },
+    {
+      "day": 24,
+      "type": "fallback (days 24-30)",
+      "summary": "Days 24-30 (2026-11-15..21) aired as re-posts of the day 23 video, caption 'day N · still waiting 👇'. Not recorded by those runs; reconstructed from Buffer on 2026-11-22."
+    },
+    {
+      "day": 31,
+      "type": "comment",
+      "summary": "IG @panque.4 (2 likes): 'Buy a luxury car then go for the goth girls' -> neon sidewalk: $ sack from the hip, scoops the money (cut), runs out through purple fog -> PRESTIGE MOTORS: snobby salesman, money avalanche buries him, keys; gold hypercar, scissor door, exhaust flames, launch -> THE CRYPT: three goth girls (original); car alarm, exhaust fireballs (yawn), DRESS CODE: ALL BLACK -> matte black paint in one throw (one glance); looks at the cemetery; floors it through the gate, tombstone ramp, front flip into the open grave, KABOOM, bats fill the screen; the girls come over, black rose, group shot in the lightning, a bat on his curl; ask in the cemetery, rose in his teeth (61.2 s)"
+    },
+    {
+      "day": 32,
+      "type": "comment",
+      "summary": "IG @cr1ms0n_h0rnet (0 likes): 'Make dinosaurs come back to life and ride one' -> cemetery: rose drops from his teeth, runs right through the fog -> MUSEUM OF NATURAL HISTORY plaza -> DINOSAUR HALL: T. rex skeleton, amber mosquito, DNA syringe, toe jab, nothing; tail twitch, water cup ripples, heartbeat, bones glow, FLASH: living T. rex, EXTINCT plaque falls; it steps down (cup jumps), he freezes, sniff x3, ROAR (bat blown off his curl), wipe; saddle, the stare; rides it bucking through the hall (posts fly, pterosaur skeletons swing), SMASH through the glass wall, leap onto the street, gallop, small smile, three pterodactyls catch up; red light skid; tiny arms can't reach the itch, he scratches its snout; ask on the sidewalk with his T. rex (65.0 s)"
+    },
+    {
+      "day": 33,
+      "type": "comment",
+      "summary": "IG @nicolascechettoschuller (0 likes): 'Go to mars' -> night street: red dot by the moon; rides the T. rex right through a fog bank -> LAUNCH SITE: giant rocket, countdown board; fishbowl helmet from the hip, then a GIANT one for the rex; cramped capsule, 3-2-1, big red button; liftoff, space over the Earth; an ASTEROID - the rex panics (tiny pupils, sweat); he yanks the stick, near miss; pulls the shade, pats its helmet; flips over Mars, flame sputters out, crash landing, red dust cloud; one small step (footprint), the rex jumps down (big print), floats up in low gravity; a lonely rover rolls in, beeps happy birthday to itself, selfie (he doesn't smile, the rex does); ask on Mars (62.4 s)"
+    },
+    {
+      "day": 34,
+      "type": "comment",
+      "summary": "IG @cr1ms0n_h0rnet (0 likes): 'Name the dinosaur Jerry' -> Mars landing site: reads it, looks at the rex; a red dust storm rolls in; rides out right past the rocket, the storm behind -> MARS BASE 1 (POP. 0): HELLO MY NAME IS sticker from the hip, writes JERRY, slaps it on its belly; tiny arms can't reach it; JERRY! sign (it looks at the moons, yawns); JERRY!!! (it turns, tail near-miss, he ducks); stare; greenhouse -> giant potato; the rex whips round, stomps over, CHOMP; JERRY without potato -> it looks away; potato on a stick -> satellite view: the chase stomps J-E-R-R-Y; the planet from space with JERRY on it; it catches the potato; JERRY? -> it nuzzles him, small smile; the rover rolls in holding a blank name tag; ask at the base (61.0 s)"
+    },
+    {
+      "day": 35,
+      "type": "comment",
+      "summary": "TikTok @irdlubuhsmmp (0 likes): 'Smile' -> Mars Base 1: tries, quivers, creak, nothing; the rover beeps and points right; rides Jerry through a dust devil -> CYDONIA, the Face on Mars (as flat as him), an orbiter crosses the sky; fingers to his mouth - tok, tok on the helmet; hand mirror from the hip - it cracks, drops, shatters; Jerry tickles him with a feather - one eyebrow twitch; the rover dances to its happy-birthday beeps, wheelie, tips over; idea -> jackhammer from the hip, carves a giant grin into the face, faster and faster; tries to copy it, strain builds; RUMBLE, the face's eyes grind open, heartbeat; it LAUGHS - every HA bounces the ground, rover flipped upright, he's launched, flips, lands on his butt; he smiles, then laughs for real; hard cut wide, flat again, the orbiter's FLASH: grainy b/w frame 35A72 - everyone laughing, him flat with eyes shut; ask at Cydonia (61.1 s)"
+    },
+    {
+      "day": 36,
+      "type": "comment",
+      "summary": "IG @nicolascechettoschuller (0 likes): 'Try find extraterrestrial life' -> Cydonia: nothing alive, the rover points right; rides Jerry through a dust devil -> JEZERO CRATER (ANCIENT LAKE BED); magnifying glass from the hip, insert: his giant eye over a rock, flips it: nothing; a green head peeks over the ridge, ducks as he turns; the rover drills, sample cup: dust, sad boop; three heads peek; Jerry sweats, tiny arms can't tap him, heads duck again; drops the glass, giant radio dish from the hip; insert: printout 6EQUJ5, circled, Wow!; four aliens tiptoe up behind him (heartbeat), Jerry hides behind the dish; tap tap; face to face; TAKE ME TO YOUR LEADER - he points at Jerry, who steps out and waves; remote beep, hum, a giant mothership rises over the crater rim; tractor beam: aliens float up, then him; under the ship a giant eye studies him through a giant magnifying glass, scan line, BZZT; dropped on his butt; the ship zooms away; NO INTELLIGENT LIFE FOUND sign stabs in beside him; ask at Jezero (61.0 s)"
+    },
+    {
+      "day": 37,
+      "type": "comment",
+      "summary": "TikTok @hellllpppppp (0 likes): 'give it a fade' -> Jezero: a flyer slaps his helmet (FRESH FADES / MARS'S ONLY BARBER / 1 MILE); rides Jerry through a dust devil -> the BARBERSHOP dome (giant barber pole, FADES, WALK-INS WELCOME, LAST BARBER FOR 140,000,000 MILES); inside: BARBER-BOT, FADES chart (he points at SKIN), clippers revved, scan: HAIR COUNT: 1; close on the one curl, clippers sputter; he pulls HAIR GROWTH (insert: USE 1 DROP), pours the whole bottle; curl twitch, rumble, heartbeat; FOOMP: giant afro fills the shop; outside hair bursts out the door/windows, pole tilts, Jerry jumps; chair + cape, six clipper arms, slow then frenzy, clippings pile, robot steams; outside the hair snowblows onto Jerry (buried to the helmet); poof; the line-up with a trimmer (heartbeat); Jerry ACHOO, the shop shakes, trimmer freezes by his brow; tik; blow, duster, cape snap; spin -> mirror reveal: flat-top skin fade; hand mirror insert: tiny Jerry in the back; small real smile; photo FLASH onto FRESH CUTS; $25 -> potato -> ...OK; outside with his helmet, a dust devil takes the fade, curl springs up; ask outside the barbershop (64.1 s)"
+    },
+    {
+      "day": 38,
+      "type": "comment",
+      "summary": "TikTok @gage_monster (1 like): 'Make a poop' -> barbershop: belly gurgle, NO PUBLIC RESTROOM flips over WALK-INS; rides Jerry through a dust devil -> MARS POTATO FARM (SOL 1: NEED FERTILIZER), FERTILIZER tank (EMPTY), porta-potty LAST TOILET FOR 140,000,000 MILES; rattle: OCCUPIED (insert); waits, heartbeat, knock knock / knock knock back; Jerry sniffs the vent, recoils; potty dance; FLUSH, an alien steps out reading MARS DAILY, stare, walks off; he goes in, slam; inside: empty roll spins, giant roll pulled from the hip; strain (red heat, quiver, walls bulge, potty shakes outside); silence; plop; relief; bulge down the pipe, gauge EMPTY->FULL ding; the farm sprouts and pops potatoes; a giant potato lifts the potty into the sky; it tips, he tumbles out (TP streamer), lands on a potato pile, potty lands upright beside him; potato tonks his helmet; Jerry eats the giant potato; Jerry's belly gurgles, it looks at the potty: VACANT (insert); ask at the farm (62.1 s)"
+    },
+    {
+      "day": 39,
+      "type": "comment",
+      "summary": "TikTok @andreykrasikov81 (0 likes): 'make a trucking empire' -> potato farm: eyes the potato mound, pulls a whole red semi from his hip; reverses BEEP BEEP, crushes the porta-potty flat, bumps the mound - the top tumbles into the trailer; Jerry hops on, eats one; drives out right through a dust devil -> HIGHWAY 1 depot: aliens with POTATOES?, air brakes, dumps the load, gets a sack of $; MARS TRUCKING CO. rolled onto the shed sign, FLEET 1->2; trucks stream past faster, FLEET 16->128->1,000->50,000->1,000,000 - cuts to cab windows: it's him driving every truck, coffee cups stacking, lids heavier, BREAKER 1-9; traffic jam; space: Mars ringed by trucks; a kid alien does the arm-pump, he pulls the horn cord: HONK; a million trucks honk back - shockwave around the planet, blast launches him onto the potato pile; the kid pumps again; tiny bike horn: honk.; Jerry tries the arm-pump; ask at the depot (60.8 s)"
+    },
+    {
+      "day": 40,
+      "type": "waiting",
+      "summary": "No qualifying comment on the day 39 posts (only TikTok @fakedogessstack 'establish monopoly selling doge nfts' - skipped as likely crypto/NFT self-promotion). Waiting episode at the HIGHWAY 1 truck depot (ep039 depot drawn frozen at its ask: FLEET 1,000,000, potato pile, aliens, alien kid), helmet on; holds the sign, writes I'LL WAIT. (21.0 s)"
+    },
+    {
+      "day": 41,
+      "type": "comment",
+      "summary": "IG @bloody_reckless_1995 (1 like): 'Adopt an alien kitty, fly home so it can go live with your other kitty and make them a little house with stuff to climb and name them' -> depot: reads, runs right through a dust devil -> MARS ALIEN KITTY RESCUE: pen of three-eyed kitties, one floats up and boops his helmet; the lonely one in a box: three-eyed slow blink, he blinks back; insert ADOPTION FORM (NEW HOME: EARTH) + ADOPTED stamp; holding it, its antennae glow and push the volunteer's mug off the table; it points an antenna at Earth (insert: the blue dot); hops on his helmet; rocket from the hip; wide: Jerry hides behind a boulder; launch (Jerry's tail out of the hatch), space, re-entry heartbeat, tiny chute then huge chute; lands in his backyard; Jerry pops out like a cork, helmet flies off; he takes his helmet off; the black kitten comes out of the cat flap; standoff -> nose boop -> head-bump; hammer + build cloud -> cat house with stuff to climb; they climb it; insert: he paints TATER and TOT; Jerry licks its lips; the kittens sleep in Jerry's helmet; small smile; ask with the Cat House on the Kings donation page (71.9 s)"
+    },
+    {
+      "day": 42,
+      "type": "comment",
+      "summary": "TikTok @tripod843d (0 likes): 'Get a private jet' -> backyard: a jet roars over, shadow on the lawn; runs right with Jerry through the hedge -> PRIVATE TERMINAL: red carpet + ropes + RESERVED sign, no jet; toy jet from the hip, tossed on the carpet, POP car / POP bus (Jerry hops back) / POP giant private jet N-JUST-ME, stairs fold onto the carpet; celebrity wave at the top of the stairs to nobody; Jerry's tail zips into the door; takeoff; cutaway cabin: pilot cap, DING, hat swap to flight attendant, safety demo to an empty cabin (Jerry copies with tiny arms); nobody flying - the nose dips, the bowl slides, sprint back and pull up; faster: pours warm nuts / call button DING / hot towel / blur runs with hats swapping; one warm nut to the mouth, heartbeat, NOSE OVER: zero-g, ocean in the windows, swims to the yoke, pulls, everything slams down; outside: skims the sea, 3 skips, lands on a tiny PRIVATE ISLAND, nose on the palm, coconut bonk; stairs down, Jerry corks out; him at the top in both hats; the lost nut tik-tiks down the stairs to his feet, he eats it (crunch, small smile), tosses the hats back in; ask on the island (61.9 s)"
+    },
+    {
+      "day": 43,
+      "type": "waiting",
+      "summary": "No qualifying comment on the day 42 posts (only TikTok @fakedogessstack 'establish monopoly selling doge nfts' again - skipped as crypto/NFT self-promotion). Waiting episode on the PRIVATE ISLAND (ep042 island drawn frozen at its ask: jet N-JUST-ME, stairs, Jerry, sea); holds the sign, writes STILL HERE. (21.0 s)"
+    },
+    {
+      "day": 44,
+      "type": "comment",
+      "summary": "TikTok @rymanyegrovo (0 likes): 'go to a city climb the tallest tower and admire how big the city is' -> private island: reads the card, a skyline peeks over the jet; rides Jerry across the sea (seagull on his head) -> BIG CITY harbour, Jerry shakes off like a dog; THE TALLEST TOWER: camera tilts up 200 floors; elevator line WAIT 6 HRS (Jerry queues); suction cups from the hip; climbs the glass: office worker sips coffee and stares; Jerry can't climb (tiny arms); faster through the clouds; gust pops a cup, dangles (wide: a speck on the tower), slaps it back; sprint; hauls onto the spire tip, wobble; pull-out: the city to the horizon, the island a speck at sea; close-up: eyes widen, real smile; sunset, the lights come on across the city; king-of-the-world pose; DING - Jerry corks out of the deck elevator; he drops down beside it; ask on the observation deck at night (61.3 s)"
+    },
+    {
+      "day": 45,
+      "type": "waiting",
+      "summary": "No qualifying comment on the day 44 posts (only TikTok @squidstockbob 'Travel to America and see the World Trade Center' - hidden by the platform and references a real attack; skipped). Waiting episode on the OBSERVATION DECK at night (ep044 deck drawn frozen at its ask; camera on him + the lit city, Jerry/elevator just off frame left); holds the sign, writes STILL UP HERE. (21.0 s)"
+    },
+    {
+      "day": 46,
+      "type": "comment",
+      "summary": "TikTok @andrafobia (0 likes): 'climb much more higher to the end of antenna' -> observation deck: reads, looks up; insert: the spire's antenna is 2 ft tall with an END OF ANTENNA plate; runs right to the core wall: ANTENNA panel (EXTEND/RETRACT), points Jerry at EXTEND, out the ROOF ACCESS door into the wind; Jerry can't reach (tiny arms), presses it with his snout; spire tip: grabs the tiny antenna, CLUNK, it telescopes and yanks him up; climb on the red/white mast while it extends: city lights fall away, clouds, Santa's sleigh alongside checks its list (tick), frost/icicles/shiver, icy rung slip - hangs by one hand (heartbeat), wide: speck on a hair-thin line, back on, space + Earth curve, satellite clips his curl (boing), sunrise melts the frost, CLUNK out of antenna, last rungs to the plate; hauls onto the tip, wobble; pull-out to the curve of the Earth; flag with his own face planted, salute; space station astronaut stares over a drink pouch, coffee blob floats, blind down; ask at the end of the antenna (61.2 s)"
+    },
+    {
+      "day": 47,
+      "type": "waiting",
+      "summary": "No comments at all on the day 46 posts (TikTok 0, IG 0). Waiting episode at THE END OF THE ANTENNA in space (ep046 tip_world frozen at its ask: Earth, sun, beacon + plate, his flag, the space station with its blind down); holds the sign, writes NO AIR UP HERE. (21.0 s)"
+    }
+  ]
 }
