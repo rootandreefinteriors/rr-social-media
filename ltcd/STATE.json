@@ -1,30 +1,32 @@
 {
   "show": "let the comments decide",
-  "day": 48,
+  "day": 49,
   "last_episode": {
-    "day": 48,
+    "day": 49,
     "type": "comment",
-    "folder": "episodes/ep048",
-    "video": "videos/day048.mp4",
-    "posted_at": "2026-12-09T19:00-05:00 (scheduled)",
+    "folder": "episodes/ep049",
+    "video": "videos/day049.mp4",
+    "posted_at": "2026-12-10T19:00-05:00 (scheduled)",
     "buffer": {
-      "tiktok": "6b19ab817c2ec5267308ef2c",
-      "instagram": "6b19ab875b79a376526590e2"
+      "tiktok": "6b1afc7650fca4d99526b1ad",
+      "instagram": "6b1afc794095f34b45925b7b"
     },
-    "note": "Buffer uses the commit-pinned raw URL @d2a305b."
+    "note": "Buffer uses the commit-pinned raw URL @97d2903."
   },
-  "ask_since_day": 48,
+  "ask_since_day": 49,
   "waiting_streak": 0,
   "world": {
-    "location": "ON THE MOON, ON TOP OF A MOUNTAIN OF BABY ALIENS (day 48): ep048 top_world(): black sky + stars, the Earth fixed in the frame at screen (300,520) r150 (view_earth), a grey far crater wall up to FLOOR_Y-1700 (far_wall; keeps his black limbs readable - never put him against black sky), the near grey ground at FLOOR_Y+700, and the MOUND of curly baby aliens (mound(), top at FLOOR_Y at HXA+100, width 1500) he stands on. HXA = ep048 HXD (MX+2530, MX=200000000). The date table (TBX=MX+3000, green candle lit, cheese wedge, knife) and the crash site (empty extinguisher, golf ball + 18 pin, her rock) are on the moon floor below/left. S.floor=False.",
+    "location": "THE LUNAR OFFICE OF NAMES, on the moon (day 49): ep049 office_room() at OX=210000000 - pale panel walls, ceiling lights, a porthole with the Earth (PORT), a wall clock, LUNAR OFFICE OF NAMES sign, an AIRLOCK door on the left (DOOR_X), TAKE A NUMBER machine, NOW SERVING display (now reads NEXT), 4 blue waiting chairs (babies with tickets sit in them), the NAMES counter (CNT0..CNT1, CTOP) with the three-eyed purple clerk (clerk_alien, CLX) and a CLOSED sign; a paper drift + loose sheets on the floor. Ask position HASK = OX+420. S.floor=False.",
     "companions": [
-      "HER: the moon alien he dated (day 48) - green, big black eyes, a PINK BOW on her left antenna, antennae glow when she's happy, stretchy arms; ep048 alien(). Stands next to him on the pile.",
-      "THE BABIES: hundreds of baby aliens, each with HIS curl (ep048 baby()); the pile he stands on. Delivered by space storks in fishbowl helmets + one GIANT stork.",
-      "JERRY, his T. rex (O.draw_trex, scale 1.35) - HELLO MY NAME IS JERRY sticker, saddle, loves potatoes; left on the tower's observation deck in BIG CITY on Earth (day 46), not with him",
-      "left behind (never going back): the end of the antenna (flag), BIG CITY, the backyard/home (TATER + TOT, the cat house, wife + baby), the private jet island, Mars"
+      "BUB: the baby alien he named (day 49) - green, his curl, wears a HELLO MY NAME IS BUB sticker (ep034 name_tag); sits on the office counter (BABY_C). Rode on his head on the way in.",
+      "THE CLERK: three-eyed purple alien bureaucrat with a tie, half-lidded, behind the NAMES counter (ep049 clerk_alien). Slow. Owns a giant stamp.",
+      "HER (the moon alien he dated, pink bow) + the rest of the babies: back at the baby pile outside; several babies followed him in holding tickets (1,000,000+). Not on screen in the office except babies in the chairs/doorway.",
+      "JERRY, his T. rex - left on the tower deck in BIG CITY on Earth (day 46), not with him",
+      "left behind (never going back): the top of the baby pile, the end of the antenna, BIG CITY, the backyard/home (TATER + TOT), the jet island, Mars"
     ],
     "props": [
-      "day 48 on the moon: the EMPTY FIRE EXTINGUISHER at the crash site; a golf ball + an 18 pin; the date table with a green-lit candle, a cheese wedge (the moon is cheese) and a cheese knife; the rose was eaten",
+      "day 49 in the office: his ticket 999,999 on the counter; the APPROVED form page (NAME: BUB) on the counter by the clerk; 4,000 pages of FORM 7-B as a paper drift on the floor; the pen is lost in the paper",
+      "on the moon outside: the date table, the empty fire extinguisher, golf ball + 18 pin (day 48)",
       "left at the end of the antenna: his FLAG with his own face, the END OF ANTENNA plate + beacon",
       "left on Earth/Mars: the private jet, the suction cups, the rocket, MARS TRUCKING CO."
     ],
@@ -57,7 +59,8 @@
       "got a private jet (day 42, TikTok @tripod843d): a jet roared over the backyard; ran right through the hedge to a PRIVATE TERMINAL (red carpet, velvet ropes, RESERVED: PRIVATE JET, no jet); pulled a TOY jet from his hip, tossed it on the carpet - POP POP POP into a giant private jet (N-JUST-ME), stairs folded down onto the carpet; celebrity wave from the stairs to nobody; Jerry squeezed in (tail last); it's private so he was the pilot, the flight attendant and the only passenger: safety demo to an empty cabin, every time he left the cockpit the nose dipped (pour nuts, call button DING, hot towel, blur runs); raising one warm nut, the jet nosed over (zero-g), he swam back and pulled up; it skimmed the sea, skipped 3 times like a stone and landed on a tiny PRIVATE ISLAND, nose on the only palm (coconut bonk); Jerry corked out of the door; the lost nut rolled down the stairs and he ate it (small smile); tossed both hats back into the jet. Looks normal.",
       "climbed the tallest tower in BIG CITY (day 44): rode Jerry across the sea from the private island (a seagull sat on his head), the elevator line was 6 HRS so he climbed the outside with suction cups (an office worker stared at him over his coffee; a gust popped a cup and he dangled), hauled himself onto the spire's tip, looked out at a city that goes to the horizon, eyes wide, real small smile; watched the sun set and the lights come on; king-of-the-world pose. Jerry took the elevator. Looks normal.",
       "climbed to the end of the antenna (day 46): the spire's antenna was 2 ft tall (plate: END OF ANTENNA); he had Jerry press EXTEND on the deck panel (snout - tiny arms), went out the ROOF ACCESS door, grabbed the antenna - CLUNK - it telescoped up and he climbed while it kept extending: clouds, Santa's sleigh pulled alongside and checked its list, frost + icicles, slipped on an icy rung and hung by one hand, space, a satellite clipped his curl, the sunrise melted the frost (normal again), CLUNK - it ran out; he climbed the last rungs to the plate, balanced on the tip; planted a flag with his own face on it and saluted; an astronaut in a passing space station stared over a drink pouch and pulled the blind down. Lives at the end of the antenna in space now.",
-      "went to the moon, dated an alien and had children (day 48): jumped off the end of the antenna, drifted off course, steered with a fire extinguisher, landed head-first; gave her a rose (it froze, she ate it); candlelit date - the match wouldn't light in no air, her glowing antenna lit it; cut a wedge of cheese out of the moon; a cow jumped over; he moonwalked and floated off, she reeled him back with her stretchy arm and kissed his cheek (curl sprang up); storks: SIGN HERE, a baby with his curl, more, then a giant stork buried him in babies. Looks normal."
+      "went to the moon, dated an alien and had children (day 48): jumped off the end of the antenna, drifted off course, steered with a fire extinguisher, landed head-first; gave her a rose (it froze, she ate it); candlelit date - the match wouldn't light in no air, her glowing antenna lit it; cut a wedge of cheese out of the moon; a cow jumped over; he moonwalked and floated off, she reeled him back with her stretchy arm and kissed his cheek (curl sprang up); storks: SIGN HERE, a baby with his curl, more, then a giant stork buried him in babies. Looks normal.",
+      "named one of his baby aliens BUB (day 49): picked the one that boinged his curl, slid down the baby pile into the Lunar Office of Names, ticket 999,999 (NOW SERVING 001) in an empty room, waited while the counter sped up, the clerk nearly closed at 999,998, filled in a 4,000-page form (the pen caught fire, he blew it out), wrote B U B, the clerk stamped APPROVED so hard the finished pages fell on him; the baby got a HELLO MY NAME IS BUB sticker and said BUB. Tiny real smile. Then every other baby took a number. Looks normal."
     ],
     "notes": "Justin, 2026-11-09: his 11-08 note meant don't END episodes with new characters unless the comment asks for them. The girlfriend, baby and kitten are back as of day 18. The kitten doesn't need to ride on his head. | 2026-11-22: days 24-30 aired as 'day N · still waiting' re-posts of the day 23 video (those runs never committed state); the day count now follows the public captions (day 31).",
     "sign_line": "NO AIR UP HERE."
@@ -94,7 +97,8 @@
     "Get a private jet",
     "go to a city climb the tallest tower and admire how big the city is",
     "climb much more higher to the end of antenna",
-    "Go to the moon, date an alien and have children"
+    "Go to the moon, date an alien and have children",
+    "Name one of them: bub"
   ],
   "history": [
     {
@@ -306,6 +310,11 @@
       "day": 48,
       "type": "comment",
       "summary": "IG @cr1ms0n_h0rnet (0 likes): 'Go to the moon, date an alien and have children' -> end of the antenna: reads, spots the moon, jumps off right; drift over the Earth, slow tumble, off course (heartbeat), fire extinguisher from the hip jets him round (Gravity), the moon rushes up; head-first THUD; golf ball + 18 pin; the alien with a pink bow on a rock; rose from the hip frosts over, she eats it (CRUNCH), antennae glow; date table: match fizzles twice (no air), her antenna lights a green flame; cheese knife from the hip, the ground is cheese; a cow jumps over; moonwalk floats him off, her stretchy arm reels him back; she hops the table, MWAH, curl springs; space stork SIGN HERE, baby with his curl, two more storks, shadow, GIANT stork's DELIVERY bundle pours babies, buried; pile, head pops out, a baby boings his curl; ask on top of the pile with her (61.1 s)"
+    },
+    {
+      "day": 49,
+      "type": "comment",
+      "summary": "IG @cr1ms0n_h0rnet (0 likes): 'Name one of them: bub' -> top of the baby pile: reads, a baby boings his curl, scoops it, slides down the pile out right; LUNAR OFFICE OF NAMES: slides in, baby pops onto his head, ticket 999,999 vs NOW SERVING 001, empty chairs; waits, counter accelerates, Earth spins in the porthole; clerk reaches for CLOSED at 999,998 - DING 999,999; 4,000-page FORM 7-B thuds on the counter; pen from the hip, writes faster and faster, pages fly into a tower, pen catches fire, blown out; insert NAME OF BABY: B U B; giant stamp THUNK APPROVED; the tower falls on him, head pops out of the paper; HELLO MY NAME IS BUB sticker, baby says BUB., curl springs, tiny smile; DING NEXT - airlock packed with babies holding tickets; ask in the office (61.1 s)"
     }
   ]
 }
