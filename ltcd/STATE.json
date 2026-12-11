@@ -1,34 +1,31 @@
 {
   "show": "let the comments decide",
-  "day": 49,
+  "day": 50,
   "last_episode": {
-    "day": 49,
+    "day": 50,
     "type": "comment",
-    "folder": "episodes/ep049",
-    "video": "videos/day049.mp4",
-    "posted_at": "2026-12-10T19:00-05:00 (scheduled)",
+    "folder": "episodes/ep050",
+    "video": "videos/day050.mp4",
+    "posted_at": "2026-12-11T19:00-05:00 (scheduled)",
     "buffer": {
-      "tiktok": "6b1afc7650fca4d99526b1ad",
-      "instagram": "6b1afc794095f34b45925b7b"
+      "tiktok": "6b1c4fc8b64bd9c0f1e1a309",
+      "instagram": "6b1c4fcaa005c256b60bbe18"
     },
-    "note": "Buffer uses the commit-pinned raw URL @97d2903."
+    "note": "Buffer uses the commit-pinned raw URL @89e6b8c. TikTok caption has no @ (Buffer parsed @pioneer.zephyr as @pioneer)."
   },
-  "ask_since_day": 49,
+  "ask_since_day": 50,
   "waiting_streak": 0,
   "world": {
-    "location": "THE LUNAR OFFICE OF NAMES, on the moon (day 49): ep049 office_room() at OX=210000000 - pale panel walls, ceiling lights, a porthole with the Earth (PORT), a wall clock, LUNAR OFFICE OF NAMES sign, an AIRLOCK door on the left (DOOR_X), TAKE A NUMBER machine, NOW SERVING display (now reads NEXT), 4 blue waiting chairs (babies with tickets sit in them), the NAMES counter (CNT0..CNT1, CTOP) with the three-eyed purple clerk (clerk_alien, CLX) and a CLOSED sign; a paper drift + loose sheets on the floor. Ask position HASK = OX+420. S.floor=False.",
+    "location": "LUNAR CENTRAL, a train platform on the moon (day 50): ep050 station_world() at ZX=230000000 - black sky + stars, the Earth (E48.view_earth), grey moon plains, one track (bed at PLAT_Y-60), the platform (PLAT_Y=FLOOR_Y-130) with a yellow MIND THE GAP edge line, the LUNAR CENTRAL departures board (BOARD_X=HZ-430; LUNAR ZEPHYR, PLATFORM 1, reads ON TIME). The LUNAR ZEPHYR (silver shovel-nose streamliner, draw_train, nose at STOPX) is parked behind him with BUB in the cab window. He stands at HZ=ZX. S.floor=False.",
     "companions": [
-      "BUB: the baby alien he named (day 49) - green, his curl, wears a HELLO MY NAME IS BUB sticker (ep034 name_tag); sits on the office counter (BABY_C). Rode on his head on the way in.",
-      "THE CLERK: three-eyed purple alien bureaucrat with a tie, half-lidded, behind the NAMES counter (ep049 clerk_alien). Slow. Owns a giant stamp.",
-      "HER (the moon alien he dated, pink bow) + the rest of the babies: back at the baby pile outside; several babies followed him in holding tickets (1,000,000+). Not on screen in the office except babies in the chairs/doorway.",
-      "JERRY, his T. rex - left on the tower deck in BIG CITY on Earth (day 46), not with him",
-      "left behind (never going back): the top of the baby pile, the end of the antenna, BIG CITY, the backyard/home (TATER + TOT), the jet island, Mars"
+      "BUB: the baby alien he named (day 49) - green, his curl, HELLO MY NAME IS BUB sticker, now wears a too-big conductor's cap (ep050 cap()). LOVES TRAINS (I LIKE TRAINS.); drives the LUNAR ZEPHYR, pumps his arm for the horn. In the cab window (ep050 cab_bub).",
+      "THE LUNAR ZEPHYR: silver shovel-nose streamliner, parked at the platform; its track runs all the way round the moon (lapped it in 2 s). HONK knocks him over.",
+      "left behind (never going back): the Lunar Office of Names (the clerk, the other babies with tickets), HER + the baby pile, JERRY on Earth in BIG CITY, the end of the antenna, the backyard (TATER + TOT), the jet island, Mars"
     ],
     "props": [
-      "day 49 in the office: his ticket 999,999 on the counter; the APPROVED form page (NAME: BUB) on the counter by the clerk; 4,000 pages of FORM 7-B as a paper drift on the floor; the pen is lost in the paper",
-      "on the moon outside: the date table, the empty fire extinguisher, golf ball + 18 pin (day 48)",
-      "left at the end of the antenna: his FLAG with his own face, the END OF ANTENNA plate + beacon",
-      "left on Earth/Mars: the private jet, the suction cups, the rocket, MARS TRUCKING CO."
+      "day 50: the toy train and the whole model railway were blown away by the arriving train (gone). The cap is on Bub.",
+      "in the office (left behind): ticket 999,999, the APPROVED form, the paper drift",
+      "on the moon elsewhere: the date table, the empty fire extinguisher, golf ball + 18 pin (day 48)"
     ],
     "traits": [
       "beat the block game on hardcore with half a heart (day 4)",
@@ -60,7 +57,8 @@
       "climbed the tallest tower in BIG CITY (day 44): rode Jerry across the sea from the private island (a seagull sat on his head), the elevator line was 6 HRS so he climbed the outside with suction cups (an office worker stared at him over his coffee; a gust popped a cup and he dangled), hauled himself onto the spire's tip, looked out at a city that goes to the horizon, eyes wide, real small smile; watched the sun set and the lights come on; king-of-the-world pose. Jerry took the elevator. Looks normal.",
       "climbed to the end of the antenna (day 46): the spire's antenna was 2 ft tall (plate: END OF ANTENNA); he had Jerry press EXTEND on the deck panel (snout - tiny arms), went out the ROOF ACCESS door, grabbed the antenna - CLUNK - it telescoped up and he climbed while it kept extending: clouds, Santa's sleigh pulled alongside and checked its list, frost + icicles, slipped on an icy rung and hung by one hand, space, a satellite clipped his curl, the sunrise melted the frost (normal again), CLUNK - it ran out; he climbed the last rungs to the plate, balanced on the tip; planted a flag with his own face on it and saluted; an astronaut in a passing space station stared over a drink pouch and pulled the blind down. Lives at the end of the antenna in space now.",
       "went to the moon, dated an alien and had children (day 48): jumped off the end of the antenna, drifted off course, steered with a fire extinguisher, landed head-first; gave her a rose (it froze, she ate it); candlelit date - the match wouldn't light in no air, her glowing antenna lit it; cut a wedge of cheese out of the moon; a cow jumped over; he moonwalked and floated off, she reeled him back with her stretchy arm and kissed his cheek (curl sprang up); storks: SIGN HERE, a baby with his curl, more, then a giant stork buried him in babies. Looks normal.",
-      "named one of his baby aliens BUB (day 49): picked the one that boinged his curl, slid down the baby pile into the Lunar Office of Names, ticket 999,999 (NOW SERVING 001) in an empty room, waited while the counter sped up, the clerk nearly closed at 999,998, filled in a 4,000-page form (the pen caught fire, he blew it out), wrote B U B, the clerk stamped APPROVED so hard the finished pages fell on him; the baby got a HELLO MY NAME IS BUB sticker and said BUB. Tiny real smile. Then every other baby took a number. Looks normal."
+      "named one of his baby aliens BUB (day 49): picked the one that boinged his curl, slid down the baby pile into the Lunar Office of Names, ticket 999,999 (NOW SERVING 001) in an empty room, waited while the counter sped up, the clerk nearly closed at 999,998, filled in a 4,000-page form (the pen caught fire, he blew it out), wrote B U B, the clerk stamped APPROVED so hard the finished pages fell on him; the baby got a HELLO MY NAME IS BUB sticker and said BUB. Tiny real smile. Then every other baby took a number. Looks normal.",
+      "got BUB into trains (day 50): ran out of the Lunar Office of Names with Bub on his head to LUNAR CENTRAL; a wooden toy train (bored), a conductor's cap (too big, bored), a whole model railway built faster and faster with a tiny BUB JCT. (Bub fell asleep); the board counted down, nothing, then the LUNAR ZEPHYR blasted in and blew the toys away; Bub: I LIKE TRAINS., hopped in the cab, HOOONK, drove it all the way round the moon, came back from the other side, pumped his arm, HONK knocked him on his butt. Looks normal."
     ],
     "notes": "Justin, 2026-11-09: his 11-08 note meant don't END episodes with new characters unless the comment asks for them. The girlfriend, baby and kitten are back as of day 18. The kitten doesn't need to ride on his head. | 2026-11-22: days 24-30 aired as 'day N · still waiting' re-posts of the day 23 video (those runs never committed state); the day count now follows the public captions (day 31).",
     "sign_line": "NO AIR UP HERE."
@@ -98,7 +96,8 @@
     "go to a city climb the tallest tower and admire how big the city is",
     "climb much more higher to the end of antenna",
     "Go to the moon, date an alien and have children",
-    "Name one of them: bub"
+    "Name one of them: bub",
+    "make one of them be interested in trains teust"
   ],
   "history": [
     {
@@ -315,6 +314,11 @@
       "day": 49,
       "type": "comment",
       "summary": "IG @cr1ms0n_h0rnet (0 likes): 'Name one of them: bub' -> top of the baby pile: reads, a baby boings his curl, scoops it, slides down the pile out right; LUNAR OFFICE OF NAMES: slides in, baby pops onto his head, ticket 999,999 vs NOW SERVING 001, empty chairs; waits, counter accelerates, Earth spins in the porthole; clerk reaches for CLOSED at 999,998 - DING 999,999; 4,000-page FORM 7-B thuds on the counter; pen from the hip, writes faster and faster, pages fly into a tower, pen catches fire, blown out; insert NAME OF BABY: B U B; giant stamp THUNK APPROVED; the tower falls on him, head pops out of the paper; HELLO MY NAME IS BUB sticker, baby says BUB., curl springs, tiny smile; DING NEXT - airlock packed with babies holding tickets; ask in the office (61.1 s)"
+    },
+    {
+      "day": 50,
+      "type": "comment",
+      "summary": "TikTok @pioneer.zephyr (0 likes): 'make one of them be interested in trains teust' -> office: reads, looks at Bub, Bub on his head, runs out right; LUNAR CENTRAL (moon train platform, MIND THE GAP, board DELAYED): toy train from the hip (Bub bored), conductor cap (too big, over his eyes, Bub pushes it up, bored), model railway keeps coming out of the hip, built faster and faster around Bub (signal, BUB JCT.), toy train laps faster, Bub yawns and sleeps; rumble, board ARRIVING IN 3/2/1/NOW, nothing; WHAM the LUNAR ZEPHYR blasts in, toys blown away; Bub's eyes huge, I LIKE TRAINS.; hops into the cab, HOOONK, drives off; from space it laps the whole moon; comes back from the left, Bub pumps arm, HONK knocks him on his butt; ask on the platform with Bub in the cab (60.5 s)"
     }
   ]
 }
