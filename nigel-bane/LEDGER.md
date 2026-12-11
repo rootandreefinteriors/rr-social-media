@@ -82,6 +82,7 @@ Views come from the engagement reviews. The user tracks followers in TikTok's ap
 | 2026-11-26 | ~25,300 (28,019 all-time minus 2,723 at the Oct 26 snapshot; the Gary vs Larry posts now have 11,632 and are left out) | ~700 |
 | 2026-12-01 | ~26,500 (33,950 all-time minus 7,405 at the Nov 1 snapshot; Gary vs Larry left out) | ~1,150 |
 | 2026-12-06 | ~25,500 (37,283 all-time minus 11,735 at the Nov 6 snapshot; Gary vs Larry left out) | ~750 |
+| 2026-12-11 | ~26,900 (42,951 all-time minus 16,006 at the Nov 11 snapshot; Gary vs Larry left out) | ~990 |
 
 ## Four elements (C / R / E / T)
 Check this before scripting. Within any 3 days, don't repeat the command's wording, the area of life R lands on, the
@@ -314,6 +315,14 @@ knocks from our side), D61 `sifting`, D62 `hurrying`, D63 `slipping` (the sand a
 voiced (five takes, ~3,080 credits, the old way) and made. D59–61 scheduled (Dec 8–10); D62–63 saved as dated drafts
 (Dec 11–12) because Buffer's 10 scheduled slots are full. The sand leaves on D63; the gap in the corner stays.
 **Next to make: D64**, the first episode after the sand arc; Chapter 3's next arc needs writing (BIBLE, Ch 3).
+
+**2026-12-11 (cloud review, Days 56–60):** no under-performers; D60 `surfacing` (+1.10, the knocks from our side)
+clear over, D56 (+0.92) and D58 (+0.71) mild over, D57 (+0.16) and D59 (+0.24) normal. TikTok reach is back (730–1,030
+views each; ~990 a day). D56 (1,506) and D60 (1,409) are the biggest Instagram posts yet. Finding: the episodes with
+something visibly at risk and answered on camera (D56, D58, D60) average +0.91; the safe exit and the given-up day
+(D57, D59) +0.20. BIBLE: "Where we are" updated; new "Build on what works" note (danger you can see, answered on
+camera); a lost-hope day keeps a measure moving. **Chapter 3's second arc written: the bricks (D64–68)**, from the
+chapter's bricked-window dread seed; D66 is the chapter's first dread day. **D69 onward still needs a bank.**
 
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,

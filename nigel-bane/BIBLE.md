@@ -18,12 +18,12 @@ confirm them in TikTok Studio → Creator Rewards before relying on them:
 - **AI label: never (user's decision, 2026-11-05, final).** Posts go out with the AI label off. Don't raise it
   again, and don't recommend turning it on.
 
-**Where we are (2026-12-06):**
-- TikTok: about 37,300 views in total for the show, about 25,500 of them in the last 30 days, gaining about 750 a day
-  (down from ~1,150: three of D51–55 drew only 320–560 TikTok views, though their like and watch rates were the best
-  the show has had).
+**Where we are (2026-12-11):**
+- TikTok: about 43,000 views in total for the show, about 26,900 of them in the last 30 days, gaining about 990 a day
+  (up from ~750: every one of D56–60 drew 730–1,030 TikTok views). Instagram: about 24,100 in total; D56 (1,506) and
+  D60 (1,409) are its biggest posts yet.
 - Followers: the user tracks them in TikTok's app. Don't ask for them.
-- Needed: about 3,300 TikTok views a day, so roughly four times the current rate.
+- Needed: about 3,300 TikTok views a day, so roughly three and a half times the current rate.
 - Followers come from viewers wanting the next episode. That is why prop arcs and recurring beats matter (see "Build on
   what works").
 
@@ -87,7 +87,9 @@ something with him that seems to reach him. The kinds of arc to draw on:
   visible measure of how bad it is (a level, a distance, a count). Never a person, a monster or an attack: "never
   horror, gore, jump scares or menace" still holds. It resolves on camera at the arc's end.
 - **A lost-hope day** (D59): at most one per arc, never the arc's last day, and hope comes back within two days.
-  He goes flat and calm, not tearful. The opener is still said; how he says it shows where he is.
+  He goes flat and calm, not tearful. The opener is still said; how he says it shows where he is. Keep a measure
+  moving on screen and one question open, even though he has stopped fighting (review 2026-12-11: D59, the calmest
+  episode of its batch, had its lowest TikTok views and watch).
 - **A closeness payoff** (D60): something the viewer does seems to reach him. Kept rare so it stays a shock: a knock
   from our side about every 10 days at most, as before, and never explained in Arc 1.
 
@@ -244,6 +246,8 @@ Compound what has already worked, rather than adding a new kind of thing each da
   **Strongest when Nigel himself is at stake on our side (review 2026-12-01):** D48 (he holds his breath until his
   fog clears from our screen; +0.88, best of D46–50, most Instagram views, saves and comments) and D49 (he needs your
   hand to stay till the line closes, "Please"; top TikTok views and shares of the batch). Low–medium confidence.
+  **D60** (the viewer knocks; two knocks answer from our side as the water reaches his chin) is the best of D56–60
+  (+1.10) and has the most comments of its batch on both platforms (review 2026-12-11).
 - **A creature he's tender with (review 2026-12-06).** The first two episodes made under "The viewer and Nigel",
   D54 (he waits on his stomach for the snail to come out; +1.08) and D55 (the snail crosses his hand to your finger on
   the glass; +1.00, the best Instagram watch since D43), both scored clear over. Confirms the owner's "affection for
@@ -251,7 +255,14 @@ Compound what has already worked, rather than adding a new kind of thing each da
 - **Rates up, TikTok reach patchy (review 2026-12-06).** D51–55 have the best TikTok like and watch rates of the show,
   but D51, D53 and D54 reached only 320–560 TikTok viewers against ~900–1,000 for D46–50, D52 and D55. Nothing in the
   episodes separates the two groups (low confidence that the D53–54 voice differences played a part; the voice is
-  back to the old way since Dec 4). Judge episodes on rates; watch whether reach comes back.
+  back to the old way since Dec 4). Judge episodes on rates; watch whether reach comes back. **Reach came back
+  (review 2026-12-11):** every one of D55–60 (all voiced the old way) drew 730–1,030 TikTok views.
+- **Danger you can see, answered on camera (review 2026-12-11).** The three new episodes with something alive visibly
+  at risk and the answer shown (D56 the snail under his raised foot, +0.92; D58 the water at his ankles, +0.71; D60
+  the water at his chin until the knocks answer, +1.10) average +0.91 overall; the two with nothing left at risk (D57
+  the snail leaving safely, +0.16; D59 floating, given up, +0.24) average +0.20. D56 and D60 are the two biggest
+  Instagram posts of the show. Confirms "something alive at stake" and "a yes/no the viewer can see answered". Medium
+  confidence. Even a prop's exit or a lost-hope day keeps something visibly at risk.
 - **Catch the viewer in the act (review 2026-11-06).** A line about what the viewer is doing *right now*, while
   watching: "the face you're making right now, watching this" (D24), "Try to stop watching me" (D18), "it was you"
   (D20), "most people only ever see the word for you" (D12). These four have the highest shares/saves of the show and
@@ -725,6 +736,66 @@ through."). Every grain is a day; he says so in each episode, so it reads cold.
   **C:** "Stay with me. It's nearly gone." · **T (love):** will he let the last one go? He does.
   **R:** someone else · **Ending:** caught ("...You just thought of someone. ...Didn't you.")
   **Feel for Nigel:** he lets go of something he loved, gently, and is all right.
+
+### Ch 3 second arc: the bricks (D64–68, 5 episodes) — theme: *the life you live without deciding* (written by the 2026-12-11 run; the owner can veto any episode before it airs)
+From the chapter's dread seed: "They bricked it up. Or I did. In my sleep." Levers: Nigel in danger (his window, the
+only way the outside gets in, is walled up a little more each day, with the rows of bricks as the visible measure),
+the viewer reaching him (D65, D68), he loses hope (D66, the chapter's first dread day) and gets it back (D67). With
+the sand arc's tenderness, the two arcs cover all four. Lead feelings: FEAR, LOVE, FEAR, LOVE, LOVE. Theme family:
+habit / autopilot (new; the sand was time). Props: bricks, drawn inside his window frame, rising from the sill, and a
+small stack of loose bricks on the floor under the window that shrinks as the wall rises; grey dust on his fingers.
+Each episode shows and names them ("Somebody's bricking up my window. ...I think it's me. In my sleep."), so it reads
+cold. They leave on camera on D68: he pushes them out and they fall away outside. The review of 2026-12-11 asks for
+something visibly at risk every day, the exit and the lost-hope day included: here it is always the window.
+- **64 · `setting` Who did it (BRICKS 1/5, arrival) · FEAR** — *Most of what you did today, you probably didn't
+  decide. Something in you just did it.* Morning. The bottom two rows of his window are bricked, the mortar still wet;
+  a stack of loose bricks sits on the floor under it. He is at the window pulling at the top brick with both hands.
+  There's grey dust on his fingers. **Bridge:** he walled up his own window in his sleep and doesn't remember deciding
+  to → the drive home you don't remember, every turn taken, not one of them decided.
+  **C:** "Look at my window. Tell me you see it too." · **T (fear, Nigel at stake: his window):** will the brick come
+  loose before the mortar sets? It shifts a hair, then it's set.
+  **R:** one scene (the drive home you can't remember) · **Ending:** admission ("...I don't remember deciding. ...I just
+  remember being tired.")
+  **Feel for Nigel:** fear for his window; the creepiness of his own hands doing it while he slept.
+- **65 · `reaching` Watch my hands (BRICKS 2/5) · LOVE, fear underneath** — *Before you're properly awake, your hand is
+  already reaching for something. That's probably what you've practised most.* Night. The bricks are up to the middle
+  bar; stars above them; the stack on the floor is smaller. He sits against the wall, eyes heavy, hands in his lap.
+  **Bridge:** his hands build while he sleeps, so whatever they reach for asleep is what they've practised → the
+  first thing your hand goes for in the morning. He falls asleep; his hand lifts and feels its way toward the stack...
+  stops, turns, and lays itself flat on the glass, toward us. He wakes.
+  **C:** "Keep an eye on my hands while I sleep. Tell me if they move." · **T (love and fear):** will his sleeping hand
+  go to the bricks? It goes to the glass instead.
+  **R:** the swap (you watch for him, because he can't) · **Ending:** caught ("...It went to you. ...You saw.")
+  **Feel for Nigel:** he trusts you with him asleep; the hand that walls him in reaches for you instead.
+- **66 · `sealing` DREAD: The last one (BRICKS 3/5, he loses hope) · FEAR** — *Most walls aren't built by anybody.
+  Just by a lot of normal days, one on top of the other.* Flat grey light. The window is brick to the top except one
+  brick-sized gap in the top corner, a slot of sky. One brick is left on the floor. He sits under the window holding it
+  in both hands, calm and flat: "I'm doing it awake now. It's easier." **Bridge:** none of the bricks felt like a wall;
+  each was just the next one → the same normal days, one on another, until you can't see out. He stands and slides the
+  last brick in; the sky goes; the window is all brick.
+  **C:** "Sit down. Back against something." · **T (fear, Nigel at stake):** will he put the last one in? He does.
+  **R:** the turn (he only talks about the bricks; the last line turns it on you) · **Ending:** action (the scrape of
+  the last brick; "...There.")
+  **Feel for Nigel:** the viewer wants to stop him. The calm is the frightening part; the slot of sky is the measure.
+- **67 · `glimmering` A hole (BRICKS 4/5, hope comes back) · LOVE** — *On your worst days, it probably wasn't you that
+  got you up. It was something you'd done a thousand mornings before.* The window is all brick except one brick high
+  up, pushed out from the inside overnight: a hole, with blue in it. "I did that. In my sleep." He goes up on tiptoe
+  and puts his eye to it, afraid the sky is gone too. **Bridge:** the same hands that walled him in, on their own,
+  let the light back in → the habit that gets you up on the days you can't decide anything. A bird crosses the hole.
+  **C:** "Come closer. Look through here with me." · **T (love):** is the sky still there? It is.
+  **R:** the question ("What gets you up, on the bad ones?", real silence, never answered) · **Ending:** flat fact
+  ("...Same hands.")
+  **Feel for Nigel:** his relief at one patch of blue; hope back, small.
+- **68 · `crumbling` Out (BRICKS 5/5, the bricks leave) · LOVE** — *You're building something with whatever you do every
+  day. You just don't get to see it till it's up.* Day. He pushes the bricks out one at a time from the hole; each tips
+  out and falls away outside with a far thud, and the sky comes back pane by pane. We count with him. The last rows
+  stick; he leans his whole weight; they go together. Full sky; the window's colour floods back. **Bridge:** one brick
+  a day made a wall he never saw going up → whatever you do every day is going up too.
+  **C:** "Count them with me. Out loud." · **T (love, Nigel at stake: will he get his window back?):** the bricks left
+  are the measure; the last rows stick. They go.
+  **R:** the test (you count; he waits for your count) · **Ending:** question ("...What are you building? ...One a
+  day.")
+  **Feel for Nigel:** he gets his sky back, with you counting.
 
 **Ch 4 — The Other Window (D91–120) · Are there other minds?** Sonder, empathy, the people you'll never know. Prop: a far
 window across the way; a light; a figure (stays). Seeds: *everyone you passed today has a head as loud as yours* · *you're
