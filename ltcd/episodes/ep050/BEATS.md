@@ -2,7 +2,7 @@
 
 Sweep 2026-12-11 ~14:18 ET. Pool = posts since day 49 (ask_since_day 49): TikTok day 49 (1 comment), IG day 49 (0 comments).
 Ranked (likes desc, tie -> earliest):
-1. TikTok @pioneer.zephyr "make one of them be interested in trains teust" (0, 12-10 00:12 UTC) - WINNER. PG, wholesome, no IP,
+1. TikTok @pioneer.zephyr "make one of them be interested in trains teust" (0, 12-11 00:12 UTC) - WINNER. PG, wholesome, no IP,
    continues the story (the babies, Bub). "teust" is a typo (trust); the card shows it as written. Nothing skipped.
 
 Tone: a baby getting into trains = warm and light (READ THE ROOM), told deadpan: he tries everything, the baby is bored by all of
