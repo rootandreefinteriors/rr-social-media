@@ -842,3 +842,31 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 34.4 s (kneeling, pulling at the brick, eyes on us).
 - **voice:** voiced 2026-12-11 the old way (no accent tag).
 - **script:** Hello? Is anyone out there? Look down. Tell me you see it too. ...Bricks. Two rows, right across the room. Between me and the glass. They weren't there last night. ...There's grey dust on my fingers. I think I built it. In my sleep. ...It's still wet. If I pull now, it might come out. ...It moved. ...A bit. Most of what you did today, you probably didn't decide. You got home. You probably can't remember a single turn. Your hands did it. You just came along. ...It's set. ...I don't remember deciding. ...I just remember being tired.
+
+### D65 · reaching · "Watch my hands" (bricks 2/5) · 2026-12-14 (Mon) · 64.5 s
+- **idea:** before you're properly awake, your hand is already reaching for something; you've probably practised that more than anything.
+- **you:** strong. "Before you're properly awake, your hand is already reaching for something. Whatever it is, you've probably practised that more than anything."
+- **first seconds:** leaning on the wall, arms folded on top: "Keep an eye on my hands while I sleep. Tell me if they move."
+- **prop:** the wall he builds in his sleep, up to his chest; three loose bricks on top of it.
+- **tension:** medium–strong, LOVE and FEAR: asleep, his hand lifts toward the loose bricks... and turns and lays itself flat on the glass, toward us.
+- **visual:** one continuous shot; night window; a long silent stretch (~9 s) while the sleeping hand moves; his palm on the glass.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: he trusts you with him asleep; the hand that walls him in reaches for you.
+- **hook:** "...It went to you. ...You saw." *Caught.*
+- **four elements:** C "Keep an eye on my hands while I sleep." · R the swap · E tender, eerie · T where will his sleeping hand go?
+- **cover:** 38.3 s (leaning on the wall, eyes open, night window).
+- **voice:** voiced 2026-12-11 the old way (no accent tag).
+- **script:** Hello? Is anyone out there? Keep an eye on my hands while I sleep. Tell me if they move. ...There's a wall between me and the glass. It's up to my chest now. I'm building it. In my sleep. Before you're properly awake, your hand is already reaching for something. Whatever it is, you've probably practised that more than anything. ...I want to know what mine reach for. ...I'm going to rest my arms on it. ...My eyes are going. ...You watch. ...Did they move? ...Oh. ...It went to you. ...You saw.
+
+### D66 · sealing · "The last one" (DREAD, bricks 3/5, he loses hope) · 2026-12-15 (Tue) · 63.9 s
+- **idea:** most walls aren't built by anybody; just a lot of normal days, one on top of the other.
+- **you:** medium–strong (the turn). "Most walls aren't built by anybody. Just a lot of normal days, one on top of the other."
+- **first seconds:** his knock over the top of a wall that hides him; then only his eyes in a one-brick slot: "Look at me. ...While you still can."
+- **prop:** the wall, over his head; the last brick, held up over the top, then slid into the slot.
+- **tension:** strong, FEAR (Nigel at stake): will he put the last one in? He does, calmly.
+- **visual:** one continuous shot of a wall with two galaxy eyes in a slot; flat grey window; slow push on the slot; the brick rises into it.
+- **dread:** yes (Chapter 3's first). Lead feeling: FEAR. Feel for Nigel: the viewer wants to stop him; his calm is the frightening part.
+- **hook:** "...I can still see you. ...Just. ...There." *Action.*
+- **four elements:** C "Look at me. While you still can." · R the turn · E flat, quietly frightening · T will he put the last brick in?
+- **cover:** 45.3 s (his eyes in the slot).
+- **voice:** voiced 2026-12-11 the old way (no accent tag).
+- **script:** Hello? ...Is anyone out there? Look at me. ...While you still can. ...It's a wall. Between me and the glass. It's over my head now. There's one gap left. ...I built the rest in my sleep. I'm doing it awake now. It's easier. ...None of them felt like a wall. Each one was just the next one. A normal brick, on a normal day. ...Most walls aren't built by anybody. Just a lot of normal days, one on top of the other. ...I can still see you. ...Just. ...There.

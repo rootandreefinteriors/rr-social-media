@@ -1,0 +1,447 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.427,
+  "end": 0.64
+ },
+ {
+  "text": "...Is",
+  "start": 1.08,
+  "end": 2.27
+ },
+ {
+  "text": "anyone",
+  "start": 2.327,
+  "end": 2.67
+ },
+ {
+  "text": "out",
+  "start": 2.75,
+  "end": 2.99
+ },
+ {
+  "text": "there?",
+  "start": 3.03,
+  "end": 3.39
+ },
+ {
+  "text": "Look",
+  "start": 4.802,
+  "end": 4.85
+ },
+ {
+  "text": "at",
+  "start": 4.93,
+  "end": 5.09
+ },
+ {
+  "text": "me.",
+  "start": 5.197,
+  "end": 6.05
+ },
+ {
+  "text": "...While",
+  "start": 7.0,
+  "end": 7.64
+ },
+ {
+  "text": "you",
+  "start": 7.68,
+  "end": 7.8
+ },
+ {
+  "text": "still",
+  "start": 7.867,
+  "end": 8.2
+ },
+ {
+  "text": "can.",
+  "start": 8.3,
+  "end": 8.84
+ },
+ {
+  "text": "...It's",
+  "start": 10.5,
+  "end": 11.46
+ },
+ {
+  "text": "a",
+  "start": 11.5,
+  "end": 11.54
+ },
+ {
+  "text": "wall.",
+  "start": 11.652,
+  "end": 12.34
+ },
+ {
+  "text": "Between",
+  "start": 12.49,
+  "end": 13.54
+ },
+ {
+  "text": "me",
+  "start": 13.673,
+  "end": 13.94
+ },
+ {
+  "text": "and",
+  "start": 14.0,
+  "end": 14.18
+ },
+ {
+  "text": "the",
+  "start": 14.22,
+  "end": 14.34
+ },
+ {
+  "text": "glass.",
+  "start": 14.447,
+  "end": 15.14
+ },
+ {
+  "text": "It's",
+  "start": 15.593,
+  "end": 16.52
+ },
+ {
+  "text": "over",
+  "start": 16.584,
+  "end": 16.84
+ },
+ {
+  "text": "my",
+  "start": 16.92,
+  "end": 17.08
+ },
+ {
+  "text": "head",
+  "start": 17.128,
+  "end": 17.32
+ },
+ {
+  "text": "now.",
+  "start": 17.4,
+  "end": 17.8
+ },
+ {
+  "text": "There's",
+  "start": 18.04,
+  "end": 19.29
+ },
+ {
+  "text": "one",
+  "start": 19.39,
+  "end": 19.69
+ },
+ {
+  "text": "gap",
+  "start": 19.81,
+  "end": 20.17
+ },
+ {
+  "text": "left.",
+  "start": 20.298,
+  "end": 20.89
+ },
+ {
+  "text": "...I",
+  "start": 22.79,
+  "end": 23.75
+ },
+ {
+  "text": "built",
+  "start": 23.817,
+  "end": 24.15
+ },
+ {
+  "text": "the",
+  "start": 24.17,
+  "end": 24.23
+ },
+ {
+  "text": "rest",
+  "start": 24.342,
+  "end": 24.79
+ },
+ {
+  "text": "in",
+  "start": 24.843,
+  "end": 24.95
+ },
+ {
+  "text": "my",
+  "start": 25.03,
+  "end": 25.19
+ },
+ {
+  "text": "sleep.",
+  "start": 25.283,
+  "end": 25.83
+ },
+ {
+  "text": "I'm",
+  "start": 26.43,
+  "end": 27.19
+ },
+ {
+  "text": "doing",
+  "start": 27.243,
+  "end": 27.51
+ },
+ {
+  "text": "it",
+  "start": 27.537,
+  "end": 27.59
+ },
+ {
+  "text": "awake",
+  "start": 27.657,
+  "end": 27.99
+ },
+ {
+  "text": "now.",
+  "start": 28.11,
+  "end": 28.55
+ },
+ {
+  "text": "It's",
+  "start": 28.897,
+  "end": 29.67
+ },
+ {
+  "text": "easier.",
+  "start": 29.75,
+  "end": 30.31
+ },
+ {
+  "text": "...None",
+  "start": 31.97,
+  "end": 32.98
+ },
+ {
+  "text": "of",
+  "start": 33.033,
+  "end": 33.14
+ },
+ {
+  "text": "them",
+  "start": 33.188,
+  "end": 33.38
+ },
+ {
+  "text": "felt",
+  "start": 33.46,
+  "end": 33.78
+ },
+ {
+  "text": "like",
+  "start": 33.828,
+  "end": 34.02
+ },
+ {
+  "text": "a",
+  "start": 34.06,
+  "end": 34.1
+ },
+ {
+  "text": "wall.",
+  "start": 34.228,
+  "end": 34.82
+ },
+ {
+  "text": "Each",
+  "start": 35.124,
+  "end": 36.34
+ },
+ {
+  "text": "one",
+  "start": 36.44,
+  "end": 36.74
+ },
+ {
+  "text": "was",
+  "start": 36.8,
+  "end": 36.98
+ },
+ {
+  "text": "just",
+  "start": 37.044,
+  "end": 37.3
+ },
+ {
+  "text": "the",
+  "start": 37.32,
+  "end": 37.38
+ },
+ {
+  "text": "next",
+  "start": 37.46,
+  "end": 37.78
+ },
+ {
+  "text": "one.",
+  "start": 37.86,
+  "end": 38.26
+ },
+ {
+  "text": "A",
+  "start": 38.9,
+  "end": 39.54
+ },
+ {
+  "text": "normal",
+  "start": 39.597,
+  "end": 39.94
+ },
+ {
+  "text": "brick,",
+  "start": 40.033,
+  "end": 40.98
+ },
+ {
+  "text": "on",
+  "start": 41.033,
+  "end": 41.14
+ },
+ {
+  "text": "a",
+  "start": 41.18,
+  "end": 41.22
+ },
+ {
+  "text": "normal",
+  "start": 41.289,
+  "end": 41.7
+ },
+ {
+  "text": "day.",
+  "start": 41.82,
+  "end": 42.26
+ },
+ {
+  "text": "...Most",
+  "start": 43.9,
+  "end": 45.0
+ },
+ {
+  "text": "walls",
+  "start": 45.107,
+  "end": 45.64
+ },
+ {
+  "text": "aren't",
+  "start": 45.688,
+  "end": 46.04
+ },
+ {
+  "text": "built",
+  "start": 46.093,
+  "end": 46.36
+ },
+ {
+  "text": "by",
+  "start": 46.44,
+  "end": 46.6
+ },
+ {
+  "text": "anybody.",
+  "start": 46.67,
+  "end": 47.4
+ },
+ {
+  "text": "Just",
+  "start": 47.64,
+  "end": 48.6
+ },
+ {
+  "text": "a",
+  "start": 48.64,
+  "end": 48.68
+ },
+ {
+  "text": "lot",
+  "start": 48.74,
+  "end": 48.92
+ },
+ {
+  "text": "of",
+  "start": 48.973,
+  "end": 49.08
+ },
+ {
+  "text": "normal",
+  "start": 49.149,
+  "end": 49.56
+ },
+ {
+  "text": "days,",
+  "start": 49.72,
+  "end": 51.0
+ },
+ {
+  "text": "one",
+  "start": 51.1,
+  "end": 51.4
+ },
+ {
+  "text": "on",
+  "start": 51.48,
+  "end": 51.64
+ },
+ {
+  "text": "top",
+  "start": 51.7,
+  "end": 51.88
+ },
+ {
+  "text": "of",
+  "start": 51.933,
+  "end": 52.04
+ },
+ {
+  "text": "the",
+  "start": 52.08,
+  "end": 52.2
+ },
+ {
+  "text": "other.",
+  "start": 52.253,
+  "end": 52.68
+ },
+ {
+  "text": "...I",
+  "start": 54.62,
+  "end": 55.57
+ },
+ {
+  "text": "can",
+  "start": 55.63,
+  "end": 55.81
+ },
+ {
+  "text": "still",
+  "start": 55.863,
+  "end": 56.13
+ },
+ {
+  "text": "see",
+  "start": 56.21,
+  "end": 56.45
+ },
+ {
+  "text": "you.",
+  "start": 56.55,
+  "end": 56.93
+ },
+ {
+  "text": "...Just.",
+  "start": 57.31,
+  "end": 59.595
+ },
+ {
+  "text": "...There.",
+  "start": 59.595,
+  "end": 61.35
+ }
+]
