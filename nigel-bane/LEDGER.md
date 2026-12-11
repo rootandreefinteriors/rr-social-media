@@ -339,6 +339,15 @@ something visibly at risk and answered on camera (D56, D58, D60) average +0.91; 
 camera); a lost-hope day keeps a measure moving. **Chapter 3's second arc written: the bricks (D64–68)**, from the
 chapter's bricked-window dread seed; D66 is the chapter's first dread day. **D69 onward still needs a bank.**
 
+**2026-12-11 (cloud run, production):** the bricks arc made (D64 `setting`, D65 `reaching`, D66 `sealing` (dread),
+D67 `glimmering`, D68 `crumbling`): five takes voiced the old way (~1,230 credits). The seed's bricked *window* became a
+wall across the front of the room, between Nigel and the glass: the window is far above his reach in the engine's
+room, and a wall between him and us puts the viewer at stake too (BIBLE entries rewritten to match). New engine
+helper `engine/bricks.py` (wall, loose stack, held brick, dust). D64–66 scheduled (Dec 13–15); D67–68 saved as dated
+drafts (Dec 16–17) because Buffer's 10 scheduled slots are full. The wall leaves on camera on D68 (it falls toward us);
+the room is empty again. **Next to make: D69**, the first episode after the bricks arc; Chapter 3's next arc needs
+writing (BIBLE, Ch 3).
+
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,
 "The viewer and Nigel"). Add a row for every episode from D54. "At stake" is the living thing the viewer is worried
