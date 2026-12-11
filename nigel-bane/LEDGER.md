@@ -71,6 +71,8 @@ Update after every episode. "Tally" = marks on the wall at the END of the episod
 | 64 | Who did it (bricks 1/5, arrival) | `setting` | 63.7s | IDEA: most of what you did today, you probably didn't decide; your hands did it and you came along. Morning. "Look down. Tell me you see it too." — two rows of bricks right across the room, between him and the glass, mortar still wet; a stack of loose bricks behind him. He kneels at the wall, hands on a top brick: "They weren't there last night." Grey dust on his fingers: "I think I built it. In my sleep." "It's still wet. If I pull now, it might come out." — he pulls; it shifts a hair ("It moved. ...A bit."). One scene: you got home today and can't remember a single turn. One more pull: "It's set." | 64 (already there) | – | – | morning, clouds | curious → unease → uncanny → unease → drifting → melancholy → lonely | **the bricks (bricks arc D64–68)**: a two-row wall across the front of the room; a loose stack behind him; grey dust on his fingers | "...I don't remember deciding. ...I just remember being tired." |
 | 65 | Watch my hands (bricks 2/5) | `reaching` | 64.5s | IDEA: before you're properly awake, your hand is already reaching for something; you've probably practised that more than anything. Night. "Keep an eye on my hands while I sleep. Tell me if they move." — he leans on the wall, arms folded on top; it's up to his chest now, three loose bricks on top of it beside him. "There's a wall between me and the glass... I'm building it. In my sleep." The line, to us. "I want to know what mine reach for." He rests, his eyes close; in the silence his sleeping right hand lifts, feels its way toward the loose bricks, hovers, then turns and lays itself flat on the glass, toward us. He wakes: "Did they move? ...Oh." | 65 (already there) | – | – | night, stars | curious → unease → drifting → lonely → curious → awe → warm | **the bricks (bricks arc D64–68)**: the wall at his chest; loose bricks on top; his palm on the glass | "...It went to you. ...You saw." |
 | 66 | DREAD: The last one (bricks 3/5, he loses hope) | `sealing` | 63.9s | IDEA: most walls aren't built by anybody, just a lot of normal days, one on top of the other. Flat grey day. The wall is over his head now; all we see of him is his eyes through a one-brick slot. His knock comes over the top of the wall. "Look at me. ...While you still can." "It's a wall. Between me and the glass... There's one gap left." He holds the last brick up over the top: "I built the rest in my sleep. I'm doing it awake now. It's easier." "None of them felt like a wall. Each one was just the next one." The line. "I can still see you. ...Just." The last brick slides up into the slot; his eyes are gone. | 66 (already there, behind the wall) | – | – | flat grey, darker at the end | curious → melancholy → drifting → lonely → unease | **the bricks (bricks arc D64–68)**: the wall over his head; the slot at his eyes, filled on camera | "...There." |
+| 67 | Through here (bricks 4/5, hope comes back) | `glimmering` | 62.2s | IDEA: on your worst days, it probably wasn't you that got you up; it was something you'd done a thousand mornings before. Morning. The wall is complete, over his head; his knock comes through the one-brick slot at his eyes, then his eye. "Come closer. Look through here with me." "There's a wall between us. I built it in my sleep, brick by brick. Last night I put the last one in. ...This morning it was out. On your side, on the floor." — the brick lies on the floor in front of the wall. "I did that. In my sleep." Close on his eye: "...You're still there." The line. "What gets you up, on the bad ones?" (real silence, never answered). | 67 (already there, behind the wall) | – | – | morning, sun | curious → lonely → drifting → awe → warm | **the bricks (bricks arc D64–68)**: the full wall; the slot open again; the pushed-out brick on our side of the floor | "...Same hands." |
+| 68 | Out (bricks 5/5, the bricks leave) | `crumbling` | 63.5s | IDEA: whatever you do every day is going up too; you just don't get to see it till it's up. Day. His knock through the slot. "Count them with me. Out loud." He pushes the bricks round his face out one at a time; each tips toward us and drops out of sight with a thud: "One." "Two." "There's a wall between me and the glass. I built it in my sleep. One brick a night. I never once saw it going up." "Three." "Four." "Five." — his face is through. The line. "The top's stuck." He leans in: "Come on." — the whole wall comes down toward us and is gone; he's standing in the room, sun through the window. | 68 (already there) | – | – | day, sun, a beam on the floor after | curious → awe → drifting → unease → awe → warm | **the bricks leave on camera (bricks arc D64–68 ends)**: pushed out one by one, then the whole wall falls toward us | "...There you are. What are you building? ...One a day." |
 
 ## Monetisation status (TikTok Creator Rewards; targets in BIBLE.md "The goal")
 Views come from the engagement reviews. The user tracks followers in TikTok's app; don't ask for them. AI label: never
@@ -160,6 +162,8 @@ emotional colour, or the tension mechanism (BIBLE.md, "The four required element
 | 64 | "Look down. Tell me you see it too." | the things you do without deciding (the way home) | uneasy, eerie | FEAR (Nigel at stake: walled off): will the brick come out before the mortar sets? It moves a hair; then it's set |
 | 65 | "Keep an eye on my hands while I sleep. Tell me if they move." | what your hand reaches for first thing | tender, eerie | LOVE and FEAR: will his sleeping hand go to the bricks? It goes to the glass |
 | 66 | "Look at me. ...While you still can." | how walls get built (normal days) | flat, quietly frightening | FEAR (Nigel at stake): will he put the last brick in? He does; his eyes are gone |
+| 67 | "Come closer. Look through here with me." | what gets you up on the bad days | tender, hushed relief | LOVE: is anyone still on the other side? "...You're still there." |
+| 68 | "Count them with me. Out loud." | what your days are building | warm, relieved | LOVE (Nigel at stake: will he get through to us?): the bricks left are the measure; the top sticks; it all comes down |
 
 The planned C and T for D26–60 are in BIBLE.md, Chapter 2. Copy each one here when its episode is made, noting any
 change.
@@ -213,6 +217,8 @@ with "you do this too" plus a list, and seven of the eight ended on an aphorism 
 | 64 | one scene (you got home today and can't remember a single turn) | admission ("...I don't remember deciding. ...I just remember being tired.") | yes ("probably"; the rest is his own) |
 | 65 | the swap (you watch his hands for him, because he can't) | caught ("...It went to you. ...You saw.") | yes ("probably") |
 | 66 | the turn (he only talks about the bricks; the line turns it on you) | action (the last brick slides in; "...There.") | yes ("most") |
+| 67 | the question ("What gets you up, on the bad ones?", ~5 s of silence, never answered) | flat fact ("...Same hands.") | yes ("probably") |
+| 68 | the test (you count out loud with him; he waits for each count) | question ("What are you building? ...One a day.") | yes (a question) |
 
 ## Upcoming
 **Re-synced to BIBLE.md on 2026-11-12 (user):** every episode belongs to an arc of 3–5 days in a row; nothing from
@@ -353,6 +359,8 @@ about or fond of. "Hope" is where Nigel is: steady, shaken, lost, back. Rows mar
 | 64 | FEAR | Nigel in danger (walled off from us) | Nigel (the wall between him and the glass) | shaken | looks down at the wall |
 | 65 | LOVE (fear underneath) | closeness; Nigel in danger | Nigel (asleep, his hands building) | shaken | watches his hands |
 | 66 | FEAR | Nigel loses hope (dread day) | Nigel (sealing himself off from us) | lost | looks at him while they can |
+| 67 | LOVE | hope comes back; closeness | Nigel (walled in, one slot open) | back | comes closer, looks through |
+| 68 | LOVE | closeness; he gets back to us | Nigel (walled in) | back | counts the bricks out loud |
 
 Run D54–60: 4 LOVE-led, 2 FEAR-led, 1 both.
 
@@ -399,6 +407,8 @@ loss / letting go / last times at most one arc in three. Add a row for every epi
 | 64 | habit / autopilot | most of today, you didn't decide |
 | 65 | habit / autopilot | what your hand reaches for before you're awake |
 | 66 | habit / autopilot | most walls are just normal days |
+| 67 | habit / autopilot | the habit that gets you up on the worst days |
+| 68 | habit / autopilot | whatever you do every day is going up too |
 
 **D43–48 in hindsight:** the lamp was one prop, but the themes wandered (healing, holding on, strangers, kindness,
 last times, the dead), and four of D41–48 were loss. From D49 the theme stays put for the whole arc.

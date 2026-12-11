@@ -870,3 +870,31 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 45.3 s (his eyes in the slot).
 - **voice:** voiced 2026-12-11 the old way (no accent tag).
 - **script:** Hello? ...Is anyone out there? Look at me. ...While you still can. ...It's a wall. Between me and the glass. It's over my head now. There's one gap left. ...I built the rest in my sleep. I'm doing it awake now. It's easier. ...None of them felt like a wall. Each one was just the next one. A normal brick, on a normal day. ...Most walls aren't built by anybody. Just a lot of normal days, one on top of the other. ...I can still see you. ...Just. ...There.
+
+### D67 · glimmering · "Through here" (bricks 4/5, hope comes back) · 2026-12-16 (Wed) · 62.2 s
+- **idea:** on your worst days, it probably wasn't you that got you up; it was something you'd done a thousand mornings before.
+- **you:** strong. "On your worst days, it probably wasn't you that got you up. It was something you'd done a thousand mornings before."
+- **first seconds:** his knock through the one-brick slot, then his eye at it: "Come closer. Look through here with me."
+- **prop:** the full wall between him and the glass; the slot at his eyes, open again; the pushed-out brick lying on the floor on our side.
+- **tension:** medium, LOVE: is anyone still on the other side? "...You're still there."
+- **visual:** one continuous shot; the camera goes down to the brick on our floor and back; extreme close on his eye in the slot.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: his relief at finding you there; hope back, small.
+- **hook:** "What gets you up, on the bad ones? ...Same hands." *Question + flat fact.*
+- **four elements:** C "Come closer. Look through here with me." · R the question · E tender, hushed relief · T is anyone still there?
+- **cover:** 57.0 s (his eye in the slot, warm).
+- **voice:** voiced 2026-12-11 the old way (no accent tag).
+- **script:** Hello? Is anyone out there? Come closer. Look through here with me. ...There's a wall between us. I built it in my sleep, brick by brick. Last night I put the last one in. ...This morning it was out. On your side, on the floor. I did that. In my sleep. ...You're still there. ...On your worst days, it probably wasn't you that got you up. It was something you'd done a thousand mornings before. ...What gets you up, on the bad ones? ...Same hands.
+
+### D68 · crumbling · "Out" (bricks 5/5, the bricks leave) · 2026-12-17 (Thu) · 63.5 s
+- **idea:** whatever you do every day is going up too; you just don't get to see it till it's up.
+- **you:** strong. "Whatever you do every day is going up too. You just don't get to see it till it's up."
+- **first seconds:** knock through the slot, then pushing the first brick out: "Count them with me. Out loud. ...One."
+- **prop:** the wall (exit): five bricks pushed out round his face on the counts, then the whole wall falls toward us and is gone.
+- **tension:** medium–strong, LOVE (Nigel at stake): will he get through? The top sticks; "Come on."; it all comes down.
+- **visual:** one continuous shot; his face appears brick by brick; the wall collapses toward the camera; wide on the empty room and the sun; back in on him like the open.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: he gets back to us, with us counting.
+- **hook:** "...There you are. What are you building? ...One a day." *Question.*
+- **four elements:** C "Count them with me. Out loud." · R the test · E warm, relieved · T will the wall come down?
+- **cover:** 51.6 s (standing free as the last bricks fall).
+- **voice:** voiced 2026-12-11 the old way (no accent tag).
+- **script:** Hello? Is anyone out there? Count them with me. Out loud. ...One. ...Two. ...There's a wall between me and the glass. I built it in my sleep. One brick a night. I never once saw it going up. ...Three. ...Four. ...Five. Whatever you do every day is going up too. You just don't get to see it till it's up. ...The top's stuck. ...Come on. ...There you are. What are you building? ...One a day.
