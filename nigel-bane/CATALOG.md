@@ -828,3 +828,17 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 49.3 s (on his stomach by the last grain, eyes on it).
 - **voice:** voiced 2026-12-06 the old way (no accent tag).
 - **script:** Hello? Is anyone out there? Stay with me. It's nearly gone. ...There was a hill of sand here. The water left it. A draught's been taking it out through a gap in the corner, a grain at a time. These are the last ones. ...I tried to keep it. I can't. ...It's going somewhere I can't see. It's still somewhere. ...There's a day you've forgotten completely. Someone else probably still has it. Word for word. What you said. What you were wearing. ...Last one. On my finger. ...Go on. ...You just thought of someone. ...Didn't you.
+
+### D64 · setting · "Who did it" (bricks 1/5, arrival) · 2026-12-13 (Sun) · 63.7 s
+- **idea:** most of what you did today, you probably didn't decide; your hands did it and you just came along.
+- **you:** strong. "Most of what you did today, you probably didn't decide. You got home. You probably can't remember a single turn. Your hands did it. You just came along."
+- **first seconds:** kneeling at a new two-row brick wall, hands on a top brick: "Look down. Tell me you see it too."
+- **prop:** a brick wall he builds in his sleep across the front of the room, between him and the glass (two rows today, mortar wet); a stack of loose bricks behind him; grey dust on his fingers.
+- **tension:** medium, FEAR (Nigel at stake): will the brick come out before the mortar sets? It moves a hair; then it's set.
+- **visual:** one continuous shot; wide on the wall across the room; close on his dusty fingers and the brick shifting.
+- **dread:** no. Lead feeling: FEAR. Feel for Nigel: fear for him being walled off; his own hands did it in his sleep.
+- **hook:** "...I don't remember deciding. ...I just remember being tired." *Admission.*
+- **four elements:** C "Look down. Tell me you see it too." · R one scene · E uneasy, eerie · T will the brick come out before it sets?
+- **cover:** 34.4 s (kneeling, pulling at the brick, eyes on us).
+- **voice:** voiced 2026-12-11 the old way (no accent tag).
+- **script:** Hello? Is anyone out there? Look down. Tell me you see it too. ...Bricks. Two rows, right across the room. Between me and the glass. They weren't there last night. ...There's grey dust on my fingers. I think I built it. In my sleep. ...It's still wet. If I pull now, it might come out. ...It moved. ...A bit. Most of what you did today, you probably didn't decide. You got home. You probably can't remember a single turn. Your hands did it. You just came along. ...It's set. ...I don't remember deciding. ...I just remember being tired.

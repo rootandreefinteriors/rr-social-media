@@ -1,0 +1,492 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.369,
+  "end": 0.56
+ },
+ {
+  "text": "Is",
+  "start": 0.8,
+  "end": 1.28
+ },
+ {
+  "text": "anyone",
+  "start": 1.337,
+  "end": 1.68
+ },
+ {
+  "text": "out",
+  "start": 1.74,
+  "end": 1.92
+ },
+ {
+  "text": "there?",
+  "start": 1.96,
+  "end": 2.32
+ },
+ {
+  "text": "Look",
+  "start": 2.624,
+  "end": 3.23
+ },
+ {
+  "text": "down.",
+  "start": 3.358,
+  "end": 4.27
+ },
+ {
+  "text": "Tell",
+  "start": 4.35,
+  "end": 4.67
+ },
+ {
+  "text": "me",
+  "start": 4.75,
+  "end": 4.91
+ },
+ {
+  "text": "you",
+  "start": 4.95,
+  "end": 5.07
+ },
+ {
+  "text": "see",
+  "start": 5.15,
+  "end": 5.39
+ },
+ {
+  "text": "it",
+  "start": 5.443,
+  "end": 5.55
+ },
+ {
+  "text": "too.",
+  "start": 5.69,
+  "end": 6.19
+ },
+ {
+  "text": "...Bricks.",
+  "start": 6.53,
+  "end": 7.82
+ },
+ {
+  "text": "Two",
+  "start": 8.14,
+  "end": 8.86
+ },
+ {
+  "text": "rows,",
+  "start": 8.988,
+  "end": 9.58
+ },
+ {
+  "text": "right",
+  "start": 9.767,
+  "end": 10.6
+ },
+ {
+  "text": "across",
+  "start": 10.669,
+  "end": 11.08
+ },
+ {
+  "text": "the",
+  "start": 11.12,
+  "end": 11.24
+ },
+ {
+  "text": "room.",
+  "start": 11.352,
+  "end": 11.88
+ },
+ {
+  "text": "Between",
+  "start": 12.1,
+  "end": 13.1
+ },
+ {
+  "text": "me",
+  "start": 13.233,
+  "end": 13.5
+ },
+ {
+  "text": "and",
+  "start": 13.54,
+  "end": 13.66
+ },
+ {
+  "text": "the",
+  "start": 13.7,
+  "end": 13.82
+ },
+ {
+  "text": "glass.",
+  "start": 13.953,
+  "end": 14.7
+ },
+ {
+  "text": "They",
+  "start": 15.02,
+  "end": 15.61
+ },
+ {
+  "text": "weren't",
+  "start": 15.65,
+  "end": 15.93
+ },
+ {
+  "text": "there",
+  "start": 15.983,
+  "end": 16.25
+ },
+ {
+  "text": "last",
+  "start": 16.314,
+  "end": 16.57
+ },
+ {
+  "text": "night.",
+  "start": 16.637,
+  "end": 17.13
+ },
+ {
+  "text": "...There's",
+  "start": 17.55,
+  "end": 18.2
+ },
+ {
+  "text": "grey",
+  "start": 18.264,
+  "end": 18.52
+ },
+ {
+  "text": "dust",
+  "start": 18.664,
+  "end": 19.24
+ },
+ {
+  "text": "on",
+  "start": 19.293,
+  "end": 19.4
+ },
+ {
+  "text": "my",
+  "start": 19.507,
+  "end": 19.72
+ },
+ {
+  "text": "fingers.",
+  "start": 19.81,
+  "end": 20.52
+ },
+ {
+  "text": "I",
+  "start": 22.26,
+  "end": 22.27
+ },
+ {
+  "text": "think",
+  "start": 22.323,
+  "end": 22.59
+ },
+ {
+  "text": "I",
+  "start": 22.67,
+  "end": 22.75
+ },
+ {
+  "text": "built",
+  "start": 22.83,
+  "end": 23.23
+ },
+ {
+  "text": "it.",
+  "start": 23.337,
+  "end": 24.115
+ },
+ {
+  "text": "In",
+  "start": 24.17,
+  "end": 24.57
+ },
+ {
+  "text": "my",
+  "start": 24.65,
+  "end": 24.81
+ },
+ {
+  "text": "sleep.",
+  "start": 24.917,
+  "end": 25.53
+ },
+ {
+  "text": "...It's",
+  "start": 25.89,
+  "end": 26.54
+ },
+ {
+  "text": "still",
+  "start": 26.607,
+  "end": 26.94
+ },
+ {
+  "text": "wet.",
+  "start": 27.08,
+  "end": 27.58
+ },
+ {
+  "text": "If",
+  "start": 27.82,
+  "end": 28.3
+ },
+ {
+  "text": "I",
+  "start": 28.38,
+  "end": 28.46
+ },
+ {
+  "text": "pull",
+  "start": 28.54,
+  "end": 28.86
+ },
+ {
+  "text": "now,",
+  "start": 28.98,
+  "end": 29.58
+ },
+ {
+  "text": "it",
+  "start": 29.74,
+  "end": 30.06
+ },
+ {
+  "text": "might",
+  "start": 30.113,
+  "end": 30.38
+ },
+ {
+  "text": "come",
+  "start": 30.444,
+  "end": 30.7
+ },
+ {
+  "text": "out.",
+  "start": 30.8,
+  "end": 31.18
+ },
+ {
+  "text": "...It",
+  "start": 33.38,
+  "end": 33.96
+ },
+ {
+  "text": "moved.",
+  "start": 34.093,
+  "end": 34.92
+ },
+ {
+  "text": "...A",
+  "start": 35.16,
+  "end": 35.77
+ },
+ {
+  "text": "bit.",
+  "start": 35.89,
+  "end": 36.33
+ },
+ {
+  "text": "Most",
+  "start": 38.646,
+  "end": 38.71
+ },
+ {
+  "text": "of",
+  "start": 38.763,
+  "end": 38.87
+ },
+ {
+  "text": "what",
+  "start": 38.902,
+  "end": 39.03
+ },
+ {
+  "text": "you",
+  "start": 39.09,
+  "end": 39.27
+ },
+ {
+  "text": "did",
+  "start": 39.33,
+  "end": 39.51
+ },
+ {
+  "text": "today,",
+  "start": 39.577,
+  "end": 40.15
+ },
+ {
+  "text": "you",
+  "start": 40.29,
+  "end": 40.71
+ },
+ {
+  "text": "probably",
+  "start": 40.772,
+  "end": 41.27
+ },
+ {
+  "text": "didn't",
+  "start": 41.318,
+  "end": 41.59
+ },
+ {
+  "text": "decide.",
+  "start": 41.704,
+  "end": 42.47
+ },
+ {
+  "text": "You",
+  "start": 42.77,
+  "end": 43.37
+ },
+ {
+  "text": "got",
+  "start": 43.45,
+  "end": 43.69
+ },
+ {
+  "text": "home.",
+  "start": 43.786,
+  "end": 44.25
+ },
+ {
+  "text": "You",
+  "start": 44.47,
+  "end": 45.13
+ },
+ {
+  "text": "probably",
+  "start": 45.192,
+  "end": 45.69
+ },
+ {
+  "text": "can't",
+  "start": 45.75,
+  "end": 46.01
+ },
+ {
+  "text": "remember",
+  "start": 46.063,
+  "end": 46.49
+ },
+ {
+  "text": "a",
+  "start": 46.61,
+  "end": 46.73
+ },
+ {
+  "text": "single",
+  "start": 46.787,
+  "end": 47.13
+ },
+ {
+  "text": "turn.",
+  "start": 47.258,
+  "end": 47.93
+ },
+ {
+  "text": "Your",
+  "start": 48.154,
+  "end": 48.88
+ },
+ {
+  "text": "hands",
+  "start": 48.973,
+  "end": 49.44
+ },
+ {
+  "text": "did",
+  "start": 49.48,
+  "end": 49.6
+ },
+ {
+  "text": "it.",
+  "start": 49.707,
+  "end": 50.0
+ },
+ {
+  "text": "You",
+  "start": 50.28,
+  "end": 50.9
+ },
+ {
+  "text": "just",
+  "start": 50.964,
+  "end": 51.22
+ },
+ {
+  "text": "came",
+  "start": 51.284,
+  "end": 51.54
+ },
+ {
+  "text": "along.",
+  "start": 51.647,
+  "end": 52.725
+ },
+ {
+  "text": "...It's",
+  "start": 52.725,
+  "end": 53.41
+ },
+ {
+  "text": "set.",
+  "start": 53.53,
+  "end": 53.97
+ },
+ {
+  "text": "...I",
+  "start": 55.77,
+  "end": 56.29
+ },
+ {
+  "text": "don't",
+  "start": 56.35,
+  "end": 56.61
+ },
+ {
+  "text": "remember",
+  "start": 56.672,
+  "end": 57.17
+ },
+ {
+  "text": "deciding.",
+  "start": 57.259,
+  "end": 58.05
+ },
+ {
+  "text": "...I",
+  "start": 58.43,
+  "end": 59.04
+ },
+ {
+  "text": "just",
+  "start": 59.104,
+  "end": 59.36
+ },
+ {
+  "text": "remember",
+  "start": 59.422,
+  "end": 59.92
+ },
+ {
+  "text": "being",
+  "start": 59.973,
+  "end": 60.24
+ },
+ {
+  "text": "tired.",
+  "start": 60.36,
+  "end": 61.12
+ }
+]

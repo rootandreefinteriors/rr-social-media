@@ -68,6 +68,7 @@ Update after every episode. "Tally" = marks on the wall at the END of the episod
 | 61 | The hill (sand 1/3, arrival; CHAPTER 3 opens) | `sifting` | 64.2s | IDEA: you've lived thousands of days and forgotten almost all of them; you're standing on them anyway. Morning, sun. He sits by a small heap of sand by the corner, a fist held out over it, sand running out of the bottom of his fist in a thin stream: "Watch. Right here, under my hand. ...It's sand. The water left it when it went down. A little hill, by the corner. I let it run out of my fist, like a clock. Every grain is a day." "You've lived thousands of days. You've forgotten almost all of them. Not just the dull ones. Whole birthdays. ...You're standing on them anyway." "I want to catch the last one. Today's." — his left forefinger under the fist; the stream thins and stops; the last grain drops onto his fingertip: "...Got it." He holds it up to the glass: "That's today." | 61 (already there) | – | – | morning, sun | curious → drifting → warm → melancholy → curious → awe → warm | **sand (sand arc D61–63)**: the heap left by the flood; a fistful run out as an hourglass; one grain kept | "...You won't remember it either. ...It's still in the hill." |
 | 62 | Faster (sand 2/3) | `hurrying` | 67.1s | IDEA: your years go faster because nothing new happens in them for the days to snag on. Afternoon. "Do something you've never done. Right now. Anything. ...I'll wait." — he waits, head on one side. "See the sand? The water left it, by the corner. There's a draught from the gap, and it's taking it. Grain by grain." — a trickle of grains runs across the floor from the heap into the gap. "It goes faster when I keep still. ...Watch." (dead still: it speeds up) "...Now watch." (up on one foot) "...Slower. It slows down when something's new." "...I've never turned round slowly." (a slow turn on the spot) "...Slower." "That's why your years go faster now..." "...I'm running out of new things. ...It's speeding up. ...There's a little left." | 62 (already there) | – | – | afternoon, sun | curious → drifting → unease → curious → lonely → unease → melancholy | **sand (sand arc D61–63)**: the heap, smaller; a trickle to the gap | "...When did you last do something for the first time?" |
 | 63 | Somebody has it (sand 3/3, the sand leaves) | `slipping` | 64.0s | IDEA: there's a day you've forgotten completely that someone else probably still has, word for word. Evening, low sun. "Stay with me. It's nearly gone." — down on his stomach, chin on the floor, by the last few grains in a line to the gap. "There was a hill of sand here. The water left it. A draught's been taking it out through a gap in the corner, a grain at a time. These are the last ones." One by one they slide into the gap. "I tried to keep it. I can't. ...It's going somewhere I can't see. It's still somewhere." The line, to us. "...Last one. On my finger." — he picks it up and holds his fingertip by the gap: "...Go on." — the draught takes it off his finger into the gap (exit). | 63 (already there) | – | – | evening, low sun | curious → melancholy → drifting → warm → lonely → warm | **the sand leaves on camera (sand arc D61–63 ends)**: the last grain off his fingertip into the gap | "...You just thought of someone. ...Didn't you." |
+| 64 | Who did it (bricks 1/5, arrival) | `setting` | 63.7s | IDEA: most of what you did today, you probably didn't decide; your hands did it and you came along. Morning. "Look down. Tell me you see it too." — two rows of bricks right across the room, between him and the glass, mortar still wet; a stack of loose bricks behind him. He kneels at the wall, hands on a top brick: "They weren't there last night." Grey dust on his fingers: "I think I built it. In my sleep." "It's still wet. If I pull now, it might come out." — he pulls; it shifts a hair ("It moved. ...A bit."). One scene: you got home today and can't remember a single turn. One more pull: "It's set." | 64 (already there) | – | – | morning, clouds | curious → unease → uncanny → unease → drifting → melancholy → lonely | **the bricks (bricks arc D64–68)**: a two-row wall across the front of the room; a loose stack behind him; grey dust on his fingers | "...I don't remember deciding. ...I just remember being tired." |
 
 ## Monetisation status (TikTok Creator Rewards; targets in BIBLE.md "The goal")
 Views come from the engagement reviews. The user tracks followers in TikTok's app; don't ask for them. AI label: never
@@ -154,6 +155,7 @@ emotional colour, or the tension mechanism (BIBLE.md, "The four required element
 | 61 | "Watch. Right here, under my hand." | the days you've forgotten | tender, hushed | LOVE: will he catch the last grain, today's, before it drops? He does |
 | 62 | "Do something you've never done. Right now. Anything." | your years going faster | uneasy, deadpan, a little funny | FEAR: the trickle speeds up whenever he keeps still; will any be left? A little |
 | 63 | "Stay with me. It's nearly gone." | a day someone else remembers for you | tender, melancholy | LOVE: will he let the last grain go? He does, off his fingertip |
+| 64 | "Look down. Tell me you see it too." | the things you do without deciding (the way home) | uneasy, eerie | FEAR (Nigel at stake: walled off): will the brick come out before the mortar sets? It moves a hair; then it's set |
 
 The planned C and T for D26–60 are in BIBLE.md, Chapter 2. Copy each one here when its episode is made, noting any
 change.
@@ -204,6 +206,7 @@ with "you do this too" plus a list, and seven of the eight ended on an aphorism 
 | 61 | the turn (he only talks about the grains; "You've lived thousands of days" turns it on you) | action + flat fact ("...You won't remember it either. ...It's still in the hill.") | yes ("almost"; "thousands" is true for anyone over about three) |
 | 62 | the test (you do something new; he waits through it) | question ("When did you last do something for the first time?") | yes (a question) |
 | 63 | someone else (the person who still has a day you forgot) | caught ("...You just thought of someone. ...Didn't you.") | yes ("probably"; the ending is a question in form) |
+| 64 | one scene (you got home today and can't remember a single turn) | admission ("...I don't remember deciding. ...I just remember being tired.") | yes ("probably"; the rest is his own) |
 
 ## Upcoming
 **Re-synced to BIBLE.md on 2026-11-12 (user):** every episode belongs to an arc of 3–5 days in a row; nothing from
@@ -341,6 +344,7 @@ about or fond of. "Hope" is where Nigel is: steady, shaken, lost, back. Rows mar
 | 61 | LOVE | tenderness (one grain) | the last grain, "today's" | back | watches under his hand |
 | 62 | FEAR | his days running out; a dare | the sand (will any be left) | shaken | does something new |
 | 63 | LOVE | letting go, gently | the last grain | steady | stays with him |
+| 64 | FEAR | Nigel in danger (walled off from us) | Nigel (the wall between him and the glass) | shaken | looks down at the wall |
 
 Run D54–60: 4 LOVE-led, 2 FEAR-led, 1 both.
 
@@ -384,6 +388,7 @@ loss / letting go / last times at most one arc in three. Add a row for every epi
 | 61 | time: your days | the days you forgot are what you're standing on |
 | 62 | time: your days | your years go faster with nothing new in them |
 | 63 | time: your days (kept by others) | someone else still has a day you forgot |
+| 64 | habit / autopilot | most of today, you didn't decide |
 
 **D43–48 in hindsight:** the lamp was one prop, but the themes wandered (healing, holding on, strangers, kindness,
 last times, the dead), and four of D41–48 were loss. From D49 the theme stays put for the whole arc.
