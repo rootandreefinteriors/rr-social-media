@@ -1,31 +1,30 @@
 {
   "show": "let the comments decide",
-  "day": 50,
+  "day": 51,
   "last_episode": {
-    "day": 50,
+    "day": 51,
     "type": "comment",
-    "folder": "episodes/ep050",
-    "video": "videos/day050.mp4",
-    "posted_at": "2026-12-11T19:00-05:00 (scheduled)",
+    "folder": "episodes/ep051",
+    "video": "videos/day051.mp4",
+    "posted_at": "2026-12-12T19:00-05:00 (scheduled)",
     "buffer": {
-      "tiktok": "6b1c4fc8b64bd9c0f1e1a309",
-      "instagram": "6b1c4fcaa005c256b60bbe18"
+      "tiktok": "6b1da0f56424bceeb234d87d",
+      "instagram": "6b1da0fc669944ad5ff0f8a6"
     },
-    "note": "Buffer uses the commit-pinned raw URL @89e6b8c. TikTok caption has no @ (Buffer parsed @pioneer.zephyr as @pioneer)."
+    "note": "Buffer uses the commit-pinned raw URL @7f04c69 (passed as video url; upload_asset needs extra connector permissions)."
   },
-  "ask_since_day": 50,
+  "ask_since_day": 51,
   "waiting_streak": 0,
   "world": {
-    "location": "LUNAR CENTRAL, a train platform on the moon (day 50): ep050 station_world() at ZX=230000000 - black sky + stars, the Earth (E48.view_earth), grey moon plains, one track (bed at PLAT_Y-60), the platform (PLAT_Y=FLOOR_Y-130) with a yellow MIND THE GAP edge line, the LUNAR CENTRAL departures board (BOARD_X=HZ-430; LUNAR ZEPHYR, PLATFORM 1, reads ON TIME). The LUNAR ZEPHYR (silver shovel-nose streamliner, draw_train, nose at STOPX) is parked behind him with BUB in the cab window. He stands at HZ=ZX. S.floor=False.",
+    "location": "MOON PARK, a low-gravity playground on the moon (day 51): ep051 park_world() at PX=240000000 - black sky + stars, the Earth (E48.view_earth), grey moon plains (E48.moon_ground yb=FLOOR_Y-330); MOON PARK sign (LOW GRAVITY / HOLD ON TO YOUR KIDS) at PX-700, seesaw at PX+900 (tipped right), sandbox with the sandcastle at PX+2700, red swing set at PX+5200, HOW BIG? growth chart at PX+8200 (marks 1/6/13/18, ladder), empty shuttle pad (H) at PX+11500. He stands at HXB=PX+13250 next to the LAUNDRY bag (LOVE, BUB). Wears Bub's conductor's cap. S.floor=False.",
     "companions": [
-      "BUB: the baby alien he named (day 49) - green, his curl, HELLO MY NAME IS BUB sticker, now wears a too-big conductor's cap (ep050 cap()). LOVES TRAINS (I LIKE TRAINS.); drives the LUNAR ZEPHYR, pumps his arm for the horn. In the cab window (ep050 cab_bub).",
-      "THE LUNAR ZEPHYR: silver shovel-nose streamliner, parked at the platform; its track runs all the way round the moon (lapped it in 2 s). HONK knocks him over.",
-      "left behind (never going back): the Lunar Office of Names (the clerk, the other babies with tickets), HER + the baby pile, JERRY on Earth in BIG CITY, the end of the antenna, the backyard (TATER + TOT), the jet island, Mars"
+      "none at the moment - the four kids (BUB + 3 siblings) grew up and took the LUNAR SHUTTLE to Earth (day 51)",
+      "left behind (never going back): the LUNAR ZEPHYR at LUNAR CENTRAL, the Lunar Office of Names, HER + the baby pile, JERRY on Earth in BIG CITY, the end of the antenna, the backyard (TATER + TOT), the jet island, Mars",
+      "the grown kids are on Earth now (callback possible: Bub with a train sticker on his suitcase)"
     ],
     "props": [
-      "day 50: the toy train and the whole model railway were blown away by the arriving train (gone). The cap is on Bub.",
-      "in the office (left behind): ticket 999,999, the APPROVED form, the paper drift",
-      "on the moon elsewhere: the date table, the empty fire extinguisher, golf ball + 18 pin (day 48)"
+      "day 51: Bub's conductor's cap is on HIS head now; a giant LAUNDRY bag (LOVE, BUB) sits next to him in the park",
+      "in the park: the seesaw, the sandcastle with a little flag, the swings, the HOW BIG? chart (1, 6, 13, 18) + the stepladder"
     ],
     "traits": [
       "beat the block game on hardcore with half a heart (day 4)",
@@ -58,7 +57,8 @@
       "climbed to the end of the antenna (day 46): the spire's antenna was 2 ft tall (plate: END OF ANTENNA); he had Jerry press EXTEND on the deck panel (snout - tiny arms), went out the ROOF ACCESS door, grabbed the antenna - CLUNK - it telescoped up and he climbed while it kept extending: clouds, Santa's sleigh pulled alongside and checked its list, frost + icicles, slipped on an icy rung and hung by one hand, space, a satellite clipped his curl, the sunrise melted the frost (normal again), CLUNK - it ran out; he climbed the last rungs to the plate, balanced on the tip; planted a flag with his own face on it and saluted; an astronaut in a passing space station stared over a drink pouch and pulled the blind down. Lives at the end of the antenna in space now.",
       "went to the moon, dated an alien and had children (day 48): jumped off the end of the antenna, drifted off course, steered with a fire extinguisher, landed head-first; gave her a rose (it froze, she ate it); candlelit date - the match wouldn't light in no air, her glowing antenna lit it; cut a wedge of cheese out of the moon; a cow jumped over; he moonwalked and floated off, she reeled him back with her stretchy arm and kissed his cheek (curl sprang up); storks: SIGN HERE, a baby with his curl, more, then a giant stork buried him in babies. Looks normal.",
       "named one of his baby aliens BUB (day 49): picked the one that boinged his curl, slid down the baby pile into the Lunar Office of Names, ticket 999,999 (NOW SERVING 001) in an empty room, waited while the counter sped up, the clerk nearly closed at 999,998, filled in a 4,000-page form (the pen caught fire, he blew it out), wrote B U B, the clerk stamped APPROVED so hard the finished pages fell on him; the baby got a HELLO MY NAME IS BUB sticker and said BUB. Tiny real smile. Then every other baby took a number. Looks normal.",
-      "got BUB into trains (day 50): ran out of the Lunar Office of Names with Bub on his head to LUNAR CENTRAL; a wooden toy train (bored), a conductor's cap (too big, bored), a whole model railway built faster and faster with a tiny BUB JCT. (Bub fell asleep); the board counted down, nothing, then the LUNAR ZEPHYR blasted in and blew the toys away; Bub: I LIKE TRAINS., hopped in the cab, HOOONK, drove it all the way round the moon, came back from the other side, pumped his arm, HONK knocked him on his butt. Looks normal."
+      "got BUB into trains (day 50): ran out of the Lunar Office of Names with Bub on his head to LUNAR CENTRAL; a wooden toy train (bored), a conductor's cap (too big, bored), a whole model railway built faster and faster with a tiny BUB JCT. (Bub fell asleep); the board counted down, nothing, then the LUNAR ZEPHYR blasted in and blew the toys away; Bub: I LIKE TRAINS., hopped in the cab, HOOONK, drove it all the way round the moon, came back from the other side, pumped his arm, HONK knocked him on his butt. Looks normal.",
+      "played with the kids and watched them grow up (day 51): left LUNAR CENTRAL with the 4 babies for MOON PARK; Bub tipped the seesaw and launched him into the sandbox, they built a sandcastle round his head and Bub planted a flag on it; one push and the babies looped the swings - he laughed; the HOW BIG? chart: 1, 6, 13 (phones), 18 (they're taller than him, ladder); grown Bub pushed HIM round the swing with one finger; the LUNAR SHUTTLE to EARTH: suitcases, a group hug that lifted him, Bub gave him the conductor's cap, they boarded and flew to Earth, he waved (a tear); a tiny parachute brought back a giant bag of LAUNDRY. LOVE, BUB. Looks normal (wears the cap)."
     ],
     "notes": "Justin, 2026-11-09: his 11-08 note meant don't END episodes with new characters unless the comment asks for them. The girlfriend, baby and kitten are back as of day 18. The kitten doesn't need to ride on his head. | 2026-11-22: days 24-30 aired as 'day N · still waiting' re-posts of the day 23 video (those runs never committed state); the day count now follows the public captions (day 31).",
     "sign_line": "NO AIR UP HERE."
@@ -97,7 +97,8 @@
     "climb much more higher to the end of antenna",
     "Go to the moon, date an alien and have children",
     "Name one of them: bub",
-    "make one of them be interested in trains teust"
+    "make one of them be interested in trains teust",
+    "Have fun playing with the children and watch them grow up until they’re big enough that you have to say goodbye"
   ],
   "history": [
     {
@@ -319,6 +320,11 @@
       "day": 50,
       "type": "comment",
       "summary": "TikTok @pioneer.zephyr (0 likes): 'make one of them be interested in trains teust' -> office: reads, looks at Bub, Bub on his head, runs out right; LUNAR CENTRAL (moon train platform, MIND THE GAP, board DELAYED): toy train from the hip (Bub bored), conductor cap (too big, over his eyes, Bub pushes it up, bored), model railway keeps coming out of the hip, built faster and faster around Bub (signal, BUB JCT.), toy train laps faster, Bub yawns and sleeps; rumble, board ARRIVING IN 3/2/1/NOW, nothing; WHAM the LUNAR ZEPHYR blasts in, toys blown away; Bub's eyes huge, I LIKE TRAINS.; hops into the cab, HOOONK, drives off; from space it laps the whole moon; comes back from the left, Bub pumps arm, HONK knocks him on his butt; ask on the platform with Bub in the cab (60.5 s)"
+    },
+    {
+      "day": 51,
+      "type": "comment",
+      "summary": "IG @cr1ms0n_h0rnet (0 likes): 'Have fun playing with the children and watch them grow up until they're big enough that you have to say goodbye' -> platform: reads, train door opens, 3 siblings hop out, Bub hops onto his head, runs out right; MOON PARK (LOW GRAVITY - HOLD ON TO YOUR KIDS): seesaw - 3 babies don't budge him, Bub does, launched into the sandbox; sandcastle round his head, flag on top, small smile; swings - babies loop the loop, he laughs; HOW BIG? chart with flicker time-lapse: 1, 6 (bouncing), 13 (phones), 18 (taller than him, stepladder from the hip); grown Bub pushes him round the swing with one finger; LUNAR SHUTTLE lands, suitcases, group hug lifts him, Bub gives him the cap; LAST CALL, they board, faces in portholes, 3/2/1 launch; he waves, dot reaches Earth; tiny parachute + giant LAUNDRY bag (LOVE, BUB) lands on him; ask in the park (67.8 s)"
     }
   ]
 }
