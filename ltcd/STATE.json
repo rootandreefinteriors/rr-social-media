@@ -1,30 +1,33 @@
 {
   "show": "let the comments decide",
-  "day": 51,
+  "day": 52,
   "last_episode": {
-    "day": 51,
+    "day": 52,
     "type": "comment",
-    "folder": "episodes/ep051",
-    "video": "videos/day051.mp4",
-    "posted_at": "2026-12-12T19:00-05:00 (scheduled)",
+    "folder": "episodes/ep052",
+    "video": "videos/day052.mp4",
+    "posted_at": "2026-12-13T19:00-05:00 (scheduled)",
     "buffer": {
-      "tiktok": "6b1da0f56424bceeb234d87d",
-      "instagram": "6b1da0fc669944ad5ff0f8a6"
+      "tiktok": "6b1ef17f5f81751efe2647fb",
+      "instagram": "6b1ef182bee0e9daaefc9ab9"
     },
-    "note": "Buffer uses the commit-pinned raw URL @7f04c69 (passed as video url; upload_asset needs extra connector permissions)."
+    "note": "Buffer uses the commit-pinned raw URL @30d43d3 (passed as video url)."
   },
-  "ask_since_day": 51,
+  "ask_since_day": 52,
   "waiting_streak": 0,
   "world": {
-    "location": "MOON PARK, a low-gravity playground on the moon (day 51): ep051 park_world() at PX=240000000 - black sky + stars, the Earth (E48.view_earth), grey moon plains (E48.moon_ground yb=FLOOR_Y-330); MOON PARK sign (LOW GRAVITY / HOLD ON TO YOUR KIDS) at PX-700, seesaw at PX+900 (tipped right), sandbox with the sandcastle at PX+2700, red swing set at PX+5200, HOW BIG? growth chart at PX+8200 (marks 1/6/13/18, ladder), empty shuttle pad (H) at PX+11500. He stands at HXB=PX+13250 next to the LAUNDRY bag (LOVE, BUB). Wears Bub's conductor's cap. S.floor=False.",
+    "location": "EARTH, a little town (day 52): ep052 town() at EX=300000000 - O.draw_town_world(x0=EX-9000, x1=EX+9000) (blue sky, pastel houses, grass, sidewalk floor); WELCOME TO EARTH sign (POP. 8,000,000,001) at EX-1650; HIS HOUSE (O.draw_house_front) at EX+700 with the SOLD! sign at EX-800; white picket fence EX-1200..EX+3200; tree at EX+2150; mailbox EX-1100, pink lawn flamingo EX+520, gnome EX+1050, BBQ EX+2850, striped lawn chair EX-450; the bedsheet lies on the lawn; the HAPPY LIFE list lies along the sidewalk; the camera on its tripod at EX-1350. He stands at EX-120 (the ask). Wears Bub's conductor's cap. S.floor=False.",
     "companions": [
-      "none at the moment - the four kids (BUB + 3 siblings) grew up and took the LUNAR SHUTTLE to Earth (day 51)",
-      "left behind (never going back): the LUNAR ZEPHYR at LUNAR CENTRAL, the Lunar Office of Names, HER + the baby pile, JERRY on Earth in BIG CITY, the end of the antenna, the backyard (TATER + TOT), the jet island, Mars",
-      "the grown kids are on Earth now (callback possible: Bub with a train sticker on his suitcase)"
+      "HER (the little green alien with the pink bow, E48.alien s=1.25) came down from the moon in a saucer and lives with him in the house on Earth (day 52)",
+      "the four grown kids (BUB + 3, E51.kid ADULT) live on Earth and visit with their laundry (day 52)",
+      "JERRY (the T. rex, s=1.8) turned up behind the house and photobombed the family photo (day 52) - he hangs around the town",
+      "left behind (never going back): MOON PARK, the LUNAR ZEPHYR, the Lunar Office of Names, BIG CITY, the antenna, the backyard (TATER + TOT), the jet island, Mars"
     ],
     "props": [
-      "day 51: Bub's conductor's cap is on HIS head now; a giant LAUNDRY bag (LOVE, BUB) sits next to him in the park",
-      "in the park: the seesaw, the sandcastle with a little flag, the swings, the HOW BIG? chart (1, 6, 13, 18) + the stepladder"
+      "day 52: Bub's conductor's cap still on his head",
+      "his house on Earth (SOLD!) with a white picket fence, a tree, mailbox, pink flamingo, gnome, BBQ, lawn chair",
+      "the family photo (polaroid: HOME, Jerry photobombing)",
+      "Bub's old laundry bag is gone (it burst; the bedsheet became his parachute)"
     ],
     "traits": [
       "beat the block game on hardcore with half a heart (day 4)",
@@ -58,7 +61,8 @@
       "went to the moon, dated an alien and had children (day 48): jumped off the end of the antenna, drifted off course, steered with a fire extinguisher, landed head-first; gave her a rose (it froze, she ate it); candlelit date - the match wouldn't light in no air, her glowing antenna lit it; cut a wedge of cheese out of the moon; a cow jumped over; he moonwalked and floated off, she reeled him back with her stretchy arm and kissed his cheek (curl sprang up); storks: SIGN HERE, a baby with his curl, more, then a giant stork buried him in babies. Looks normal.",
       "named one of his baby aliens BUB (day 49): picked the one that boinged his curl, slid down the baby pile into the Lunar Office of Names, ticket 999,999 (NOW SERVING 001) in an empty room, waited while the counter sped up, the clerk nearly closed at 999,998, filled in a 4,000-page form (the pen caught fire, he blew it out), wrote B U B, the clerk stamped APPROVED so hard the finished pages fell on him; the baby got a HELLO MY NAME IS BUB sticker and said BUB. Tiny real smile. Then every other baby took a number. Looks normal.",
       "got BUB into trains (day 50): ran out of the Lunar Office of Names with Bub on his head to LUNAR CENTRAL; a wooden toy train (bored), a conductor's cap (too big, bored), a whole model railway built faster and faster with a tiny BUB JCT. (Bub fell asleep); the board counted down, nothing, then the LUNAR ZEPHYR blasted in and blew the toys away; Bub: I LIKE TRAINS., hopped in the cab, HOOONK, drove it all the way round the moon, came back from the other side, pumped his arm, HONK knocked him on his butt. Looks normal.",
-      "played with the kids and watched them grow up (day 51): left LUNAR CENTRAL with the 4 babies for MOON PARK; Bub tipped the seesaw and launched him into the sandbox, they built a sandcastle round his head and Bub planted a flag on it; one push and the babies looped the swings - he laughed; the HOW BIG? chart: 1, 6, 13 (phones), 18 (they're taller than him, ladder); grown Bub pushed HIM round the swing with one finger; the LUNAR SHUTTLE to EARTH: suitcases, a group hug that lifted him, Bub gave him the conductor's cap, they boarded and flew to Earth, he waved (a tear); a tiny parachute brought back a giant bag of LAUNDRY. LOVE, BUB. Looks normal (wears the cap)."
+      "played with the kids and watched them grow up (day 51): left LUNAR CENTRAL with the 4 babies for MOON PARK; Bub tipped the seesaw and launched him into the sandbox, they built a sandcastle round his head and Bub planted a flag on it; one push and the babies looped the swings - he laughed; the HOW BIG? chart: 1, 6, 13 (phones), 18 (they're taller than him, ladder); grown Bub pushed HIM round the swing with one finger; the LUNAR SHUTTLE to EARTH: suitcases, a group hug that lifted him, Bub gave him the conductor's cap, they boarded and flew to Earth, he waved (a tear); a tiny parachute brought back a giant bag of LAUNDRY. LOVE, BUB. Looks normal (wears the cap).",
+      "went to Earth and made a happy life (day 52): jumped off the moon (low gravity), re-entry, the laundry's bedsheet became a parachute, landed in a town (pop. +1), ghost under the sheet; HAPPY LIFE list: house SOLD, fence, instant tree, yard stuff; last box EVERYONE: the kids came with laundry, HER beamed down from a saucer (MWAH, real smile); self-timer photo, slipped on a sock, FLASH, Jerry photobombed. Looks normal."
     ],
     "notes": "Justin, 2026-11-09: his 11-08 note meant don't END episodes with new characters unless the comment asks for them. The girlfriend, baby and kitten are back as of day 18. The kitten doesn't need to ride on his head. | 2026-11-22: days 24-30 aired as 'day N · still waiting' re-posts of the day 23 video (those runs never committed state); the day count now follows the public captions (day 31).",
     "sign_line": "NO AIR UP HERE."
@@ -98,7 +102,8 @@
     "Go to the moon, date an alien and have children",
     "Name one of them: bub",
     "make one of them be interested in trains teust",
-    "Have fun playing with the children and watch them grow up until they’re big enough that you have to say goodbye"
+    "Have fun playing with the children and watch them grow up until they’re big enough that you have to say goodbye",
+    "Everyone go to earth and leave a happy life"
   ],
   "history": [
     {
@@ -325,6 +330,11 @@
       "day": 51,
       "type": "comment",
       "summary": "IG @cr1ms0n_h0rnet (0 likes): 'Have fun playing with the children and watch them grow up until they're big enough that you have to say goodbye' -> platform: reads, train door opens, 3 siblings hop out, Bub hops onto his head, runs out right; MOON PARK (LOW GRAVITY - HOLD ON TO YOUR KIDS): seesaw - 3 babies don't budge him, Bub does, launched into the sandbox; sandcastle round his head, flag on top, small smile; swings - babies loop the loop, he laughs; HOW BIG? chart with flicker time-lapse: 1, 6 (bouncing), 13 (phones), 18 (taller than him, stepladder from the hip); grown Bub pushes him round the swing with one finger; LUNAR SHUTTLE lands, suitcases, group hug lifts him, Bub gives him the cap; LAST CALL, they board, faces in portholes, 3/2/1 launch; he waves, dot reaches Earth; tiny parachute + giant LAUNDRY bag (LOVE, BUB) lands on him; ask in the park (67.8 s)"
+    },
+    {
+      "day": 52,
+      "type": "comment",
+      "summary": "IG @unique_gurl_0710 (0 likes): 'Everyone go to earth and leave a happy life' -> MOON PARK: reads, looks up at the Earth, slings the LAUNDRY over his shoulder, runs out right; LOW GRAVITY - NO JUMPING sign: jumps off the moon; space, Earth growing; re-entry flames; free fall through clouds, yanks the bag: the bedsheet becomes a parachute, socks fly; EARTH town (WELCOME TO EARTH POP. 8,000,000,000 -> 001), lands, sheet drapes over him (ghost); HAPPY LIFE list from the hip rolls across the yard; SOLD!, picket fence (hammer + cascade), instant tree, mailbox/flamingo/gnome/BBQ/lawn chair poof in faster; sits; insert: all ticked but EVERYONE; looks left/right; the 4 grown kids walk up with laundry bags; saucer beams HER down, hug, MWAH, real smile; tripod camera from the hip, timer beeps faster, runs, slips on a sock, slides in, FLASH: polaroid HOME with Jerry photobombing over the roof; live: Jerry leans in; ask in the front yard with her (62.7 s)"
     }
   ]
 }
