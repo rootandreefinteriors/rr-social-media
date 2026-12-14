@@ -72,7 +72,7 @@ def draw_wall(cr, rows, extra=(), missing=(), wet_rows=(), x_range=None, alpha=1
         for r, c in miss:
             if r < rows:
                 x, y, w, h = brick_rect(r, c)
-                cr.rectangle(x + 2, y + 2, w - 4, h - 4)
+                cr.rectangle(x, y, w, h)     # whole cell, so neighbouring holes merge with no mortar strip
         cr.set_source_rgba(*MORTAR, alpha)
         cr.fill()
         cr.restore()

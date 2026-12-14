@@ -22,6 +22,15 @@ The **user's notes in §1 are not up for debate.** The Bible wins on plan and id
 
 ---
 
+## THE FIRST RULE — above all the others (owner, 2026-12-14)
+"THE GOAL IS TO CREATE COHESIVE, WELL-STRUCTURED VIDEOS THAT MAKES SENSE AND LAND IMPACTFULLY ON THE VIEWER. I HAVE
+OTHER RULES AND GUIDELINES IN THE BIBLE AND LEDGER, BUT NIGEL BANE VIDEOS ARE NOT SIMPLY A CHECKLIST OF PARTS. THEY ARE
+EACH A COHESIVE WHOLE THAT ABOVE ALL ELSE, MUST MAKE SENSE TO THE VIEWER RATHER THAN CHECK A LIST OF REQUIRED ELEMENTS."
+In practice: before anything is voiced, read the script top to bottom as someone who has never seen Nigel. It must be
+one story that makes sense and lands; every visual must read on its own; nothing may contradict the episode before it
+(D66 sealed the last brick, so D67 can't open with it gone). If a required element would make it less clear, the
+clear version wins. Arcs too: one idea the viewer can follow from the first episode to the last.
+
 ## 1. The show's rules (the user's notes — do not relitigate)
 
 **Look / format (locked)**

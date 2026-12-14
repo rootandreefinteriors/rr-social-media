@@ -313,12 +313,16 @@ def live_pose(t):
     return p
 
 # --------------------------------------------------------------- tally ------
-TALLY_XY = (95, 965)   # world: top-left of the tally block on the left wall
+TALLY_XY = (95, 880)   # world: top-left of the tally block on the left wall (moved up 2026-12-14: from D61 the 4th row
+                       # of marks ran below the floor line; four rows now end ~100 px above it)
 def tally_mark(i):
     """endpoints of mark i (0-based). Groups of five: four strokes + a diagonal."""
     g, k = divmod(i, 5)
-    row, col = divmod(g, 4)
-    gx, gy = TALLY_XY[0] + col * 92, TALLY_XY[1] + row * 150
+    if g < 16:                       # 4 groups across, 4 rows down (80 marks)
+        row, col = divmod(g, 4)
+    else:                            # then new columns to the right, 4 rows each, never below the floor
+        col, row = 4 + (g - 16) // 4, (g - 16) % 4
+    gx, gy = TALLY_XY[0] + col * 92, TALLY_XY[1] + row * 130
     rr = random.Random(i * 31)
     if k < 4:
         x = gx + k * 17 + rr.uniform(-2, 2)
