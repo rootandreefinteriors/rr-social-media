@@ -26,29 +26,18 @@ The **user's notes in §1 are not up for debate.** The Bible wins on plan and id
 "THE GOAL IS TO CREATE COHESIVE, WELL-STRUCTURED VIDEOS THAT MAKES SENSE AND LAND IMPACTFULLY ON THE VIEWER. I HAVE
 OTHER RULES AND GUIDELINES IN THE BIBLE AND LEDGER, BUT NIGEL BANE VIDEOS ARE NOT SIMPLY A CHECKLIST OF PARTS. THEY ARE
 EACH A COHESIVE WHOLE THAT ABOVE ALL ELSE, MUST MAKE SENSE TO THE VIEWER RATHER THAN CHECK A LIST OF REQUIRED ELEMENTS."
-What that means, from the owner's fixes on 2026-12-14 (D65's script, and the sloppy visuals of D64–67):
-- **Say the point plainly.** The prop carries the idea, but the words name the real thing in the viewer's life
-  outright. The owner's D65: "You have a brick you reach for unconsciously. You're holding it right now." Never make
-  the viewer decode a chain of symbols (my version: brick → "something" → "a person"); they won't, and it lands as
-  nonsense.
-- **One image, held from start to finish.** If the brick is the phone, it stays the phone, for him and for you,
-  through the whole episode and the whole arc.
-- **Give Nigel a reason and a cost the viewer feels** ("I haven't had a restful sleep in days. I'm so tired."), and
-  land on the real consequence in the viewer's life, said straight ("You should be sleeping."), not on a riddle.
-- **An arc is one story.** Each episode picks up exactly where the last one physically and emotionally left off (D66
-  sealed the last brick, so D67 can't open with it gone), and each still explains its premise in a line for someone
-  who never saw the others.
-- **The picture obeys the room.** Things come from somewhere and go somewhere on camera: a brick is brought up from
-  behind the wall and laid down; nothing appears, floats, or is left hanging; what stands in front hides what's
-  behind; nothing pokes through where it can't be (the tally ran below the floor line from D61). If the action says
-  one per count, it is one per count.
-- **A first-time viewer must recognise what they're looking at.** Nigel's face reads as Nigel; if a crop or a gap
-  makes him an abstract strip of colour, pull back.
-- **Watch it as the viewer before it goes anywhere:** the whole video, start to finish, asking "does this make sense,
-  and does it land?", not "are the parts there?".
-- **The owner approves every script before it is voiced (owner, 2026-12-14; this replaces the 2026-12-04 note).**
-  Write the script and a one-line description of what's on screen, send it, wait for a yes. Nothing is voiced,
-  rendered for air or scheduled before that.
+What that means (owner, 2026-12-14, after fixing D65 and the sloppy visuals of D64–67):
+- **What happens on screen is a metaphor for the one point Nigel is making.** It can be implied, as long as it is
+  clearly implied: a first-time viewer gets it without decoding a chain of symbols. Not a riddle, and not on the nose
+  either.
+- **The ending drives it home** in some clear way, without spelling it out.
+- **An arc weaves one metaphor through its episodes.** Each video ties to the arc and also stands alone for a
+  first-time viewer; no recapping the whole arc. Nothing contradicts the episode before it.
+- **The picture obeys the room.** Things come from somewhere and go somewhere on camera; nothing floats, pops in, or
+  pokes through where it can't be; what the words describe is what we see. A first-time viewer recognises what they're
+  looking at (Nigel reads as Nigel).
+- **Watch it as the viewer before it goes anywhere:** the whole video, asking "does this make sense, and does it
+  land?", not "are the parts there?".
 
 ## 1. The show's rules (the user's notes — do not relitigate)
 
@@ -145,7 +134,7 @@ unsettling, or deeply comforting without being corny or contrived. But the philo
 and command only serve as hooks to keep the viewer's attention as Nigel gives his monologue." None of D40–44 fit this.
 - Write the **observation first**: one line a viewer would screenshot or send to someone, true, about them. Then pick
   the action and prop that carry it. Arcs, R moves and closing-shape menus come second and never bend the idea.
-- **The owner approves every script before it is voiced (owner, 2026-12-14; reinstated).** The 2026-12-04 "don't wait for my approval" note is withdrawn: see THE FIRST RULE.
+- ~~The owner approves every script before it is voiced~~ **Retired by the owner, 2026-12-04: "do not wait on my approval to produce these videos."** Write, voice, make and schedule; the owner can still veto or ask for a redo before an episode airs.
 - **Arcs are a THEME plus a prop (user, 2026-11-22):** "we need to get back to arcs. 2–4 episodes that follow the same
   theme with the same prop / visual theme. These are just all random." Example: the theme is *your body* for 4
   episodes (never anywhere without it; it's always changing; nobody has the perfect one…), each a different angle on
@@ -273,10 +262,7 @@ user: the examples in the Bible plus "your tendency to just replicate previous e
 3. **Read before writing anything:** §1 of this file; `BIBLE.md` (all of it); `LEDGER.md` (Produced, four elements,
    Upcoming); the newest file in `reviews/` (apply what it says, and any plan changes it applied to the Bible); the last
    5 entries of `CATALOG.md`; the two newest `episodes/*/episode.py` as templates.
-4. **Scripts go to the owner first (owner, 2026-12-14).** A run that can't get the owner's yes in the session writes
-   the scripts (and what's on screen) into `drafts/`, sends them with a notification, and stops there: nothing is
-   voiced or scheduled until the owner approves.
-   **Plan the batch** before voicing anything: for each day, the Bible entry it uses (or why it deviates), the idea,
+4. **Plan the batch** before voicing anything: for each day, the Bible entry it uses (or why it deviates), the idea,
    C / R / E / T, prop and its exit, caption word, and a one-line check against the variation rule (no repeat within
    3 days of the command wording, the area of life, the emotional colour, or the tension mechanism) and the
    first-time-viewer rule. Write the plan into your final message.
@@ -310,8 +296,8 @@ flow `Hd8ptIktXVoBR4RvHhKB` (reuse it). Buffer (Nigel's own account): org `6ad3b
    first, then the bridge, then the scene; R moves and closing shapes are tools, not a checklist. Run the closing line
    and the central claim through the truth test, and write the words fresh, not from earlier scripts. **Check
    CATALOG.md before pitching (user, 2026-11-27):** search every earlier episode's prop, tension and idea; if the prop
-   or the tension mechanism has been done (D54's bee was D19's moth at the window again), it's out. **Then send the script to the
-   owner and wait for a yes before voicing (owner, 2026-12-14).** Sound: Bible rule 11 (at most one
+   or the tension mechanism has been done (D54's bee was D19's moth at the window again), it's out. (No approval wait:
+   owner, 2026-12-04.) Sound: Bible rule 11 (at most one
    whispered stretch, one featured close sound; don't overdo the ASMR). v3 audio tags `[softly]`, `[quietly]`,
    `[uneasy]`, `[whispers]` work. Always start `[curious] Hello? Is anyone out there?`. Write the idea first. Before
    voicing, write down **the bridge** (what the prop literally does that the viewer's life also does; §1, 2026-11-22)
