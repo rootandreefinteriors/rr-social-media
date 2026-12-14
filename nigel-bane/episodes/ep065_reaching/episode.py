@@ -24,28 +24,22 @@ t_did, t_oh, t_again, t_didnt, t_have, t_holding, t_building, t_should = (
 
 ROWS = 7                                   # top of the wall at about his chest
 TOP = F - ROWS * B.BH
-LOOSE = [(ROWS, B.col_at(ROWS, 760)), (ROWS, B.col_at(ROWS, 760) + 1), (ROWS + 1, B.col_at(ROWS + 1, 810))]
-
-# asleep, his hand takes a loose brick and lays it on top of the wall
+# asleep, his hand goes down behind the wall (out of sight), comes up with a brick, and lays it on top
 SLEEP = t_watch_e + 0.4
-H1, GRAB, LIFT, OVER, DROP, BACK = SLEEP + 1.4, SLEEP + 3.2, SLEEP + 4.2, SLEEP + 5.8, SLEEP + 7.0, SLEEP + 8.4
+DOWN1, UP1, OVER1, DROP, BACK = SLEEP + 1.4, SLEEP + 3.4, SLEEP + 5.0, SLEEP + 6.6, SLEEP + 8.0
 WAKE = t_did - 0.7
-TAKEN = LOOSE[0]
 PLACED = (ROWS, B.col_at(ROWS, 600))
-SECOND = LOOSE[1]                          # the one he holds up to us
-PICK2, PUT2 = t_have - 0.2, t_should - 0.6
+PICK2 = t_have - 0.3                       # at the end he brings another up from behind the wall and holds it out
+
+def held(t):
+    """Is there a brick in his right hand at time t?"""
+    return (DOWN1 + 1.2 < t <= DROP) or (t > PICK2 + 0.9)
 
 def over(cr, t, pose, env):
-    gone = set()
-    if t > GRAB:
-        gone.add(TAKEN)
-    if PICK2 < t < PUT2:
-        gone.add(SECOND)
-    extra = [c for c in LOOSE if c not in gone] + ([PLACED] if t > DROP else [])
-    B.draw_wall(cr, ROWS, extra=extra)
     hx, hy = pose["rhand"]
-    if GRAB < t <= DROP or PICK2 < t < PUT2:
+    if held(t):                            # drawn before the wall, so the wall hides it while his hand is behind it
         B.draw_brick(cr, hx - B.BW / 2, hy - B.BH + 8, B.BW, B.BH, sid=4321)
+    B.draw_wall(cr, ROWS, extra=[PLACED] if t > DROP else [])
 
 LEAN = P(STAND, head=(468, 905), neck=(460, 1050), hip=(448, 1310), lknee=(440, 1400), rknee=(480, 1400),
          lelb=(360, 1166), lhand=(448, 1160), relb=(592, 1166), rhand=(516, 1158), tilt=0.05, look=(0.0, 0.1),
@@ -55,19 +49,17 @@ LEAN_SIDE = P(LEAN, look=(0.7, 0.4), tilt=0.1)
 TIRED = P(LEAN_US, shut=0.4, tilt=0.08)
 HEAVY = P(LEAN_US, shut=0.6, tilt=0.12)
 ASLEEP = P(LEAN, head=(478, 935), tilt=0.22, shut=1.0, look=(0.2, 0.3))
-bx_, by_, bw_, bh_ = B.brick_rect(*TAKEN)
 px_, py_, pw_, ph_ = B.brick_rect(*PLACED)
-REACH = P(ASLEEP, relb=(650, 1150), rhand=(bx_ + bw_ / 2, by_ + 10))
-UP = P(ASLEEP, relb=(640, 1100), rhand=(bx_ + bw_ / 2 - 30, by_ - 60))
-OVERW = P(ASLEEP, relb=(600, 1110), rhand=(px_ + pw_ / 2, py_ - 45))
-SET = P(ASLEEP, relb=(600, 1150), rhand=(px_ + pw_ / 2, py_ + 10))
+BEHIND = P(ASLEEP, relb=(640, 1150), rhand=(660, TOP + 110))            # down behind the wall, out of sight
+UP = P(ASLEEP, relb=(650, 1080), rhand=(690, TOP - 70))                  # up over the top with a brick
+OVERW = P(ASLEEP, relb=(610, 1090), rhand=(px_ + pw_ / 2, py_ - 50))     # over the spot
+SET = P(ASLEEP, relb=(600, 1140), rhand=(px_ + pw_ / 2, py_ + 10))       # lays it down
 WOKEN = P(LEAN, look=(0.0, 0.05))
-SEES = P(WOKEN, look=(0.7, 0.6), eyescale=1.12, tilt=0.12)
+SEES = P(WOKEN, look=(0.95, 0.95), eyescale=1.12, tilt=0.15)
 SAD = P(WOKEN, look=(0.0, 0.0), shut=0.3, tilt=0.06)
-sx_, sy_, sw_, sh_ = B.brick_rect(*SECOND)
-TAKE2 = P(SAD, relb=(650, 1150), rhand=(sx_ + sw_ / 2, sy_ + 10), look=(0.6, 0.5))
-HOLD = P(SAD, relb=(640, 1110), rhand=(690, 1010), look=(0.0, 0.0), shut=0.2, eyescale=1.05)   # held up, beside him
-DOWN = P(SAD, shut=0.45, tilt=0.1)
+TAKE2 = P(SAD, relb=(650, 1150), rhand=(700, TOP + 110), look=(0.4, 0.4))   # reaches behind the wall
+HOLD = P(SAD, relb=(650, 1100), rhand=(700, 1000), look=(0.0, 0.0), shut=0.2, eyescale=1.05)   # holds it up to us
+DOWN = P(HOLD, shut=0.45, tilt=0.1)
 
 pose_track = Track([
     (0, KNOCK, 0),
@@ -77,17 +69,16 @@ pose_track = Track([
     (t_havent - 0.3, TIRED, 1.2),              # "I haven't had a restful sleep in days. I'm so tired."
     (t_eyes - 0.2, HEAVY, 1.4),                # "My eyes are going. You watch."
     (SLEEP, ASLEEP, 1.2),
-    (H1, REACH, 1.6),                          # his sleeping hand goes to a loose brick
-    (LIFT, UP, 0.9),
-    (OVER, OVERW, 1.3),
-    (DROP - 0.6, SET, 0.7),                    # and lays it on top of the wall
-    (BACK - 0.6, ASLEEP, 1.2),
+    (DOWN1, BEHIND, 1.4),                      # his sleeping hand goes down behind the wall
+    (UP1, UP, 1.4),                            # and comes up with a brick
+    (OVER1, OVERW, 1.2),
+    (DROP - 0.6, SET, 0.7),                    # lays it on top
+    (BACK - 0.8, ASLEEP, 1.2),
     (WAKE, WOKEN, 0.9),                        # "Did they move?"
     (t_oh - 0.3, SEES, 0.9),                   # "...Oh. There I go again."
     (t_didnt - 0.3, SAD, 1.0),                 # "I didn't decide to. I was asleep."
-    (PICK2 - 0.6, TAKE2, 0.8),
-    (t_holding - 0.5, HOLD, 1.0),              # "You're holding it right now."
-    (PUT2 - 0.6, P(TAKE2, look=(0.2, 0.2)), 0.7),
+    (PICK2, TAKE2, 0.8),
+    (t_holding - 0.6, HOLD, 1.0),              # "You're holding it right now."
     (t_should - 0.2, DOWN, 1.2),               # "You should be sleeping."
 ])
 x_track = Track([(0, 0.0, 0)])
@@ -124,7 +115,7 @@ class Env:
 env_track = Env()
 
 N.configure(mood_track, pose_track, x_track, cam_track, follow_track, env_track, tally_base=65,
-            draw_hook=over, sfx=[(GRAB, "scritch", 0.15), (DROP, "knock_far", 0.25), (PICK2 + 0.3, "scritch", 0.12)],
+            draw_hook=over, sfx=[(DROP, "knock_far", 0.25)],
             caption_avoid=[(0, 99, lambda t: (-400, TOP - 10, 1500, F + 40))])
 N.BLINKS = [b for b in N.BLINKS if not (SLEEP - 1 < b < WAKE + 0.5)]
 N.main("nigel_bane_ep065_reaching.mp4")
