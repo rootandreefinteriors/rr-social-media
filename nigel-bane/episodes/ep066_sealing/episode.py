@@ -34,10 +34,32 @@ OX = sx + sw / 2 - 452                              # stand him so his eyes sit 
 ROWS = 21                                           # wall top at y 554: over his head
 EYE_Y = sy + sh / 2
 
-SLIDE0, SLIDE1 = t_there3 - 0.9, t_there3 + 0.5     # the last brick comes up into the slot
+SLIDE0, SLIDE1 = t_there3 - 0.9, t_there3 + 0.5     # the last brick comes up into the gap, over his eyes
+
+# the gap: three rows round his eyes, about three bricks wide, so his whole face reads through it
+HX = OX + 452
+GAP = [(r, c) for r in (14, 15, 16) for c in range(B.ncols())
+       if abs(B.brick_rect(r, c)[0] + B.BW / 2 - HX) < 150]
+LAST = min([g for g in GAP if g[0] == SLOT_ROW], key=lambda g: abs(B.brick_rect(*g)[0] + B.BW / 2 - HX))
+rest = sorted([g for g in GAP if g != LAST], key=lambda g: (g[0], -abs(B.brick_rect(*g)[0] + B.BW / 2 - HX)))
+PLACE_T = {}
+p0, p1 = t_each - 0.3, SLIDE0 - 2.5
+for k, g in enumerate(rest):                        # he fills it in from the bottom, edges first
+    PLACE_T[g] = p0 + (p1 - p0) * k / max(1, len(rest) - 1)
+PLACE_T[LAST] = SLIDE0
+SLIDE = 0.7
 
 def over(cr, t, pose, env):
-    B.draw_wall(cr, ROWS, missing=[(SLOT_ROW, SLOT_COL)])
+    holes = [g for g in GAP if t < PLACE_T[g] + (SLIDE if g != LAST else SLIDE1 - SLIDE0)]
+    B.draw_wall(cr, ROWS, missing=holes)
+    for g in holes:                                 # a brick coming up into its place from his side
+        t0 = PLACE_T[g]; d = SLIDE if g != LAST else SLIDE1 - SLIDE0
+        if t > t0:
+            u = smooth((t - t0) / d)
+            x, y, w, h = B.brick_rect(*g)
+            cr.save(); cr.rectangle(x, y, w, h); cr.clip()
+            B.draw_brick(cr, x, y + h * (1 - u) * 1.05, w, h, sid=g[0] * 1000 + g[1])
+            cr.restore()
     # the last brick, held up over the wall top earlier ("I'm doing it awake now")
     lift = smooth((t - (t_doing - 0.6)) / 0.9) * (1 - smooth((t - (t_none - 0.6)) / 0.9))
     if lift > 0.01:
@@ -45,11 +67,6 @@ def over(cr, t, pose, env):
         cx, cy = (ax + bx) / 2 + OX, (ay + by) / 2
         if cy < F - ROWS * B.BH:
             B.draw_brick(cr, cx - sw / 2, cy - sh - 4, sw, sh, sid=4242)
-    if t > SLIDE0:
-        u = smooth((t - SLIDE0) / (SLIDE1 - SLIDE0))
-        cr.save(); cr.rectangle(sx, sy, sw, sh); cr.clip()
-        B.draw_brick(cr, sx, sy + sh * (1 - u) * 1.05, sw, sh, sid=4242)
-        cr.restore()
 
 # poses (before the OX offset)
 FACE = P(STAND, head=(452, 790), neck=(452, 955), look=(0.0, 0.0), swing=0.0, tilt=0.0)
@@ -76,13 +93,13 @@ N.INTRO_KNOCKS = [0.55, 0.9, 1.25]
 
 cam_track = Track([
     (0, (OX + 500, 720, 1.5), 0),
-    (t_look - 0.4, (OX + 452, EYE_Y, 2.4), 2.0),          # the slot, his eyes
+    (t_look - 0.4, (OX + 452, EYE_Y - 20, 1.6), 2.0),     # the gap, his face
     (t_wall - 0.2, (560, 860, 1.0), 3.2),                 # out wide: the wall nearly to the ceiling
     (t_doing - 1.0, (OX + 470, 640, 1.6), 2.4),           # the last brick, held up
-    (t_none - 0.4, (OX + 452, EYE_Y, 2.0), 3.0),
-    (t_most - 0.6, (OX + 452, EYE_Y, 2.7), 9.0),          # a slow push on the slot for the line
-    (t_can - 0.4, (OX + 452, EYE_Y, 3.3), 4.0),
-    (t_there3 + 0.8, (OX + 452, EYE_Y + 20, 2.6), 3.0),   # hold on the closed wall
+    (t_none - 0.4, (OX + 452, EYE_Y - 10, 1.45), 3.0),   # him filling in the gap
+    (t_most - 0.6, (OX + 452, EYE_Y, 1.75), 9.0),         # a slow push for the line
+    (t_can - 0.4, (OX + 452, EYE_Y, 2.05), 4.0),
+    (t_there3 + 0.8, (OX + 452, EYE_Y + 20, 1.8), 3.0),   # hold on the closed wall
 ])
 follow_track = Track([(0, 0.0, 0)])
 
@@ -103,6 +120,6 @@ class Env:
 env_track = Env()
 
 N.configure(mood_track, pose_track, x_track, cam_track, follow_track, env_track, tally_base=66,
-            draw_hook=over, sfx=[(SLIDE0 + 0.2, "scritch", 0.35), (SLIDE1 - 0.1, "knock_far", 0.22)],
-            caption_avoid=[(0, 99, lambda t: (sx - 30, sy - 20, sx + sw + 30, sy + sh + 20))])
+            draw_hook=over, sfx=[(PLACE_T[g] + 0.2, "scritch", 0.22) for g in rest] + [(SLIDE0 + 0.2, "scritch", 0.35), (SLIDE1 - 0.1, "knock_far", 0.22)],
+            caption_avoid=[(0, 99, lambda t: (HX - 180, 700, HX + 180, 880))])
 N.main("nigel_bane_ep066_sealing.mp4")
