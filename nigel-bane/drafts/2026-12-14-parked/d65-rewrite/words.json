@@ -1,0 +1,482 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.427,
+  "end": 0.64
+ },
+ {
+  "text": "Is",
+  "start": 0.933,
+  "end": 1.52
+ },
+ {
+  "text": "anyone",
+  "start": 1.577,
+  "end": 1.92
+ },
+ {
+  "text": "out",
+  "start": 2.0,
+  "end": 2.24
+ },
+ {
+  "text": "there?",
+  "start": 2.293,
+  "end": 2.64
+ },
+ {
+  "text": "Keep",
+  "start": 2.88,
+  "end": 3.84
+ },
+ {
+  "text": "an",
+  "start": 3.893,
+  "end": 4.0
+ },
+ {
+  "text": "eye",
+  "start": 4.06,
+  "end": 4.24
+ },
+ {
+  "text": "on",
+  "start": 4.293,
+  "end": 4.4
+ },
+ {
+  "text": "my",
+  "start": 4.453,
+  "end": 4.56
+ },
+ {
+  "text": "hands",
+  "start": 4.68,
+  "end": 5.28
+ },
+ {
+  "text": "while",
+  "start": 5.32,
+  "end": 5.52
+ },
+ {
+  "text": "I",
+  "start": 5.6,
+  "end": 5.68
+ },
+ {
+  "text": "sleep.",
+  "start": 5.773,
+  "end": 6.4
+ },
+ {
+  "text": "Tell",
+  "start": 6.624,
+  "end": 7.48
+ },
+ {
+  "text": "me",
+  "start": 7.56,
+  "end": 7.72
+ },
+ {
+  "text": "if",
+  "start": 7.773,
+  "end": 7.88
+ },
+ {
+  "text": "they",
+  "start": 7.912,
+  "end": 8.04
+ },
+ {
+  "text": "move.",
+  "start": 8.184,
+  "end": 8.84
+ },
+ {
+  "text": "...There's",
+  "start": 9.18,
+  "end": 10.05
+ },
+ {
+  "text": "a",
+  "start": 10.09,
+  "end": 10.13
+ },
+ {
+  "text": "wall",
+  "start": 10.21,
+  "end": 10.53
+ },
+ {
+  "text": "between",
+  "start": 10.59,
+  "end": 11.01
+ },
+ {
+  "text": "me",
+  "start": 11.143,
+  "end": 11.41
+ },
+ {
+  "text": "and",
+  "start": 11.45,
+  "end": 11.57
+ },
+ {
+  "text": "the",
+  "start": 11.59,
+  "end": 11.65
+ },
+ {
+  "text": "glass.",
+  "start": 11.77,
+  "end": 12.53
+ },
+ {
+  "text": "It's",
+  "start": 12.877,
+  "end": 13.63
+ },
+ {
+  "text": "up",
+  "start": 13.657,
+  "end": 13.71
+ },
+ {
+  "text": "to",
+  "start": 13.79,
+  "end": 13.95
+ },
+ {
+  "text": "my",
+  "start": 14.03,
+  "end": 14.19
+ },
+ {
+  "text": "chest",
+  "start": 14.257,
+  "end": 14.59
+ },
+ {
+  "text": "now.",
+  "start": 14.69,
+  "end": 15.07
+ },
+ {
+  "text": "Every",
+  "start": 15.91,
+  "end": 16.96
+ },
+ {
+  "text": "morning",
+  "start": 17.03,
+  "end": 17.52
+ },
+ {
+  "text": "it's",
+  "start": 17.627,
+  "end": 17.88
+ },
+ {
+  "text": "a",
+  "start": 17.9,
+  "end": 17.92
+ },
+ {
+  "text": "little",
+  "start": 17.954,
+  "end": 18.16
+ },
+ {
+  "text": "higher,",
+  "start": 18.24,
+  "end": 18.8
+ },
+ {
+  "text": "and",
+  "start": 19.06,
+  "end": 19.84
+ },
+ {
+  "text": "I",
+  "start": 19.92,
+  "end": 20.0
+ },
+ {
+  "text": "don't",
+  "start": 20.04,
+  "end": 20.24
+ },
+ {
+  "text": "remember",
+  "start": 20.293,
+  "end": 20.72
+ },
+ {
+  "text": "building",
+  "start": 20.782,
+  "end": 21.28
+ },
+ {
+  "text": "it.",
+  "start": 21.413,
+  "end": 21.76
+ },
+ {
+  "text": "Before",
+  "start": 23.604,
+  "end": 23.69
+ },
+ {
+  "text": "you're",
+  "start": 23.73,
+  "end": 24.01
+ },
+ {
+  "text": "properly",
+  "start": 24.054,
+  "end": 24.41
+ },
+ {
+  "text": "awake,",
+  "start": 24.517,
+  "end": 25.21
+ },
+ {
+  "text": "your",
+  "start": 25.37,
+  "end": 26.01
+ },
+ {
+  "text": "hand",
+  "start": 26.09,
+  "end": 26.41
+ },
+ {
+  "text": "is",
+  "start": 26.463,
+  "end": 26.57
+ },
+ {
+  "text": "already",
+  "start": 26.62,
+  "end": 26.97
+ },
+ {
+  "text": "reaching",
+  "start": 27.032,
+  "end": 27.53
+ },
+ {
+  "text": "for",
+  "start": 27.57,
+  "end": 27.69
+ },
+ {
+  "text": "something.",
+  "start": 27.746,
+  "end": 28.33
+ },
+ {
+  "text": "Whatever",
+  "start": 28.508,
+  "end": 29.66
+ },
+ {
+  "text": "it",
+  "start": 29.74,
+  "end": 29.9
+ },
+ {
+  "text": "is,",
+  "start": 30.033,
+  "end": 30.74
+ },
+ {
+  "text": "you've",
+  "start": 30.85,
+  "end": 31.34
+ },
+ {
+  "text": "probably",
+  "start": 31.393,
+  "end": 31.82
+ },
+ {
+  "text": "reached",
+  "start": 31.87,
+  "end": 32.22
+ },
+ {
+  "text": "for",
+  "start": 32.26,
+  "end": 32.38
+ },
+ {
+  "text": "it",
+  "start": 32.433,
+  "end": 32.54
+ },
+ {
+  "text": "more",
+  "start": 32.588,
+  "end": 32.78
+ },
+ {
+  "text": "than",
+  "start": 32.812,
+  "end": 32.94
+ },
+ {
+  "text": "anything",
+  "start": 32.993,
+  "end": 33.42
+ },
+ {
+  "text": "else",
+  "start": 33.468,
+  "end": 33.66
+ },
+ {
+  "text": "in",
+  "start": 33.713,
+  "end": 33.82
+ },
+ {
+  "text": "your",
+  "start": 33.852,
+  "end": 33.98
+ },
+ {
+  "text": "life.",
+  "start": 34.092,
+  "end": 34.62
+ },
+ {
+  "text": "...I",
+  "start": 35.92,
+  "end": 36.67
+ },
+ {
+  "text": "want",
+  "start": 36.718,
+  "end": 36.91
+ },
+ {
+  "text": "to",
+  "start": 36.963,
+  "end": 37.07
+ },
+ {
+  "text": "see",
+  "start": 37.15,
+  "end": 37.39
+ },
+ {
+  "text": "what",
+  "start": 37.454,
+  "end": 37.71
+ },
+ {
+  "text": "mine",
+  "start": 37.79,
+  "end": 38.11
+ },
+ {
+  "text": "reach",
+  "start": 38.163,
+  "end": 38.43
+ },
+ {
+  "text": "for.",
+  "start": 38.53,
+  "end": 38.99
+ },
+ {
+  "text": "...My",
+  "start": 40.35,
+  "end": 41.14
+ },
+ {
+  "text": "eyes",
+  "start": 41.236,
+  "end": 41.62
+ },
+ {
+  "text": "are",
+  "start": 41.64,
+  "end": 41.7
+ },
+ {
+  "text": "going.",
+  "start": 41.793,
+  "end": 42.42
+ },
+ {
+  "text": "...You",
+  "start": 43.96,
+  "end": 44.66
+ },
+ {
+  "text": "watch.",
+  "start": 44.78,
+  "end": 45.46
+ },
+ {
+  "text": "Did",
+  "start": 57.541,
+  "end": 57.581
+ },
+ {
+  "text": "they",
+  "start": 57.613,
+  "end": 57.741
+ },
+ {
+  "text": "move?",
+  "start": 57.869,
+  "end": 58.461
+ },
+ {
+  "text": "...Oh.",
+  "start": 59.621,
+  "end": 60.701
+ },
+ {
+  "text": "What",
+  "start": 61.805,
+  "end": 61.831
+ },
+ {
+  "text": "did",
+  "start": 61.891,
+  "end": 62.071
+ },
+ {
+  "text": "yours",
+  "start": 62.138,
+  "end": 62.471
+ },
+ {
+  "text": "reach",
+  "start": 62.511,
+  "end": 62.711
+ },
+ {
+  "text": "for",
+  "start": 62.771,
+  "end": 62.951
+ },
+ {
+  "text": "this",
+  "start": 62.999,
+  "end": 63.191
+ },
+ {
+  "text": "morning?",
+  "start": 63.251,
+  "end": 63.911
+ }
+]
