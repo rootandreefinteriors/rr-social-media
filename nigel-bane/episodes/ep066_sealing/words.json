@@ -1,447 +1,457 @@
 [
  {
   "text": "Hello?",
-  "start": 0.427,
-  "end": 0.64
+  "start": 0.38,
+  "end": 0.56
  },
  {
   "text": "...Is",
-  "start": 1.08,
-  "end": 2.27
+  "start": 0.92,
+  "end": 1.98
  },
  {
   "text": "anyone",
-  "start": 2.327,
-  "end": 2.67
+  "start": 2.037,
+  "end": 2.38
  },
  {
   "text": "out",
-  "start": 2.75,
-  "end": 2.99
+  "start": 2.44,
+  "end": 2.62
  },
  {
   "text": "there?",
-  "start": 3.03,
-  "end": 3.39
+  "start": 2.673,
+  "end": 3.1
  },
  {
   "text": "Look",
-  "start": 4.802,
-  "end": 4.85
+  "start": 4.488,
+  "end": 4.52
  },
  {
   "text": "at",
-  "start": 4.93,
-  "end": 5.09
+  "start": 4.573,
+  "end": 4.68
  },
  {
   "text": "me.",
-  "start": 5.197,
-  "end": 6.05
+  "start": 4.787,
+  "end": 5.08
  },
  {
   "text": "...While",
-  "start": 7.0,
-  "end": 7.64
+  "start": 5.9,
+  "end": 6.8
  },
  {
   "text": "you",
-  "start": 7.68,
-  "end": 7.8
+  "start": 6.84,
+  "end": 6.96
  },
  {
   "text": "still",
-  "start": 7.867,
-  "end": 8.2
+  "start": 7.013,
+  "end": 7.28
  },
  {
   "text": "can.",
-  "start": 8.3,
-  "end": 8.84
+  "start": 7.42,
+  "end": 8.0
  },
  {
-  "text": "...It's",
-  "start": 10.5,
-  "end": 11.46
+  "text": "...This",
+  "start": 9.22,
+  "end": 10.19
  },
  {
-  "text": "a",
-  "start": 11.5,
-  "end": 11.54
+  "text": "wall's",
+  "start": 10.302,
+  "end": 10.83
  },
  {
-  "text": "wall.",
-  "start": 11.652,
-  "end": 12.34
- },
- {
-  "text": "Between",
-  "start": 12.49,
-  "end": 13.54
+  "text": "between",
+  "start": 10.89,
+  "end": 11.31
  },
  {
   "text": "me",
-  "start": 13.673,
-  "end": 13.94
+  "start": 11.417,
+  "end": 11.63
  },
  {
   "text": "and",
-  "start": 14.0,
-  "end": 14.18
- },
- {
-  "text": "the",
-  "start": 14.22,
-  "end": 14.34
- },
- {
-  "text": "glass.",
-  "start": 14.447,
-  "end": 15.14
- },
- {
-  "text": "It's",
-  "start": 15.593,
-  "end": 16.52
- },
- {
-  "text": "over",
-  "start": 16.584,
-  "end": 16.84
- },
- {
-  "text": "my",
-  "start": 16.92,
-  "end": 17.08
- },
- {
-  "text": "head",
-  "start": 17.128,
-  "end": 17.32
- },
- {
-  "text": "now.",
-  "start": 17.4,
-  "end": 17.8
- },
- {
-  "text": "There's",
-  "start": 18.04,
-  "end": 19.29
- },
- {
-  "text": "one",
-  "start": 19.39,
-  "end": 19.69
- },
- {
-  "text": "gap",
-  "start": 19.81,
-  "end": 20.17
- },
- {
-  "text": "left.",
-  "start": 20.298,
-  "end": 20.89
- },
- {
-  "text": "...I",
-  "start": 22.79,
-  "end": 23.75
- },
- {
-  "text": "built",
-  "start": 23.817,
-  "end": 24.15
- },
- {
-  "text": "the",
-  "start": 24.17,
-  "end": 24.23
- },
- {
-  "text": "rest",
-  "start": 24.342,
-  "end": 24.79
- },
- {
-  "text": "in",
-  "start": 24.843,
-  "end": 24.95
- },
- {
-  "text": "my",
-  "start": 25.03,
-  "end": 25.19
- },
- {
-  "text": "sleep.",
-  "start": 25.283,
-  "end": 25.83
- },
- {
-  "text": "I'm",
-  "start": 26.43,
-  "end": 27.19
- },
- {
-  "text": "doing",
-  "start": 27.243,
-  "end": 27.51
- },
- {
-  "text": "it",
-  "start": 27.537,
-  "end": 27.59
- },
- {
-  "text": "awake",
-  "start": 27.657,
-  "end": 27.99
- },
- {
-  "text": "now.",
-  "start": 28.11,
-  "end": 28.55
- },
- {
-  "text": "It's",
-  "start": 28.897,
-  "end": 29.67
- },
- {
-  "text": "easier.",
-  "start": 29.75,
-  "end": 30.31
- },
- {
-  "text": "...None",
-  "start": 31.97,
-  "end": 32.98
- },
- {
-  "text": "of",
-  "start": 33.033,
-  "end": 33.14
- },
- {
-  "text": "them",
-  "start": 33.188,
-  "end": 33.38
- },
- {
-  "text": "felt",
-  "start": 33.46,
-  "end": 33.78
- },
- {
-  "text": "like",
-  "start": 33.828,
-  "end": 34.02
- },
- {
-  "text": "a",
-  "start": 34.06,
-  "end": 34.1
- },
- {
-  "text": "wall.",
-  "start": 34.228,
-  "end": 34.82
- },
- {
-  "text": "Each",
-  "start": 35.124,
-  "end": 36.34
- },
- {
-  "text": "one",
-  "start": 36.44,
-  "end": 36.74
- },
- {
-  "text": "was",
-  "start": 36.8,
-  "end": 36.98
- },
- {
-  "text": "just",
-  "start": 37.044,
-  "end": 37.3
- },
- {
-  "text": "the",
-  "start": 37.32,
-  "end": 37.38
- },
- {
-  "text": "next",
-  "start": 37.46,
-  "end": 37.78
- },
- {
-  "text": "one.",
-  "start": 37.86,
-  "end": 38.26
- },
- {
-  "text": "A",
-  "start": 38.9,
-  "end": 39.54
- },
- {
-  "text": "normal",
-  "start": 39.597,
-  "end": 39.94
- },
- {
-  "text": "brick,",
-  "start": 40.033,
-  "end": 40.98
- },
- {
-  "text": "on",
-  "start": 41.033,
-  "end": 41.14
- },
- {
-  "text": "a",
-  "start": 41.18,
-  "end": 41.22
- },
- {
-  "text": "normal",
-  "start": 41.289,
-  "end": 41.7
- },
- {
-  "text": "day.",
-  "start": 41.82,
-  "end": 42.26
- },
- {
-  "text": "...Most",
-  "start": 43.9,
-  "end": 45.0
- },
- {
-  "text": "walls",
-  "start": 45.107,
-  "end": 45.64
- },
- {
-  "text": "aren't",
-  "start": 45.688,
-  "end": 46.04
- },
- {
-  "text": "built",
-  "start": 46.093,
-  "end": 46.36
- },
- {
-  "text": "by",
-  "start": 46.44,
-  "end": 46.6
- },
- {
-  "text": "anybody.",
-  "start": 46.67,
-  "end": 47.4
- },
- {
-  "text": "Just",
-  "start": 47.64,
-  "end": 48.6
- },
- {
-  "text": "a",
-  "start": 48.64,
-  "end": 48.68
- },
- {
-  "text": "lot",
-  "start": 48.74,
-  "end": 48.92
- },
- {
-  "text": "of",
-  "start": 48.973,
-  "end": 49.08
- },
- {
-  "text": "normal",
-  "start": 49.149,
-  "end": 49.56
- },
- {
-  "text": "days,",
-  "start": 49.72,
-  "end": 51.0
- },
- {
-  "text": "one",
-  "start": 51.1,
-  "end": 51.4
- },
- {
-  "text": "on",
-  "start": 51.48,
-  "end": 51.64
- },
- {
-  "text": "top",
-  "start": 51.7,
-  "end": 51.88
- },
- {
-  "text": "of",
-  "start": 51.933,
-  "end": 52.04
- },
- {
-  "text": "the",
-  "start": 52.08,
-  "end": 52.2
- },
- {
-  "text": "other.",
-  "start": 52.253,
-  "end": 52.68
- },
- {
-  "text": "...I",
-  "start": 54.62,
-  "end": 55.57
- },
- {
-  "text": "can",
-  "start": 55.63,
-  "end": 55.81
- },
- {
-  "text": "still",
-  "start": 55.863,
-  "end": 56.13
- },
- {
-  "text": "see",
-  "start": 56.21,
-  "end": 56.45
+  "start": 11.67,
+  "end": 11.79
  },
  {
   "text": "you.",
-  "start": 56.55,
-  "end": 56.93
+  "start": 11.89,
+  "end": 12.35
+ },
+ {
+  "text": "It's",
+  "start": 12.643,
+  "end": 13.39
+ },
+ {
+  "text": "over",
+  "start": 13.438,
+  "end": 13.63
+ },
+ {
+  "text": "my",
+  "start": 13.737,
+  "end": 13.95
+ },
+ {
+  "text": "head",
+  "start": 13.998,
+  "end": 14.19
+ },
+ {
+  "text": "now.",
+  "start": 14.29,
+  "end": 14.75
+ },
+ {
+  "text": "There's",
+  "start": 15.737,
+  "end": 16.83
+ },
+ {
+  "text": "one",
+  "start": 16.95,
+  "end": 17.31
+ },
+ {
+  "text": "gap",
+  "start": 17.47,
+  "end": 17.95
+ },
+ {
+  "text": "left.",
+  "start": 18.094,
+  "end": 18.75
+ },
+ {
+  "text": "...I",
+  "start": 19.89,
+  "end": 20.9
+ },
+ {
+  "text": "used",
+  "start": 20.98,
+  "end": 21.3
+ },
+ {
+  "text": "to",
+  "start": 21.327,
+  "end": 21.38
+ },
+ {
+  "text": "only",
+  "start": 21.46,
+  "end": 21.78
+ },
+ {
+  "text": "build",
+  "start": 21.833,
+  "end": 22.1
+ },
+ {
+  "text": "it",
+  "start": 22.153,
+  "end": 22.26
+ },
+ {
+  "text": "in",
+  "start": 22.313,
+  "end": 22.42
+ },
+ {
+  "text": "my",
+  "start": 22.5,
+  "end": 22.66
+ },
+ {
+  "text": "sleep.",
+  "start": 22.753,
+  "end": 23.3
+ },
+ {
+  "text": "Now",
+  "start": 23.66,
+  "end": 24.74
+ },
+ {
+  "text": "I",
+  "start": 24.78,
+  "end": 24.82
+ },
+ {
+  "text": "do",
+  "start": 24.9,
+  "end": 25.06
+ },
+ {
+  "text": "it",
+  "start": 25.087,
+  "end": 25.14
+ },
+ {
+  "text": "awake.",
+  "start": 25.247,
+  "end": 25.86
+ },
+ {
+  "text": "My",
+  "start": 26.313,
+  "end": 27.22
+ },
+ {
+  "text": "hands",
+  "start": 27.3,
+  "end": 27.7
+ },
+ {
+  "text": "just",
+  "start": 27.764,
+  "end": 28.02
+ },
+ {
+  "text": "keep",
+  "start": 28.084,
+  "end": 28.34
+ },
+ {
+  "text": "going.",
+  "start": 28.42,
+  "end": 28.98
+ },
+ {
+  "text": "...Mine's",
+  "start": 30.58,
+  "end": 31.88
+ },
+ {
+  "text": "bricks.",
+  "start": 31.994,
+  "end": 32.76
+ },
+ {
+  "text": "Yours",
+  "start": 33.813,
+  "end": 35.08
+ },
+ {
+  "text": "is",
+  "start": 35.133,
+  "end": 35.24
+ },
+ {
+  "text": "the",
+  "start": 35.3,
+  "end": 35.48
+ },
+ {
+  "text": "phone",
+  "start": 35.547,
+  "end": 35.88
+ },
+ {
+  "text": "in",
+  "start": 35.933,
+  "end": 36.04
+ },
+ {
+  "text": "your",
+  "start": 36.072,
+  "end": 36.2
+ },
+ {
+  "text": "hand.",
+  "start": 36.312,
+  "end": 36.92
+ },
+ {
+  "text": "...You",
+  "start": 38.24,
+  "end": 39.15
+ },
+ {
+  "text": "picked",
+  "start": 39.207,
+  "end": 39.55
+ },
+ {
+  "text": "it",
+  "start": 39.577,
+  "end": 39.63
+ },
+ {
+  "text": "up",
+  "start": 39.71,
+  "end": 39.87
+ },
+ {
+  "text": "before",
+  "start": 39.939,
+  "end": 40.35
+ },
+ {
+  "text": "you",
+  "start": 40.39,
+  "end": 40.51
+ },
+ {
+  "text": "were",
+  "start": 40.542,
+  "end": 40.67
+ },
+ {
+  "text": "properly",
+  "start": 40.732,
+  "end": 41.23
+ },
+ {
+  "text": "awake",
+  "start": 41.297,
+  "end": 41.63
+ },
+ {
+  "text": "today.",
+  "start": 41.71,
+  "end": 42.35
+ },
+ {
+  "text": "At",
+  "start": 42.697,
+  "end": 43.39
+ },
+ {
+  "text": "dinner.",
+  "start": 43.47,
+  "end": 44.11
+ },
+ {
+  "text": "Just",
+  "start": 44.934,
+  "end": 45.83
+ },
+ {
+  "text": "now.",
+  "start": 45.97,
+  "end": 46.47
+ },
+ {
+  "text": "...Somebody",
+  "start": 47.69,
+  "end": 49.02
+ },
+ {
+  "text": "who",
+  "start": 49.08,
+  "end": 49.26
+ },
+ {
+  "text": "loves",
+  "start": 49.313,
+  "end": 49.58
+ },
+ {
+  "text": "you",
+  "start": 49.64,
+  "end": 49.82
+ },
+ {
+  "text": "probably",
+  "start": 49.891,
+  "end": 50.46
+ },
+ {
+  "text": "spent",
+  "start": 50.527,
+  "end": 50.86
+ },
+ {
+  "text": "part",
+  "start": 50.924,
+  "end": 51.18
+ },
+ {
+  "text": "of",
+  "start": 51.207,
+  "end": 51.26
+ },
+ {
+  "text": "today",
+  "start": 51.34,
+  "end": 51.74
+ },
+ {
+  "text": "looking",
+  "start": 51.79,
+  "end": 52.14
+ },
+ {
+  "text": "at",
+  "start": 52.167,
+  "end": 52.22
+ },
+ {
+  "text": "the",
+  "start": 52.26,
+  "end": 52.38
+ },
+ {
+  "text": "back",
+  "start": 52.444,
+  "end": 52.7
+ },
+ {
+  "text": "of",
+  "start": 52.753,
+  "end": 52.86
+ },
+ {
+  "text": "it.",
+  "start": 52.913,
+  "end": 53.18
+ },
+ {
+  "text": "...I",
+  "start": 54.76,
+  "end": 55.7
+ },
+ {
+  "text": "can",
+  "start": 55.73,
+  "end": 55.82
+ },
+ {
+  "text": "still",
+  "start": 55.887,
+  "end": 56.22
+ },
+ {
+  "text": "see",
+  "start": 56.32,
+  "end": 56.62
+ },
+ {
+  "text": "you.",
+  "start": 56.7,
+  "end": 57.02
  },
  {
   "text": "...Just.",
-  "start": 57.31,
-  "end": 59.595
+  "start": 57.34,
+  "end": 59.02
  },
  {
   "text": "...There.",
-  "start": 59.595,
-  "end": 61.35
+  "start": 59.3,
+  "end": 60.78
  }
 ]

@@ -1,4 +1,5 @@
-"""Day 66 — "sealing" (posts as `IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII I sealing`).
+"""Day 66 (script redone with the owner, 2026-12-14: his wall is the viewer's phone)
+Day 66 — "sealing" (posts as `IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII IIIII I sealing`).
 DREAD DAY (Chapter 3's first). Bricks arc 3/5, he loses hope (theme: the life you live without deciding; prop: the wall
 he builds in his sleep between him and the glass, now over his head except one brick-sized slot at his eyes).
 Lead feeling: FEAR.
@@ -22,9 +23,9 @@ N.setup()
 T, TE = N.T, N.TE
 F = N.FLOOR_Y
 
-t_look, t_wall, t_over, t_theres, t_built, t_doing, t_easier = (T("look"), T("wall"), T("over"), T("there's"),
-                                                                T("built"), T("doing"), TE("easier"))
-t_none, t_each, t_normal, t_most, t_just, t_one_top = T("none"), T("each"), T("normal"), T("most"), T("just", 2), T("top")
+t_look, t_wall, t_over, t_theres, t_built, t_doing, t_easier = (T("look"), T("wall's"), T("over"), T("there's"),
+                                                                T("build"), T("awake"), TE("going"))
+t_none, t_each, t_most, t_dinner = T("mine's"), T("awake"), T("somebody"), T("dinner")
 t_can, t_see, t_just3, t_there3 = T("can", 2), T("see"), T("just", 3), T("there", 2)
 
 SLOT_ROW = 15                                       # spans y 774..818
@@ -43,7 +44,7 @@ GAP = [(r, c) for r in (14, 15, 16) for c in range(B.ncols())
 LAST = min([g for g in GAP if g[0] == SLOT_ROW], key=lambda g: abs(B.brick_rect(*g)[0] + B.BW / 2 - HX))
 rest = sorted([g for g in GAP if g != LAST], key=lambda g: (g[0], -abs(B.brick_rect(*g)[0] + B.BW / 2 - HX)))
 PLACE_T = {}
-p0, p1 = t_each - 0.3, SLIDE0 - 2.5
+p0, p1 = t_each + 0.3, SLIDE0 - 2.5                 # awake now, his hands keep going
 for k, g in enumerate(rest):                        # he fills it in from the bottom, edges first
     PLACE_T[g] = p0 + (p1 - p0) * k / max(1, len(rest) - 1)
 PLACE_T[LAST] = SLIDE0
@@ -60,13 +61,6 @@ def over(cr, t, pose, env):
             cr.save(); cr.rectangle(x, y, w, h); cr.clip()
             B.draw_brick(cr, x, y + h * (1 - u) * 1.05, w, h, sid=g[0] * 1000 + g[1])
             cr.restore()
-    # the last brick, held up over the wall top earlier ("I'm doing it awake now")
-    lift = smooth((t - (t_doing - 0.6)) / 0.9) * (1 - smooth((t - (t_none - 0.6)) / 0.9))
-    if lift > 0.01:
-        (ax, ay), (bx, by) = pose["lhand"], pose["rhand"]
-        cx, cy = (ax + bx) / 2 + OX, (ay + by) / 2
-        if cy < F - ROWS * B.BH:
-            B.draw_brick(cr, cx - sw / 2, cy - sh - 4, sw, sh, sid=4242)
 
 # poses (before the OX offset)
 FACE = P(STAND, head=(452, 790), neck=(452, 955), look=(0.0, 0.0), swing=0.0, tilt=0.0)
@@ -82,7 +76,6 @@ pose_track = Track([
     (t_look - 0.8, FACE, 0.9),              # his eyes in the slot
     (t_wall, SIDE, 1.2),
     (t_theres, FLAT, 1.2),
-    (t_doing - 0.8, LIFT, 1.0),             # "I'm doing it awake now." the last brick over the top
     (t_none - 0.6, FLAT, 1.2),
     (t_most - 0.4, CLOSE, 1.6),
     (t_can - 0.5, P(CLOSE, shut=0.0, eyescale=1.12), 1.2),   # "I can still see you."
@@ -95,8 +88,7 @@ cam_track = Track([
     (0, (OX + 500, 720, 1.5), 0),
     (t_look - 0.4, (OX + 452, EYE_Y - 20, 1.6), 2.0),     # the gap, his face
     (t_wall - 0.2, (560, 860, 1.0), 3.2),                 # out wide: the wall nearly to the ceiling
-    (t_doing - 1.0, (OX + 470, 640, 1.6), 2.4),           # the last brick, held up
-    (t_none - 0.4, (OX + 452, EYE_Y - 10, 1.45), 3.0),   # him filling in the gap
+    (t_doing - 0.3, (OX + 452, EYE_Y - 10, 1.5), 2.4),   # in: him filling in the gap, awake
     (t_most - 0.6, (OX + 452, EYE_Y, 1.75), 9.0),         # a slow push for the line
     (t_can - 0.4, (OX + 452, EYE_Y, 2.05), 4.0),
     (t_there3 + 0.8, (OX + 452, EYE_Y + 20, 1.8), 3.0),   # hold on the closed wall

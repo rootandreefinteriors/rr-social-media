@@ -6,402 +6,332 @@
  },
  {
   "text": "...Is",
-  "start": 0.9,
-  "end": 1.74
+  "start": 0.7,
+  "end": 1.52
  },
  {
   "text": "anyone",
-  "start": 1.786,
-  "end": 2.06
+  "start": 1.566,
+  "end": 1.84
  },
  {
   "text": "out",
-  "start": 2.12,
-  "end": 2.3
+  "start": 1.9,
+  "end": 2.08
  },
  {
   "text": "there?",
-  "start": 2.353,
-  "end": 2.7
+  "start": 2.12,
+  "end": 2.4
  },
  {
   "text": "...Oh.",
-  "start": 5.475,
-  "end": 5.89
+  "start": 6.268,
+  "end": 6.46
  },
  {
   "text": "...There",
-  "start": 6.21,
-  "end": 7.09
+  "start": 6.74,
+  "end": 7.74
  },
  {
   "text": "you",
-  "start": 7.15,
-  "end": 7.33
+  "start": 7.8,
+  "end": 7.98
  },
  {
   "text": "are.",
-  "start": 7.39,
-  "end": 7.73
+  "start": 8.04,
+  "end": 8.3
  },
  {
-  "text": "...Count",
-  "start": 8.75,
-  "end": 9.64
+  "text": "...I've",
+  "start": 10.04,
+  "end": 11.3
  },
  {
-  "text": "them",
-  "start": 9.688,
-  "end": 9.88
- },
- {
-  "text": "with",
-  "start": 9.928,
-  "end": 10.12
- },
- {
-  "text": "me.",
-  "start": 10.2,
-  "end": 10.52
- },
- {
-  "text": "...One.",
-  "start": 10.92,
-  "end": 12.16
- },
- {
-  "text": "...Two.",
-  "start": 12.58,
-  "end": 14.4
- },
- {
-  "text": "I",
-  "start": 14.4,
-  "end": 15.04
- },
- {
-  "text": "built",
-  "start": 15.093,
-  "end": 15.36
- },
- {
-  "text": "this",
-  "start": 15.408,
-  "end": 15.6
- },
- {
-  "text": "wall",
-  "start": 15.68,
-  "end": 16.0
+  "text": "been",
+  "start": 11.332,
+  "end": 11.46
  },
  {
   "text": "in",
-  "start": 16.053,
-  "end": 16.16
+  "start": 11.513,
+  "end": 11.62
  },
  {
-  "text": "my",
-  "start": 16.24,
-  "end": 16.4
- },
- {
-  "text": "sleep.",
-  "start": 16.48,
-  "end": 17.04
- },
- {
-  "text": "A",
-  "start": 18.24,
-  "end": 18.78
- },
- {
-  "text": "brick",
-  "start": 18.873,
-  "end": 19.34
+  "text": "here",
+  "start": 11.668,
+  "end": 11.86
  },
  {
   "text": "a",
-  "start": 19.46,
-  "end": 19.58
+  "start": 11.94,
+  "end": 12.02
  },
  {
-  "text": "night.",
-  "start": 19.66,
-  "end": 20.14
- },
- {
-  "text": "I",
-  "start": 20.79,
-  "end": 21.33
- },
- {
-  "text": "never",
-  "start": 21.383,
-  "end": 21.65
- },
- {
-  "text": "once",
-  "start": 21.746,
-  "end": 22.13
- },
- {
-  "text": "saw",
-  "start": 22.23,
-  "end": 22.53
- },
- {
-  "text": "it",
-  "start": 22.583,
-  "end": 22.69
- },
- {
-  "text": "going",
-  "start": 22.757,
-  "end": 23.09
- },
- {
-  "text": "up.",
-  "start": 23.197,
-  "end": 23.57
- },
- {
-  "text": "...Three.",
-  "start": 24.77,
-  "end": 26.04
- },
- {
-  "text": "...One",
-  "start": 26.46,
-  "end": 27.25
- },
- {
-  "text": "brick",
-  "start": 27.317,
-  "end": 27.65
- },
- {
-  "text": "out,",
-  "start": 27.77,
-  "end": 28.29
- },
- {
-  "text": "and",
-  "start": 28.49,
-  "end": 29.09
- },
- {
-  "text": "I",
-  "start": 29.17,
-  "end": 29.25
- },
- {
-  "text": "could",
-  "start": 29.277,
-  "end": 29.41
- },
- {
-  "text": "see",
-  "start": 29.49,
-  "end": 29.73
- },
- {
-  "text": "you.",
-  "start": 29.79,
-  "end": 30.13
- },
- {
-  "text": "There's",
-  "start": 32.477,
-  "end": 32.59
- },
- {
-  "text": "probably",
-  "start": 32.643,
-  "end": 33.07
- },
- {
-  "text": "someone",
-  "start": 33.14,
-  "end": 33.63
- },
- {
-  "text": "you've",
-  "start": 33.67,
-  "end": 33.87
- },
- {
-  "text": "got",
-  "start": 33.91,
-  "end": 34.03
- },
- {
-  "text": "a",
-  "start": 34.07,
-  "end": 34.11
- },
- {
-  "text": "wall",
-  "start": 34.174,
-  "end": 34.43
- },
- {
-  "text": "like",
-  "start": 34.494,
-  "end": 34.75
- },
- {
-  "text": "this",
-  "start": 34.798,
-  "end": 34.99
- },
- {
-  "text": "with.",
-  "start": 35.07,
-  "end": 35.55
- },
- {
-  "text": "Nobody",
-  "start": 36.613,
-  "end": 37.75
- },
- {
-  "text": "built",
-  "start": 37.79,
-  "end": 37.99
- },
- {
-  "text": "it",
-  "start": 38.043,
-  "end": 38.15
- },
- {
-  "text": "on",
-  "start": 38.203,
-  "end": 38.31
- },
- {
-  "text": "purpose.",
-  "start": 38.39,
-  "end": 39.03
- },
- {
-  "text": "You",
-  "start": 39.37,
-  "end": 40.27
- },
- {
-  "text": "just",
-  "start": 40.318,
-  "end": 40.51
- },
- {
-  "text": "stopped",
-  "start": 40.56,
-  "end": 40.91
- },
- {
-  "text": "calling,",
-  "start": 40.99,
-  "end": 41.63
- },
- {
-  "text": "one",
-  "start": 41.93,
-  "end": 42.83
- },
- {
-  "text": "normal",
-  "start": 42.91,
-  "end": 43.39
- },
- {
-  "text": "week",
-  "start": 43.47,
-  "end": 43.79
- },
- {
-  "text": "at",
-  "start": 43.817,
-  "end": 43.87
- },
- {
-  "text": "a",
-  "start": 43.91,
-  "end": 43.95
+  "text": "long",
+  "start": 12.116,
+  "end": 12.5
  },
  {
   "text": "time.",
-  "start": 44.046,
-  "end": 44.59
+  "start": 12.58,
+  "end": 12.98
+ },
+ {
+  "text": "Count",
+  "start": 14.447,
+  "end": 15.78
+ },
+ {
+  "text": "them",
+  "start": 15.812,
+  "end": 15.94
+ },
+ {
+  "text": "with",
+  "start": 15.972,
+  "end": 16.1
+ },
+ {
+  "text": "me.",
+  "start": 16.18,
+  "end": 16.42
+ },
+ {
+  "text": "...One.",
+  "start": 17.66,
+  "end": 19.11
+ },
+ {
+  "text": "...Two.",
+  "start": 19.53,
+  "end": 21.14
+ },
+ {
+  "text": "...Three.",
+  "start": 21.58,
+  "end": 23.86
+ },
+ {
+  "text": "Taking",
+  "start": 24.864,
+  "end": 24.95
+ },
+ {
+  "text": "it",
+  "start": 24.977,
+  "end": 25.03
+ },
+ {
+  "text": "down",
+  "start": 25.126,
+  "end": 25.51
+ },
+ {
+  "text": "is",
+  "start": 25.59,
+  "end": 25.75
+ },
+ {
+  "text": "slower",
+  "start": 25.819,
+  "end": 26.23
+ },
+ {
+  "text": "than",
+  "start": 26.278,
+  "end": 26.47
+ },
+ {
+  "text": "putting",
+  "start": 26.51,
+  "end": 26.79
+ },
+ {
+  "text": "it",
+  "start": 26.817,
+  "end": 26.87
+ },
+ {
+  "text": "up.",
+  "start": 26.977,
+  "end": 27.27
+ },
+ {
+  "text": "One",
+  "start": 28.65,
+  "end": 29.79
+ },
+ {
+  "text": "at",
+  "start": 29.87,
+  "end": 30.03
+ },
+ {
+  "text": "a",
+  "start": 30.07,
+  "end": 30.11
+ },
+ {
+  "text": "time,",
+  "start": 30.222,
+  "end": 30.67
+ },
+ {
+  "text": "and",
+  "start": 30.93,
+  "end": 31.71
+ },
+ {
+  "text": "you",
+  "start": 31.75,
+  "end": 31.87
+ },
+ {
+  "text": "have",
+  "start": 31.902,
+  "end": 32.03
+ },
+ {
+  "text": "to",
+  "start": 32.11,
+  "end": 32.27
+ },
+ {
+  "text": "mean",
+  "start": 32.35,
+  "end": 32.67
+ },
+ {
+  "text": "every",
+  "start": 32.777,
+  "end": 33.31
+ },
+ {
+  "text": "one.",
+  "start": 33.43,
+  "end": 33.95
  },
  {
   "text": "...Four.",
-  "start": 45.99,
-  "end": 47.19
+  "start": 35.79,
+  "end": 37.32
  },
  {
   "text": "...Five.",
-  "start": 47.65,
-  "end": 48.99
- },
- {
-  "text": "...The",
-  "start": 49.43,
-  "end": 50.18
- },
- {
-  "text": "top's",
-  "start": 50.26,
-  "end": 50.58
- },
- {
-  "text": "stuck.",
-  "start": 50.66,
-  "end": 51.22
+  "start": 37.78,
+  "end": 40.16
  },
  {
   "text": "...Come",
-  "start": 52.76,
-  "end": 53.67
+  "start": 40.17,
+  "end": 41.01
  },
  {
   "text": "on.",
-  "start": 53.803,
-  "end": 54.23
+  "start": 41.143,
+  "end": 41.49
  },
  {
-  "text": "Who's",
-  "start": 58.946,
-  "end": 59.05
+  "text": "You",
+  "start": 48.515,
+  "end": 48.575
  },
  {
-  "text": "on",
-  "start": 59.103,
-  "end": 59.21
+  "text": "won't",
+  "start": 48.615,
+  "end": 48.815
  },
  {
-  "text": "the",
-  "start": 59.25,
-  "end": 59.37
+  "text": "take",
+  "start": 48.879,
+  "end": 49.135
  },
  {
-  "text": "other",
-  "start": 59.41,
-  "end": 59.61
+  "text": "yours",
+  "start": 49.202,
+  "end": 49.535
  },
  {
-  "text": "side",
-  "start": 59.674,
-  "end": 59.93
+  "text": "down",
+  "start": 49.599,
+  "end": 49.855
  },
  {
-  "text": "of",
-  "start": 59.957,
-  "end": 60.01
+  "text": "in",
+  "start": 49.908,
+  "end": 50.015
  },
  {
-  "text": "yours?",
-  "start": 60.103,
-  "end": 60.73
+  "text": "one",
+  "start": 50.055,
+  "end": 50.175
+ },
+ {
+  "text": "go",
+  "start": 50.282,
+  "end": 50.495
+ },
+ {
+  "text": "either.",
+  "start": 50.552,
+  "end": 51.135
+ },
+ {
+  "text": "Put",
+  "start": 52.495,
+  "end": 53.565
+ },
+ {
+  "text": "your",
+  "start": 53.613,
+  "end": 53.805
+ },
+ {
+  "text": "phone",
+  "start": 53.858,
+  "end": 54.125
+ },
+ {
+  "text": "down",
+  "start": 54.189,
+  "end": 54.445
+ },
+ {
+  "text": "for",
+  "start": 54.505,
+  "end": 54.685
+ },
+ {
+  "text": "tonight.",
+  "start": 54.755,
+  "end": 55.325
+ },
+ {
+  "text": "...I'll",
+  "start": 57.905,
+  "end": 59.037
+ },
+ {
+  "text": "still",
+  "start": 59.089,
+  "end": 59.356
+ },
+ {
+  "text": "be",
+  "start": 59.409,
+  "end": 59.516
+ },
+ {
+  "text": "here",
+  "start": 59.548,
+  "end": 59.676
+ },
+ {
+  "text": "tomorrow.",
+  "start": 59.747,
+  "end": 60.396
  }
 ]
