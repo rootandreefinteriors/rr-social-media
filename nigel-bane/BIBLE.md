@@ -754,68 +754,25 @@ through."). Every grain is a day; he says so in each episode, so it reads cold.
   **R:** someone else · **Ending:** caught ("...You just thought of someone. ...Didn't you.")
   **Feel for Nigel:** he lets go of something he loved, gently, and is all right.
 
-### Ch 3 second arc: the bricks (D64–68, 5 episodes) — theme: *the life you live without deciding* (written by the 2026-12-11 run; the owner can veto any episode before it airs)
-From the chapter's dread seed ("They bricked it up. Or I did. In my sleep."), moved from the window to the front of
-the room: the window is far above his reach (the engine's room), and a wall between Nigel and the glass puts the
-viewer at stake as well as him. Each night, in his sleep, he lays bricks in a wall right across the room, between him
-and the glass: two rows (D64), to his chest (D65), to his eyes with one slot left (D66), complete with the slot open
-again (D67), down (D68). The height of the wall is the visible measure; what he stands to lose is us. Levers: Nigel in
-danger (cut off), the viewer reaching him (D65, D67, D68), he loses hope (D66, the chapter's first dread day) and gets
-it back (D67). With the sand arc's tenderness the two arcs cover all four. Lead feelings: FEAR, LOVE, FEAR, LOVE,
-LOVE. Theme family: habit / autopilot (new; the sand was time). Props: the wall (pale bricks, ink outlines) and a
-stack of loose bricks on his side; grey dust on his fingers. Each episode names it plainly ("a wall, between me and
-the glass. I think I built it. In my sleep."), so it reads cold. The bricks leave on camera on D68: he pushes them
-out and they fall away toward us. The opener stays: he knocks over the wall, then through the slot. The review of
-2026-12-11 asks for something visibly at risk every day, the lost-hope day included: here it is always the gap
-between him and us.
-- **64 · `setting` Who did it (BRICKS 1/5, arrival) · FEAR** — *Most of what you did today, you probably didn't
-  decide. Your hands did it. You just came along.* Morning. Two rows of bricks run right across the room in front of
-  him, the mortar still wet; a stack of loose bricks behind him. He is crouched, pulling at a top brick with both hands;
-  grey dust on his fingers. **Bridge:** he built a wall in his sleep and doesn't remember deciding to → you got home
-  today and can't remember a single turn.
-  **C:** "Look down. Tell me you see it too." · **T (fear, Nigel at stake):** will the brick come out before the mortar
-  sets? It moves a hair, then it's set.
-  **R:** one scene (the way home you can't remember) · **Ending:** admission ("...I don't remember deciding. ...I just
-  remember being tired.")
-  **Feel for Nigel:** fear for him being walled off; the creepiness of his hands doing it in his sleep.
-- **65 · `reaching` Watch my hands (BRICKS 2/5) · LOVE, fear underneath** — *Before you're properly awake, your hand is
-  already reaching for something. You've probably practised that more than anything.* Night. The wall is up to his
-  chest. He rests his arms on top of it, chin on his arms, eyes heavy. **Bridge:** his hands build while he sleeps, so
-  whatever they reach for asleep is what they've practised → the first thing your hand goes for in the morning. He
-  sleeps; one hand lifts toward the loose bricks... stops, turns, and goes flat on the glass, toward us. He wakes.
-  **C:** "Keep an eye on my hands while I sleep. Tell me if they move." · **T (love and fear):** will his sleeping hand
-  go to the bricks? It goes to the glass.
-  **R:** the swap (you watch for him, because he can't) · **Ending:** caught ("...It went to you. ...You saw.")
-  **Feel for Nigel:** he trusts you with him asleep; the hand that walls him in reaches for you instead.
-- **66 · `sealing` DREAD: The last one (BRICKS 3/5, he loses hope) · FEAR** — *Most walls aren't built by anybody. Just
-  a lot of normal days, one on top of the other.* Flat grey light. The wall is above his head except one brick-sized
-  slot at his eyes; we see his eyes through it and his hair over the top. His knock comes through the slot. He holds
-  the last brick, calm and flat: "I'm doing it awake now. It's easier." **Bridge:** none of the bricks felt like a
-  wall; each was just the next one → the normal days, one on another. "I can still see you. Just." He slides the last
-  brick into the slot; his eyes are gone.
-  **C:** "Look at me. ...While you still can." · **T (fear, Nigel at stake):** will he put the last one in? He does.
-  **R:** the turn (he only talks about the bricks; the last line turns it on you) · **Ending:** action (the scrape of
-  the last brick; "...There.")
-  **Feel for Nigel:** the viewer wants to stop him. The calm is the frightening part; the slot is the measure.
-- **67 · `glimmering` Through here (BRICKS 4/5, hope comes back) · LOVE** — *On your worst days, it probably wasn't you
-  that got you up. It was something you'd done a thousand mornings before.* The wall is complete, but the last brick
-  lies on the floor on our side: pushed out in the night. His knock comes through the slot, then his eye. "I did that.
-  In my sleep." **Bridge:** the same hands that walled him in, on their own, opened it again → the habit that gets you
-  up on the days you can't decide anything. "...You're still there."
-  **C:** "Come closer. Look through here with me." · **T (love):** is anyone still on the other side? You are.
-  **R:** the question ("What gets you up, on the bad ones?", real silence, never answered) · **Ending:** flat fact
-  ("...Same hands.")
-  **Feel for Nigel:** his relief at finding you there; hope back, small.
-- **68 · `crumbling` Out (BRICKS 5/5, the bricks leave) · LOVE** — *Whatever you do every day is going up too. You just
-  don't get to see it till it's up.* Day. He pushes the bricks out round the slot one at a time; each tips toward us
-  and drops out of sight with a thud, and we count with him. The top rows stick; he leans his whole weight; the rest
-  comes down together. He's there, whole. **Bridge:** one brick a night made a wall he never saw going up → whatever you
-  do every day is going up too.
-  **C:** "Count them with me. Out loud." · **T (love, Nigel at stake: will he get through to us?):** the bricks left are
-  the measure; the top sticks. It goes.
-  **R:** the test (you count; he waits for your count) · **Ending:** question ("...What are you building? ...One a
-  day.")
-  **Feel for Nigel:** he gets back to us, with us counting.
+### Ch 3 second arc: the bricks (D64–67, 4 episodes) — the phone as a wall (made; D65 script by the owner, D66–67 approved by the owner, 2026-12-14)
+The metaphor woven through the arc: each night, without deciding to, Nigel lays bricks in a wall across the room
+between himself and the glass (between him and you). The brick is the phone you reach for without thinking. Each
+episode stands alone and ties back to it:
+- **64 · `setting`** — he finds two rows he built in his sleep and can't pull a brick out before the mortar sets.
+  "Most of what you did today, you probably didn't decide. Your hands did it. You just came along."
+- **65 · `reaching`** (the owner's script) — he asks you to watch his hands while he sleeps; you watch his sleeping
+  hand bring up a brick and lay it. "You have a brick you reach for unconsciously. You're holding it right now.
+  Building a wall between yourself and your reality. ...You should be sleeping."
+- **66 · `sealing`** (dread) — the wall is over his head; awake now, he fills the last gap round his face until it
+  covers his eyes. "Mine's bricks. Yours is the phone in your hand." "Somebody who loves you probably spent part of
+  today looking at the back of it."
+- **67 · `crumbling`** — from behind the sealed wall his knock pops one brick out ("Oh. There you are."); he counts
+  them out with you, one per count, and the wall comes down. "Taking it down is slower than putting it up. One at a
+  time, and you have to mean every one." "Put your phone down for tonight. ...I'll still be here tomorrow."
+Learned here (see THE FIRST RULE): the first cuts of D65–67 bolted a different line onto each day and never let the
+wall mean one thing; they were redone.
+
+**D68 onward: a new arc, not written yet.**
 
 **Ch 4 — The Other Window (D91–120) · Are there other minds?** Sonder, empathy, the people you'll never know. Prop: a far
 window across the way; a light; a figure (stays). Seeds: *everyone you passed today has a head as loud as yours* · *you're

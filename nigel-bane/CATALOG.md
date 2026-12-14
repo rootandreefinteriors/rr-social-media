@@ -843,58 +843,35 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **voice:** voiced 2026-12-11 the old way (no accent tag).
 - **script:** Hello? Is anyone out there? Look down. Tell me you see it too. ...Bricks. Two rows, right across the room. Between me and the glass. They weren't there last night. ...There's grey dust on my fingers. I think I built it. In my sleep. ...It's still wet. If I pull now, it might come out. ...It moved. ...A bit. Most of what you did today, you probably didn't decide. You got home. You probably can't remember a single turn. Your hands did it. You just came along. ...It's set. ...I don't remember deciding. ...I just remember being tired.
 
-### D65 · reaching · "Watch my hands" (bricks 2/5) · 2026-12-14 (Mon) · 64.5 s
-- **idea:** before you're properly awake, your hand is already reaching for something; you've probably practised that more than anything.
-- **you:** strong. "Before you're properly awake, your hand is already reaching for something. Whatever it is, you've probably practised that more than anything."
-- **first seconds:** leaning on the wall, arms folded on top: "Keep an eye on my hands while I sleep. Tell me if they move."
-- **prop:** the wall he builds in his sleep, up to his chest; three loose bricks on top of it.
-- **tension:** medium–strong, LOVE and FEAR: asleep, his hand lifts toward the loose bricks... and turns and lays itself flat on the glass, toward us.
-- **visual:** one continuous shot; night window; a long silent stretch (~9 s) while the sleeping hand moves; his palm on the glass.
-- **dread:** no. Lead feeling: LOVE. Feel for Nigel: he trusts you with him asleep; the hand that walls him in reaches for you.
-- **hook:** "...It went to you. ...You saw." *Caught.*
-- **four elements:** C "Keep an eye on my hands while I sleep." · R the swap · E tender, eerie · T where will his sleeping hand go?
-- **cover:** 38.3 s (leaning on the wall, eyes open, night window).
-- **voice:** voiced 2026-12-11 the old way (no accent tag).
-- **script:** Hello? Is anyone out there? Keep an eye on my hands while I sleep. Tell me if they move. ...There's a wall between me and the glass. It's up to my chest now. I'm building it. In my sleep. Before you're properly awake, your hand is already reaching for something. Whatever it is, you've probably practised that more than anything. ...I want to know what mine reach for. ...I'm going to rest my arms on it. ...My eyes are going. ...You watch. ...Did they move? ...Oh. ...It went to you. ...You saw.
+### D65 · reaching · "Watch my hands" (bricks 2; owner's script) · 2026-12-14 (Mon) · 66.5 s
+- **idea:** the phone is the brick you reach for without deciding; it walls you off from your own life, and from sleep.
+- **you:** strong. "You have a brick you reach for unconsciously. You're holding it right now. Building a wall between yourself and your reality. ...You should be sleeping."
+- **first seconds:** leaning on the wall: "Keep an eye on my hands while I sleep. Tell me if they move."
+- **prop:** the wall at his chest; asleep, his hand brings a brick up from behind it and lays it on top; at the end he holds one up to us.
+- **tension:** medium, FEAR: will his hands move while he sleeps? They do.
+- **visual:** one continuous shot; ~10 s of silence while his sleeping hand builds.
+- **hook:** "...You should be sleeping."
+- **cover:** 58.6 s (holding the brick up to us).
+- **script:** Hello? Is anyone out there? Keep an eye on my hands while I sleep. Tell me if they move. ...There's a wall between me and you. It gets higher every night, and I never remember building it. I haven't had a restful sleep in days. I'm so tired. ...My eyes are going. You watch. ...Did they move? ...Oh. There I go again. ...I didn't decide to. I was asleep. ...You have a brick you reach for unconsciously. You're holding it right now. Building a wall between yourself and your reality. ...You should be sleeping.
 
-### D66 · sealing · "The last one" (DREAD, bricks 3/5, he loses hope) · 2026-12-15 (Tue) · 63.9 s
-- **idea:** most walls aren't built by anybody; just a lot of normal days, one on top of the other.
-- **you:** medium–strong (the turn). "Most walls aren't built by anybody. Just a lot of normal days, one on top of the other."
-- **first seconds:** his knock over the top of a wall that hides him; then only his eyes in a one-brick slot: "Look at me. ...While you still can."
-- **prop:** the wall, over his head; the last brick, held up over the top, then slid into the slot.
-- **tension:** strong, FEAR (Nigel at stake): will he put the last one in? He does, calmly.
-- **visual:** one continuous shot of a wall with two galaxy eyes in a slot; flat grey window; slow push on the slot; the brick rises into it.
-- **dread:** yes (Chapter 3's first). Lead feeling: FEAR. Feel for Nigel: the viewer wants to stop him; his calm is the frightening part.
-- **hook:** "...I can still see you. ...Just. ...There." *Action.*
-- **four elements:** C "Look at me. While you still can." · R the turn · E flat, quietly frightening · T will he put the last brick in?
-- **cover:** 45.3 s (his eyes in the slot).
-- **voice:** voiced 2026-12-11 the old way (no accent tag).
-- **script:** Hello? ...Is anyone out there? Look at me. ...While you still can. ...It's a wall. Between me and the glass. It's over my head now. There's one gap left. ...I built the rest in my sleep. I'm doing it awake now. It's easier. ...None of them felt like a wall. Each one was just the next one. A normal brick, on a normal day. ...Most walls aren't built by anybody. Just a lot of normal days, one on top of the other. ...I can still see you. ...Just. ...There.
+### D66 · sealing · "The last one" (DREAD, bricks 3; owner-approved script) · 2026-12-15 (Tue) · 63.3 s
+- **idea:** the phone in your hand is your brick; somebody who loves you spent part of today looking at the back of it.
+- **you:** strong. "Mine's bricks. Yours is the phone in your hand. You picked it up before you were properly awake today. At dinner. Just now."
+- **first seconds:** his knock over the top of the wall; then his whole face through the last gap: "Look at me. While you still can."
+- **prop:** the wall over his head; he fills the gap from behind, brick by brick, awake.
+- **tension:** strong, FEAR: will he close the last gap? He does, over his eyes.
+- **visual:** one continuous shot; the gap shrinking round his face.
+- **hook:** "...I can still see you. ...Just. ...There."
+- **cover:** 10.8 s (his face in the gap).
+- **script:** Hello? ...Is anyone out there? Look at me. ...While you still can. ...This wall's between me and you. It's over my head now. There's one gap left. ...I used to only build it in my sleep. Now I do it awake. My hands just keep going. ...Mine's bricks. Yours is the phone in your hand. ...You picked it up before you were properly awake today. At dinner. Just now. ...Somebody who loves you probably spent part of today looking at the back of it. ...I can still see you. ...Just. ...There.
 
-### D67 · glimmering · "Through here" (bricks 4/5, hope comes back) · 2026-12-16 (Wed) · 62.2 s
-- **idea:** on your worst days, it probably wasn't you that got you up; it was something you'd done a thousand mornings before.
-- **you:** strong. "On your worst days, it probably wasn't you that got you up. It was something you'd done a thousand mornings before."
-- **first seconds:** his knock through the one-brick slot, then his eye at it: "Come closer. Look through here with me."
-- **prop:** the full wall between him and the glass; the slot at his eyes, open again; the pushed-out brick lying on the floor on our side.
-- **tension:** medium, LOVE: is anyone still on the other side? "...You're still there."
-- **visual:** one continuous shot; the camera goes down to the brick on our floor and back; extreme close on his eye in the slot.
-- **dread:** no. Lead feeling: LOVE. Feel for Nigel: his relief at finding you there; hope back, small.
-- **hook:** "What gets you up, on the bad ones? ...Same hands." *Question + flat fact.*
-- **four elements:** C "Come closer. Look through here with me." · R the question · E tender, hushed relief · T is anyone still there?
-- **cover:** 57.0 s (his eye in the slot, warm).
-- **voice:** voiced 2026-12-11 the old way (no accent tag).
-- **script:** Hello? Is anyone out there? Come closer. Look through here with me. ...There's a wall between us. I built it in my sleep, brick by brick. Last night I put the last one in. ...This morning it was out. On your side, on the floor. I did that. In my sleep. ...You're still there. ...On your worst days, it probably wasn't you that got you up. It was something you'd done a thousand mornings before. ...What gets you up, on the bad ones? ...Same hands.
-
-### D68 · crumbling · "Out" (bricks 5/5, the bricks leave) · 2026-12-17 (Thu) · 63.5 s
-- **idea:** whatever you do every day is going up too; you just don't get to see it till it's up.
-- **you:** strong. "Whatever you do every day is going up too. You just don't get to see it till it's up."
-- **first seconds:** knock through the slot, then pushing the first brick out: "Count them with me. Out loud. ...One."
-- **prop:** the wall (exit): five bricks pushed out round his face on the counts, then the whole wall falls toward us and is gone.
-- **tension:** medium–strong, LOVE (Nigel at stake): will he get through? The top sticks; "Come on."; it all comes down.
-- **visual:** one continuous shot; his face appears brick by brick; the wall collapses toward the camera; wide on the empty room and the sun; back in on him like the open.
-- **dread:** no. Lead feeling: LOVE. Feel for Nigel: he gets back to us, with us counting.
-- **hook:** "...There you are. What are you building? ...One a day." *Question.*
-- **four elements:** C "Count them with me. Out loud." · R the test · E warm, relieved · T will the wall come down?
-- **cover:** 51.6 s (standing free as the last bricks fall).
-- **voice:** voiced 2026-12-11 the old way (no accent tag).
-- **script:** Hello? Is anyone out there? Count them with me. Out loud. ...One. ...Two. ...There's a wall between me and the glass. I built it in my sleep. One brick a night. I never once saw it going up. ...Three. ...Four. ...Five. Whatever you do every day is going up too. You just don't get to see it till it's up. ...The top's stuck. ...Come on. ...There you are. What are you building? ...One a day.
+### D67 · crumbling · "Out" (bricks 4, the wall comes down; owner-approved script) · 2026-12-16 (Wed) · 62.9 s
+- **idea:** taking it down is slower than putting it up; one at a time, and you have to mean every one.
+- **you:** strong. "You won't take yours down in one go either. Put your phone down for tonight."
+- **first seconds:** the sealed wall; three knocks from behind it knock one brick out: "Hello? Is anyone out there? ...Oh. There you are."
+- **prop:** the wall (exit): one brick out per count, One to Five; then it all comes down toward us.
+- **tension:** medium, LOVE: will the wall come down?
+- **visual:** one continuous shot; his face coming through brick by brick; the collapse; the empty room and the sun.
+- **hook:** "...I'll still be here tomorrow."
+- **cover:** 47.0 s (standing free after the wall falls).
+- **script:** Hello? ...Is anyone out there? ...Oh. ...There you are. ...I've been in here a long time. Count them with me. ...One. ...Two. ...Three. Taking it down is slower than putting it up. One at a time, and you have to mean every one. ...Four. ...Five. ...Come on. ...You won't take yours down in one go either. Put your phone down for tonight. ...I'll still be here tomorrow.
