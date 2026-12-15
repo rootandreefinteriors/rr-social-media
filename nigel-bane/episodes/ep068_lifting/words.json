@@ -1,0 +1,322 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.484,
+  "end": 0.72
+ },
+ {
+  "text": "Is",
+  "start": 1.2,
+  "end": 2.16
+ },
+ {
+  "text": "anyone",
+  "start": 2.217,
+  "end": 2.56
+ },
+ {
+  "text": "out",
+  "start": 2.64,
+  "end": 2.88
+ },
+ {
+  "text": "there?",
+  "start": 2.933,
+  "end": 3.36
+ },
+ {
+  "text": "Help",
+  "start": 3.696,
+  "end": 4.99
+ },
+ {
+  "text": "me.",
+  "start": 5.123,
+  "end": 6.155
+ },
+ {
+  "text": "Hands",
+  "start": 6.243,
+  "end": 7.01
+ },
+ {
+  "text": "up.",
+  "start": 7.17,
+  "end": 7.57
+ },
+ {
+  "text": "Like",
+  "start": 8.642,
+  "end": 9.73
+ },
+ {
+  "text": "this.",
+  "start": 9.842,
+  "end": 11.05
+ },
+ {
+  "text": "Slowly.",
+  "start": 11.202,
+  "end": 12.21
+ },
+ {
+  "text": "...Every",
+  "start": 17.59,
+  "end": 18.76
+ },
+ {
+  "text": "morning",
+  "start": 18.82,
+  "end": 19.24
+ },
+ {
+  "text": "I",
+  "start": 19.36,
+  "end": 19.48
+ },
+ {
+  "text": "do",
+  "start": 19.533,
+  "end": 19.64
+ },
+ {
+  "text": "this.",
+  "start": 19.736,
+  "end": 20.28
+ },
+ {
+  "text": "If",
+  "start": 20.653,
+  "end": 21.4
+ },
+ {
+  "text": "I",
+  "start": 21.52,
+  "end": 21.64
+ },
+ {
+  "text": "don't,",
+  "start": 21.7,
+  "end": 22.12
+ },
+ {
+  "text": "it",
+  "start": 22.307,
+  "end": 22.68
+ },
+ {
+  "text": "doesn't",
+  "start": 22.72,
+  "end": 23.0
+ },
+ {
+  "text": "come",
+  "start": 23.048,
+  "end": 23.24
+ },
+ {
+  "text": "up.",
+  "start": 23.347,
+  "end": 23.64
+ },
+ {
+  "text": "...I've",
+  "start": 24.8,
+  "end": 25.97
+ },
+ {
+  "text": "never",
+  "start": 26.01,
+  "end": 26.21
+ },
+ {
+  "text": "missed",
+  "start": 26.267,
+  "end": 26.61
+ },
+ {
+  "text": "one.",
+  "start": 26.69,
+  "end": 27.01
+ },
+ {
+  "text": "Not",
+  "start": 27.39,
+  "end": 28.53
+ },
+ {
+  "text": "once.",
+  "start": 28.642,
+  "end": 29.17
+ },
+ {
+  "text": "...It's",
+  "start": 32.05,
+  "end": 33.18
+ },
+ {
+  "text": "heavier",
+  "start": 33.24,
+  "end": 33.66
+ },
+ {
+  "text": "in",
+  "start": 33.713,
+  "end": 33.82
+ },
+ {
+  "text": "winter.",
+  "start": 33.889,
+  "end": 34.46
+ },
+ {
+  "text": "Higher.",
+  "start": 38.667,
+  "end": 39.01
+ },
+ {
+  "text": "...Nearly.",
+  "start": 39.41,
+  "end": 40.88
+ },
+ {
+  "text": "...There.",
+  "start": 44.34,
+  "end": 45.83
+ },
+ {
+  "text": "...Now",
+  "start": 47.83,
+  "end": 48.9
+ },
+ {
+  "text": "everyone",
+  "start": 48.953,
+  "end": 49.38
+ },
+ {
+  "text": "gets",
+  "start": 49.444,
+  "end": 49.7
+ },
+ {
+  "text": "a",
+  "start": 49.8,
+  "end": 49.9
+ },
+ {
+  "text": "day.",
+  "start": 49.95,
+  "end": 50.26
+ },
+ {
+  "text": "...You've",
+  "start": 52.44,
+  "end": 53.46
+ },
+ {
+  "text": "got",
+  "start": 53.52,
+  "end": 53.7
+ },
+ {
+  "text": "one",
+  "start": 53.76,
+  "end": 53.94
+ },
+ {
+  "text": "too.",
+  "start": 54.04,
+  "end": 54.5
+ },
+ {
+  "text": "Something",
+  "start": 55.684,
+  "end": 57.12
+ },
+ {
+  "text": "you",
+  "start": 57.16,
+  "end": 57.28
+ },
+ {
+  "text": "do",
+  "start": 57.36,
+  "end": 57.52
+ },
+ {
+  "text": "every",
+  "start": 57.573,
+  "end": 57.84
+ },
+ {
+  "text": "morning",
+  "start": 57.9,
+  "end": 58.32
+ },
+ {
+  "text": "so",
+  "start": 58.48,
+  "end": 58.8
+ },
+ {
+  "text": "the",
+  "start": 58.82,
+  "end": 58.88
+ },
+ {
+  "text": "day",
+  "start": 58.94,
+  "end": 59.12
+ },
+ {
+  "text": "can",
+  "start": 59.18,
+  "end": 59.36
+ },
+ {
+  "text": "start.",
+  "start": 59.44,
+  "end": 59.92
+ },
+ {
+  "text": "What",
+  "start": 62.244,
+  "end": 62.276
+ },
+ {
+  "text": "do",
+  "start": 62.303,
+  "end": 62.356
+ },
+ {
+  "text": "you",
+  "start": 62.396,
+  "end": 62.516
+ },
+ {
+  "text": "think",
+  "start": 62.543,
+  "end": 62.676
+ },
+ {
+  "text": "happens",
+  "start": 62.746,
+  "end": 63.236
+ },
+ {
+  "text": "if",
+  "start": 63.263,
+  "end": 63.316
+ },
+ {
+  "text": "you",
+  "start": 63.356,
+  "end": 63.476
+ },
+ {
+  "text": "don't?",
+  "start": 63.536,
+  "end": 64.036
+ }
+]

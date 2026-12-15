@@ -772,7 +772,18 @@ episode stands alone and ties back to it:
 Learned here (see THE FIRST RULE): the first cuts of D65–67 bolted a different line onto each day and never let the
 wall mean one thing; they were redone.
 
-**D68 onward: a new arc, not written yet.**
+### Ch 3 third arc: raising the sun (D68–71) — Sisyphus, the morning routine (agreed with the owner, 2026-12-15)
+From the chapter's own list (routine, repetition, Sisyphus) and its landing (D90: he chooses the repeating day anyway;
+gold eyes ~D84–88). Every morning Nigel raises the sun: he faces the window, lifts his arms, and it comes up with them.
+He sincerely believes that if he doesn't, it won't (played dead straight: the Poppy part). Underneath, the Waking Life
+question: does what you do every day hold your world up? The metaphor, woven through: the routine you're sure
+everything depends on. Each day a visible yes/no answered in the window. Shape: belief → burden → lost hope → freedom.
+- **68 · `lifting`** — dawn; "Help me. Hands up." He lifts it, straining, all the way. "Now everyone gets a day."
+  Ends on the viewer's own morning thing: "What do you think happens if you don't?"
+- **69** — exhausted, he skips it once; the window stays dark past morning; he can't bear it and lifts it with shaking
+  arms. Why we keep doing the thing: not because it works, but because we're afraid to find out.
+- **70 · DREAD (he loses hope)** — he oversleeps and wakes to the sun already up, without him. It never needed him.
+- **71** — the next dawn he sits and doesn't lift a finger; watches it come up on its own, for the first time.
 
 **Ch 4 — The Other Window (D91–120) · Are there other minds?** Sonder, empathy, the people you'll never know. Prop: a far
 window across the way; a light; a figure (stays). Seeds: *everyone you passed today has a head as loud as yours* · *you're
