@@ -875,3 +875,14 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **hook:** "...I'll still be here tomorrow."
 - **cover:** 47.0 s (standing free after the wall falls).
 - **script:** Hello? ...Is anyone out there? ...Oh. ...There you are. ...I've been in here a long time. Count them with me. ...One. ...Two. ...Three. Taking it down is slower than putting it up. One at a time, and you have to mean every one. ...Four. ...Five. ...Come on. ...You won't take yours down in one go either. Put your phone down for tonight. ...I'll still be here tomorrow.
+
+### D68 · lifting · "Raising the sun" (sun 1/4) · 2026-12-17 (Thu) · 66.6 s
+- **idea:** the routine you're sure everything depends on; he believes he raises the sun each morning.
+- **you:** medium–strong. "You've got one too. Something you do every morning so the day can start. ...What do you think happens if you don't?"
+- **first seconds:** facing the dark window: "Help me. Hands up. Like this. Slowly."
+- **prop:** none; the window: the sun rises with his arms, sticks near the bottom edge, clears it.
+- **tension:** medium: will the sun come up? It sticks ("Nearly."), then clears.
+- **visual:** one continuous shot; night to dawn to morning in the window; a beam of light comes in.
+- **hook:** "What do you think happens if you don't?"
+- **cover:** 44.5 s (arms up, the sun clearing the bottom of the window).
+- **script:** Hello? Is anyone out there? Help me. Hands up. Like this. Slowly. ...Every morning I do this. If I don't, it doesn't come up. ...I've never missed one. Not once. ...It's heavier in winter. ...Higher. ...Nearly. ...There. ...Now everyone gets a day. ...You've got one too. Something you do every morning so the day can start. ...What do you think happens if you don't?
