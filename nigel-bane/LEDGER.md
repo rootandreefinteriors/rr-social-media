@@ -380,6 +380,14 @@ updated; "Danger you can see" and "Catch the viewer in the act" notes extended; 
 D69–71, and a new arc, the cricket (D72–74)**, with D72 built on the cricket take voiced and parked on Dec 14. No
 phone/screen R before about D74 (D65–67 used it three days running). **D75 onward still needs a bank.**
 
+**2026-12-16 (cloud run, production):** Buffer was covered through D68 (Dec 17). Made D69 `relenting`, D70 `dawning`
+(dread), D71 `resting` (the sun arc ends; the room is empty again), D72 `stopping` and D73 `echoing` (the cricket arc
+opens). Four new takes voiced the old way (~930 credits) plus one transcription (~385) to get proper word timings for
+D72, which reuses the cricket take voiced and parked on Dec 14. D69–71 scheduled (Dec 18–20); D72–73 saved as dated
+drafts (Dec 21–22) because Buffer's 10 scheduled slots are full. New engine pieces: `draw_cricket` and the `chirp` and
+`click` sounds. **Next to make: D74** (cricket 3/3: it goes quiet in the cold and leaves through the gap); **D75 on needs
+a bank.**
+
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,
 "The viewer and Nigel"). Add a row for every episode from D54. "At stake" is the living thing the viewer is worried
