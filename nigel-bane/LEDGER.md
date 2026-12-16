@@ -88,6 +88,7 @@ Views come from the engagement reviews. The user tracks followers in TikTok's ap
 | 2026-12-01 | ~26,500 (33,950 all-time minus 7,405 at the Nov 1 snapshot; Gary vs Larry left out) | ~1,150 |
 | 2026-12-06 | ~25,500 (37,283 all-time minus 11,735 at the Nov 6 snapshot; Gary vs Larry left out) | ~750 |
 | 2026-12-11 | ~26,900 (42,951 all-time minus 16,006 at the Nov 11 snapshot; Gary vs Larry left out) | ~990 |
+| 2026-12-16 | ~27,400 (47,436 all-time minus 24,627 at the Nov 21 snapshot = 22,809 over 25 days, scaled to 30; no snapshot near Nov 16; Gary vs Larry left out) | ~935 |
 
 ## Four elements (C / R / E / T)
 Check this before scripting. Within any 3 days, don't repeat the command's wording, the area of life R lands on, the
@@ -356,6 +357,13 @@ fixed: four rows from y 880). New FIRST RULE at the top of BIBLE.md. **Next to m
 (the old D68 draft in Buffer is the dropped wall video and must not air).
 **2026-12-15:** D68 `lifting` made and scheduled (Dec 17): the raising-the-sun arc opens (BIBLE, Ch 3 third arc,
 agreed with the owner). It replaced the dropped wall video in the D68 posts. **Next to make: D69** (he skips it once).
+
+**2026-12-16 (cloud review, Days 61–65):** no under-performers; D65 `reaching` (+0.76, "You're holding it right now")
+and D62 `hurrying` (+0.64, the dare) mild over; D61, D63, D64 normal. TikTok reach is flat (727–973 a new episode;
+~935 a day). The bricks (Nigel at stake) beat the sand (a grain at stake), +0.61 against +0.39. BIBLE: "Where we are"
+updated; "Danger you can see" and "Catch the viewer in the act" notes extended; **C, T and Feel lines written for
+D69–71, and a new arc, the cricket (D72–74)**, with D72 built on the cricket take voiced and parked on Dec 14. No
+phone/screen R before about D74 (D65–67 used it three days running). **D75 onward still needs a bank.**
 
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,

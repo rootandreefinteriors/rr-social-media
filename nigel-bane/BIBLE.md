@@ -35,10 +35,10 @@ confirm them in TikTok Studio → Creator Rewards before relying on them:
 - **AI label: never (user's decision, 2026-11-05, final).** Posts go out with the AI label off. Don't raise it
   again, and don't recommend turning it on.
 
-**Where we are (2026-12-11):**
-- TikTok: about 43,000 views in total for the show, about 26,900 of them in the last 30 days, gaining about 990 a day
-  (up from ~750: every one of D56–60 drew 730–1,030 TikTok views). Instagram: about 24,100 in total; D56 (1,506) and
-  D60 (1,409) are its biggest posts yet.
+**Where we are (2026-12-16):**
+- TikTok: about 47,400 views in total for the show, about 27,400 of them in the last 30 days, gaining about 935 a day.
+  TikTok reach is flat: D55–65 all drew 727–1,079 TikTok views however well each one held people (every one of D61–65
+  had above-median watch). Instagram: about 27,000 in total; D56, D60, D64 and D62 are among its six biggest posts.
 - Followers: the user tracks them in TikTok's app. Don't ask for them.
 - Needed: about 3,300 TikTok views a day, so roughly three and a half times the current rate.
 - Followers come from viewers wanting the next episode. That is why prop arcs and recurring beats matter (see "Build on
@@ -279,13 +279,18 @@ Compound what has already worked, rather than adding a new kind of thing each da
   the water at his chin until the knocks answer, +1.10) average +0.91 overall; the two with nothing left at risk (D57
   the snail leaving safely, +0.16; D59 floating, given up, +0.24) average +0.20. D56 and D60 are the two biggest
   Instagram posts of the show. Confirms "something alive at stake" and "a yes/no the viewer can see answered". Medium
-  confidence. Even a prop's exit or a lost-hope day keeps something visibly at risk.
+  confidence. Even a prop's exit or a lost-hope day keeps something visibly at risk. **Confirmed again (review 2026-12-16):** the bricks
+  (Nigel walled off from us; D64–65) average +0.61 overall against +0.39 for the sand (a grain of sand at stake;
+  D61–63). The sand's two tender days (D61, D63) were the batch's lowest. Low–medium confidence (the gap is on
+  Instagram; on TikTok alone the order flips).
 - **Catch the viewer in the act (review 2026-11-06).** A line about what the viewer is doing *right now*, while
   watching: "the face you're making right now, watching this" (D24), "Try to stop watching me" (D18), "it was you"
   (D20), "most people only ever see the word for you" (D12). These four have the highest shares/saves of the show and
   average +0.99 overall. Put one in every episode's R. D51's "There's probably a photo of you like that. A summer,
   years ago. Someone said you looked good." drew 70 Instagram shares, three times the show's best (review 2026-12-06;
-  one episode, low confidence): lines about how the viewer once looked to someone travel. The three weakest episodes (D3, D9, D14) are about Nigel's own
+  one episode, low confidence): lines about how the viewer once looked to someone travel. D65's "You're holding it right now" (the phone, true for
+  nearly everyone watching) drew the most comments of D61–65 on both platforms and the best Instagram likes and shares
+  rates (review 2026-12-16; 1.5 days old, low–medium confidence). The three weakest episodes (D3, D9, D14) are about Nigel's own
   situation instead.
 - **Dares and tests the viewer can actually do** (D18 "Try to stop watching me"). Confirmed by D41 (the viewer counts
   the steps out loud with him; +0.99, the best of Days 41–45, best watch on both platforms) and D42 (arms out to your
@@ -780,10 +785,50 @@ question: does what you do every day hold your world up? The metaphor, woven thr
 everything depends on. Each day a visible yes/no answered in the window. Shape: belief → burden → lost hope → freedom.
 - **68 · `lifting`** — dawn; "Help me. Hands up." He lifts it, straining, all the way. "Now everyone gets a day."
   Ends on the viewer's own morning thing: "What do you think happens if you don't?"
-- **69** — exhausted, he skips it once; the window stays dark past morning; he can't bear it and lifts it with shaking
-  arms. Why we keep doing the thing: not because it works, but because we're afraid to find out.
-- **70 · DREAD (he loses hope)** — he oversleeps and wakes to the sun already up, without him. It never needed him.
-- **71** — the next dawn he sits and doesn't lift a finger; watches it come up on its own, for the first time.
+- **69 · `relenting` (SUN 2/4) · FEAR** — exhausted, he skips it once; the window stays dark past morning; he can't
+  bear it and lifts it with shaking arms. Why we keep doing the thing: not because it works, but because we're afraid
+  to find out. **Bridge:** he has never once skipped it, so he has never found out → you've never checked either.
+  **C:** "Sit down with me. Don't let me get up." · **T (fear, Nigel at stake):** the window stays dark; how long can
+  he leave it? He can't; he lifts it, shaking. **R:** the question ("What happens if you skip it tomorrow?") ·
+  **Ending:** action ("Up. ...There.")
+  **Feel for Nigel:** his exhaustion, and that he can't let himself rest.
+- **70 · `dawning` DREAD (SUN 3/4, he loses hope) · FEAR** — he slept through it; the viewer can see the sun already up in the
+  window behind him before he turns. It never needed him. Per the lost-hope rule, a measure keeps moving and a
+  question stays open: he raises his arms to it anyway, and it keeps climbing on its own, past his hands. **C:** "Tell
+  me it's still dark. ...Please." · **T (fear):** will he turn round; will his hands still do anything? They don't.
+  **R:** the turn ("Something you're sure would fall apart without you probably did fine today.") · **Ending:**
+  admission ("I don't know what I'm for, then.")
+  **Feel for Nigel:** the viewer sees it first and wants to tell him; then he is lost.
+- **71 · `resting` (SUN 4/4, freedom; the arc ends) · LOVE** — the next dawn he sits on his hands and watches it come up on its
+  own for the first time. Not calm with nothing at stake (reviews 2026-12-11 and 12-16): his hands twitch as it sticks
+  at the bottom edge, and the viewer sits on theirs with him. **C:** "Sit on your hands. Like me." · **T (love):** will
+  his hands stay down? They do; it clears on its own. **R:** the test · **Ending:** caught ("Your hands are still under
+  you. ...Aren't they.") The sun-raising ends here; the routine is gone from the room.
+  **Feel for Nigel:** he gets to watch, and it's the first thing he has ever just watched.
+
+### Ch 3 fourth arc: the cricket (D72–74) — theme: *the company you only notice when it stops* (written by the 2026-12-16 review)
+Levers: affection for a creature (the first creature arc since the snail, D54–57, four arcs ago), closeness (the
+viewer answers it with him), a scare at the exit. Lead feelings: LOVE, LOVE, FEAR→LOVE. Theme family: company (new).
+A cricket, drawn simply (long bent back legs, two long feelers), new to the show; it comes out of the hairline gap in
+the corner (D57) and leaves through it on D74. Its chirp is the featured close sound each day. It's named on screen
+every episode, so it reads cold.
+- **72 · `stopping` LOVE (CRICKET 1/3, arrival)** — *There's a sound in your home you only notice when it stops.* Night. He holds
+  dead still on the floor; the chirping stops whenever he moves; when he stays still long enough the cricket comes out
+  of the gap and sings right by him. **Bridge:** he'd heard it every night and only noticed it the night it stopped →
+  the fridge, someone breathing in the next room. Voiced on 2026-12-14 (parked in `drafts/2026-12-14-parked/d68-cricket`).
+  **C:** "Shh. Don't move. ...Listen." · **T (love):** will it sing again with him right there? It does, out in the
+  open. **R:** the turn · **Ending:** instruction ("Keep going.", to the cricket)
+  **Feel for Nigel:** his stillness and delight; he has company.
+- **73 · `echoing` LOVE (CRICKET 2/3, contact)** — *Half of what you say to people just means "are you there?"* Night. He
+  clicks his tongue; the cricket's chirp sounds like his own opener ("Is anyone out there?"). Nobody answers it, so he
+  and the viewer do; it answers back. **Bridge:** it sings every night to whoever's listening, same as him → "Did you
+  get home?" "Have you eaten?" **C:** "Click your tongue. Like this. ...Soft." · **T (love):** will it answer? A
+  silence, then two chirps. **R:** the test · **Ending:** flat fact ("Somebody usually says yes.")
+  **Feel for Nigel:** he recognises himself in it; the viewer joins in.
+- **74 · FEAR→LOVE (CRICKET 3/3, the cricket leaves)** — cold night, frost on the window; it has gone quiet and he's
+  afraid it's died. The exit carries the idea: a chirp comes from outside, through the gap. Line to find (truth-tested):
+  the people who kept you company don't know they did. **C** and **T** to write with the script; the phone/screen may
+  come back as R from here (D65–67 used it three days running).
 
 **Ch 4 — The Other Window (D91–120) · Are there other minds?** Sonder, empathy, the people you'll never know. Prop: a far
 window across the way; a light; a figure (stays). Seeds: *everyone you passed today has a head as loud as yours* · *you're
