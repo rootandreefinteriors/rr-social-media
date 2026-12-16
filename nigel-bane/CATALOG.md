@@ -928,3 +928,33 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 32.0 s (sitting on his hands, the sun's edge in the window).
 - **voice:** voiced 2026-12-16 the old way (Roboto, eleven_v3, no accent tag).
 - **script:** Hello? Is anyone out there? Sit on your hands. Like me. ...It's nearly time. ...It comes up on its own. I found that out yesterday. ...I've never once watched it. I was always too busy holding it up. ...There. ...Don't help it. ...It's heavy, not doing it. ...Look at that. ...There's probably something you hold up every day that would come up anyway. ...You'd get to watch it. ...Your hands are still under you. ...Aren't they.
+
+### D72 · stopping · "Keep going" (cricket 1/3, arrival) · 2026-12-21 (Mon) · 63.5 s
+- **idea:** there's a sound in your home you've stopped hearing; you'd notice the second it stopped.
+- **you:** medium–strong. "There's a sound in your home you've stopped hearing. The fridge. Someone breathing in the next room. ...You'd notice the second it stopped."
+- **first seconds:** dropping flat to the floor, whispering: "Shh. Don't move. ...Listen."
+- **prop:** a cricket (new to the show), first heard from the hairline gap in the corner; it walks out and sings in front of his face; leaves through the gap on D74.
+- **tension:** medium, LOVE: it stops when he gets close; will it sing again with him right there? He holds dead still; it comes out and sings.
+- **visual:** one continuous shot at floor level; the gap in the corner; the cricket walking out, wings shivering as it chirps.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: his stillness and delight; he has company.
+- **sound:** the featured close sound is the chirp (synth, panned to the corner); one whispered word ("Shh").
+- **hook:** "Keep going." *Instruction* (to the cricket; it chirps).
+- **four elements:** C "Shh. Don't move. Listen." · R the turn · E tender, hushed · T will it sing again with him there?
+- **cover:** 39.6 s (flat on the floor, the cricket just out of the gap, his eyes on it).
+- **voice:** voiced 2026-12-14 the old way and parked; word timings by ElevenLabs transcription 2026-12-16.
+- **script:** Hello? Is anyone out there? Shh. Don't move. ...Listen. ...There. Every night, that sound. I thought it was the room humming. ...It's a cricket. Somewhere by the wall. ...It stops when I get close. ...See? ...So I'm going to stay very still, and let it forget I'm here. ...There you are. ...I've heard you every night. I only noticed you tonight, because you stopped. There's a sound in your home you've stopped hearing. The fridge. Someone breathing in the next room. ...You'd notice the second it stopped. ...Keep going.
+
+### D73 · echoing · "It answered" (cricket 2/3, contact) · 2026-12-22 (Tue) · 62.9 s
+- **idea:** half of what you say to people just means "are you there?"; somebody usually says yes.
+- **you:** strong. "Half of what you say to people means the same thing. 'Did you get home?' 'Have you eaten?' ...Are you there."
+- **first seconds:** sitting down on the floor facing the corner, clicking his tongue: "Click your tongue. Like this. ...Soft."
+- **prop:** the cricket (D72–74), by the hairline gap in the corner; it answers the clicks.
+- **tension:** medium, LOVE: will it answer? Two clicks, a held silence ("Wait."), then two chirps.
+- **visual:** one continuous shot; him and the cricket at floor level; a push in on the cricket for the silence; its wings shiver as it answers.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: he recognises himself in it ("Is anyone out there? ...Same as me."); the viewer joins in.
+- **sound:** tongue clicks and the chirp (the featured close sound); one whispered word ("Wait.").
+- **hook:** "Somebody usually says yes." *Flat fact.*
+- **four elements:** C "Click your tongue." · R the test · E tender, lonely, warm · T will it answer?
+- **cover:** 40.0 s (sitting, listening, the cricket by the gap).
+- **voice:** voiced 2026-12-16 the old way (Roboto, eleven_v3, no accent tag).
+- **script:** Hello? Is anyone out there? Click your tongue. Like this. ...Soft. ...There's a cricket in here. By the gap in the corner. It sings every night. ...I think I know what it's saying. ...Is anyone out there? ...Same as me. ...Nobody ever answers it. So we will. Click with me. ...Now. ...Wait. ...It answered. ...It answered us. ...Half of what you say to people means the same thing. "Did you get home?" "Have you eaten?" ...Are you there. ...Somebody usually says yes.

@@ -76,6 +76,8 @@ Update after every episode. "Tally" = marks on the wall at the END of the episod
 | 69 | Skips it (sun 2/4) | `relenting` | 63.0s | IDEA: you've probably done something every day for years and never once skipped it; you've never checked what happens if you do. Morning, but the window is still dark. He sits on the floor hugging his knees: "Sit down with me. ...Don't let me get up." "It's morning. It should be up by now. I didn't lift it today. ...My arms are so tired. ...I just want to know. If I don't, does it come up on its own?" It stays dark ("Still dark."). To us: "What happens if you skip it tomorrow? ...You don't know. ...You've never checked." "I can't. ...I can't leave it." He gets up and lifts it, shaking: "Up. ...There." | 69 | – | – | dark morning, stars; the sun only comes up when he lifts | curious → drifting → melancholy → unease → uncanny → unease → awe | the sun (raising-the-sun arc D68–71): no props; the window | "Up. ...There." |
 | 70 | DREAD: It came up without me (sun 3/4, he loses hope) | `dawning` | 62.8s | IDEA: something you're sure would fall apart without you probably did fine today. Morning, bright. He's at the glass with his back to the window; the viewer can see the sun already up behind him. "Tell me it's still dark. ...Please. ...I fell asleep. I didn't lift it. ...Don't tell me. I'll look." He turns: "It's up. ...It came up without me." He lifts his arms to it anyway; it keeps climbing on its own, past his hands: "It doesn't even need my hands. ...It never did. ...Every morning. All of it." To us, then flat: "I don't know what I'm for, then." | 70 | – | – | morning, blue sky; the sun already up, climbing all episode | curious → unease → melancholy → awe → lonely → void | the sun (raising-the-sun arc D68–71): no props; the window | "I don't know what I'm for, then." |
 | 71 | Watching it (sun 4/4, freedom; the arc ends) | `resting` | 62.1s | IDEA: there's probably something you hold up every day that would come up anyway; you'd get to watch it. Before dawn he sits on the floor facing the window, on his hands: "Sit on your hands. Like me. ...It's nearly time. ...It comes up on its own. I found that out yesterday. ...I've never once watched it. I was always too busy holding it up." The sun's edge appears and sticks at the bottom of the window: "Don't help it. ...It's heavy, not doing it." His hands twitch under him twice; they stay. It clears on its own: "Look at that." The light comes in over him. "Your hands are still under you. ...Aren't they." | 71 | – | – | night → dawn → morning; the sun rises on its own; a beam over him | curious → drifting → melancholy → unease → awe → warm → uncanny | the sun-raising ends here; the room is empty again | "Your hands are still under you. ...Aren't they." |
+| 72 | Keep going (cricket 1/3, arrival) | `stopping` | 63.5s | IDEA: there's a sound in your home you've stopped hearing; you'd notice the second it stopped. Night. He drops flat on the floor by the hairline gap in the corner: "Shh. Don't move. ...Listen." Chirping. "Every night, that sound. I thought it was the room humming. ...It's a cricket. Somewhere by the wall. ...It stops when I get close." He edges closer; it stops ("See?"). "So I'm going to stay very still, and let it forget I'm here." It starts again; the cricket walks out of the gap and sings in front of his face: "There you are. ...I've heard you every night. I only noticed you tonight, because you stopped." To us: "There's a sound in your home you've stopped hearing. The fridge. Someone breathing in the next room. ...You'd notice the second it stopped." It has gone quiet. "Keep going." It chirps. | 72 | – | – | night, stars | curious → unease → drifting → curious → awe → warm → lonely → warm | **the cricket (cricket arc D72–74)**: arrives out of the gap in the corner; leaves through it on D74 | "Keep going." |
+| 73 | It answered (cricket 2/3, contact) | `echoing` | 62.9s | IDEA: half of what you say to people just means "are you there?" Night. He sits on the floor facing the corner, where a cricket sits by the hairline gap; he clicks his tongue, softly: "Click your tongue. Like this. ...Soft." "There's a cricket in here. By the gap in the corner. It sings every night. ...I think I know what it's saying. ...Is anyone out there? ...Same as me. ...Nobody ever answers it. So we will. Click with me. ...Now." Two clicks; a silence; "Wait." Two chirps answer. "It answered. ...It answered us." To us: "Half of what you say to people means the same thing. 'Did you get home?' 'Have you eaten?' ...Are you there." "Somebody usually says yes." It chirps once more. | 73 | – | – | night, stars | curious → drifting → lonely → unease → awe → warm | the cricket (D72–74), by the gap | "Somebody usually says yes." |
 
 ## Monetisation status (TikTok Creator Rewards; targets in BIBLE.md "The goal")
 Views come from the engagement reviews. The user tracks followers in TikTok's app; don't ask for them. AI label: never
@@ -171,6 +173,8 @@ emotional colour, or the tension mechanism (BIBLE.md, "The four required element
 | 69 | "Sit down with me. Don't let me get up." | the thing you've never once skipped | tired, uneasy | FEAR (Nigel at stake): the window stays dark; how long can he leave it? He can't; he lifts it, shaking |
 | 70 | "Tell me it's still dark. ...Please." | the thing you're sure needs you | flat, quietly frightening, lost | FEAR (Nigel at stake): will he turn round; will his hands still do anything? The sun climbs past them |
 | 71 | "Sit on your hands. Like me." | the thing you hold up that would come up anyway | tender, strained, then warm | LOVE: will his hands stay down while it sticks? They twitch twice and stay; it clears on its own |
+| 72 | "Shh. Don't move. ...Listen." | the sound in your home you've stopped hearing | tender, hushed, a little eerie | LOVE: will it sing again with him right there? It does, out in the open |
+| 73 | "Click your tongue. Like this. ...Soft." | what you say to the people you love | tender, lonely, then warm | LOVE: will it answer? A silence, then two chirps |
 
 The planned C and T for D26–60 are in BIBLE.md, Chapter 2. Copy each one here when its episode is made, noting any
 change.
@@ -229,6 +233,8 @@ with "you do this too" plus a list, and seven of the eight ended on an aphorism 
 | 69 | the question ("What happens if you skip it tomorrow?", silence) | action ("Up. ...There.") | yes ("probably"; "You've never checked" sits under it) |
 | 70 | the turn ("Something you're sure would fall apart without you probably did fine today.") | admission ("I don't know what I'm for, then.") | yes ("probably"; the ending is his own) |
 | 71 | the test (you sit on your hands with him; he waits through the sunrise) | caught ("Your hands are still under you. ...Aren't they.") | yes ("probably") |
+| 72 | the turn (he only talks about the cricket; "There's a sound in your home...") | instruction ("Keep going.", to the cricket; it does) | yes (two examples, both common; "you'd notice") |
+| 73 | the test (you click with him; he waits through the silence) | flat fact ("Somebody usually says yes.") | yes ("half" and "usually" are hedges) |
 
 ## Upcoming
 **Re-synced to BIBLE.md on 2026-11-12 (user):** every episode belongs to an arc of 3–5 days in a row; nothing from
@@ -399,6 +405,8 @@ about or fond of. "Hope" is where Nigel is: steady, shaken, lost, back. Rows mar
 | 69 | FEAR | Nigel exhausted, can't let himself rest | Nigel (his arms; the dark window) | shaken | sits down with him |
 | 70 | FEAR | Nigel loses hope (dread day) | Nigel (what he's for) | lost | is asked to tell him it's still dark |
 | 71 | LOVE | hope back; the viewer does it with him | Nigel (his hands) | back | sits on their hands |
+| 72 | LOVE | affection for a creature; stillness | the cricket (will it sing) | steady | holds still and listens |
+| 73 | LOVE | closeness; affection for a creature; he recognises himself | the cricket (will it answer) | steady | clicks their tongue with him |
 
 Run D54–60: 4 LOVE-led, 2 FEAR-led, 1 both.
 
@@ -450,6 +458,8 @@ loss / letting go / last times at most one arc in three. Add a row for every epi
 | 69 | routine / Sisyphus | you've never checked what happens if you skip it |
 | 70 | routine / Sisyphus | it never needed you |
 | 71 | routine / Sisyphus | you'd get to watch it |
+| 72 | company: what you only notice when it stops | the sound you'd notice the second it stopped |
+| 73 | company: what you only notice when it stops | half of what you say means "are you there?" |
 
 **D43–48 in hindsight:** the lamp was one prop, but the themes wandered (healing, holding on, strangers, kindness,
 last times, the dead), and four of D41–48 were loss. From D49 the theme stays put for the whole arc.
