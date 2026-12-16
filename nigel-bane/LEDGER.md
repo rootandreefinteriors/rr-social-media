@@ -74,6 +74,8 @@ Update after every episode. "Tally" = marks on the wall at the END of the episod
 | 67 | Out (bricks 4, the wall comes down) | `crumbling` | 62.9s | IDEA (owner-approved script, 2026-12-14): taking it down is slower than putting it up; you have to mean every one. The sealed wall; three knocks from behind it knock one brick out; "Hello? Is anyone out there? ...Oh. There you are." "I've been in here a long time. Count them with me." One brick out per count, One to Five, his face coming through. "Taking it down is slower than putting it up. One at a time, and you have to mean every one." "Come on." — the wall comes down toward us; he's standing in the room, sun in the window. "You won't take yours down in one go either. Put your phone down for tonight." | 67 | – | – | day, sun | curious → awe → melancholy → unease → awe → warm | **the bricks leave on camera (the arc ends)** | "...I'll still be here tomorrow." |
 | 68 | Raising the sun (sun 1/4) | `lifting` | 66.6s | IDEA: the routine you're sure everything depends on. Dawn, the window dark. "Help me. Hands up. Like this. Slowly." He lifts his arms and the sun comes up in the window with them. "Every morning I do this. If I don't, it doesn't come up. I've never missed one. Not once." It sticks near the bottom edge ("It's heavier in winter. ...Higher. ...Nearly."), clears it ("There."), and stays when he lowers his arms, shaking. "Now everyone gets a day." Then: "You've got one too. Something you do every morning so the day can start." | 68 | – | – | night → dawn → morning; the sun rises with his arms | curious → drifting → unease → awe → warm → uncanny | **the sun (raising-the-sun arc D68–71)**: no props; the window | "What do you think happens if you don't?" |
 | 69 | Skips it (sun 2/4) | `relenting` | 63.0s | IDEA: you've probably done something every day for years and never once skipped it; you've never checked what happens if you do. Morning, but the window is still dark. He sits on the floor hugging his knees: "Sit down with me. ...Don't let me get up." "It's morning. It should be up by now. I didn't lift it today. ...My arms are so tired. ...I just want to know. If I don't, does it come up on its own?" It stays dark ("Still dark."). To us: "What happens if you skip it tomorrow? ...You don't know. ...You've never checked." "I can't. ...I can't leave it." He gets up and lifts it, shaking: "Up. ...There." | 69 | – | – | dark morning, stars; the sun only comes up when he lifts | curious → drifting → melancholy → unease → uncanny → unease → awe | the sun (raising-the-sun arc D68–71): no props; the window | "Up. ...There." |
+| 70 | DREAD: It came up without me (sun 3/4, he loses hope) | `dawning` | 62.8s | IDEA: something you're sure would fall apart without you probably did fine today. Morning, bright. He's at the glass with his back to the window; the viewer can see the sun already up behind him. "Tell me it's still dark. ...Please. ...I fell asleep. I didn't lift it. ...Don't tell me. I'll look." He turns: "It's up. ...It came up without me." He lifts his arms to it anyway; it keeps climbing on its own, past his hands: "It doesn't even need my hands. ...It never did. ...Every morning. All of it." To us, then flat: "I don't know what I'm for, then." | 70 | – | – | morning, blue sky; the sun already up, climbing all episode | curious → unease → melancholy → awe → lonely → void | the sun (raising-the-sun arc D68–71): no props; the window | "I don't know what I'm for, then." |
+| 71 | Watching it (sun 4/4, freedom; the arc ends) | `resting` | 62.1s | IDEA: there's probably something you hold up every day that would come up anyway; you'd get to watch it. Before dawn he sits on the floor facing the window, on his hands: "Sit on your hands. Like me. ...It's nearly time. ...It comes up on its own. I found that out yesterday. ...I've never once watched it. I was always too busy holding it up." The sun's edge appears and sticks at the bottom of the window: "Don't help it. ...It's heavy, not doing it." His hands twitch under him twice; they stay. It clears on its own: "Look at that." The light comes in over him. "Your hands are still under you. ...Aren't they." | 71 | – | – | night → dawn → morning; the sun rises on its own; a beam over him | curious → drifting → melancholy → unease → awe → warm → uncanny | the sun-raising ends here; the room is empty again | "Your hands are still under you. ...Aren't they." |
 
 ## Monetisation status (TikTok Creator Rewards; targets in BIBLE.md "The goal")
 Views come from the engagement reviews. The user tracks followers in TikTok's app; don't ask for them. AI label: never
@@ -167,6 +169,8 @@ emotional colour, or the tension mechanism (BIBLE.md, "The four required element
 | 67 | "Count them with me." | putting the phone down | warm, relieved | LOVE: will the wall come down? One brick per count, then all of it |
 | 68 | "Help me. Hands up. Like this. Slowly." | the morning routine you think holds your day up | sincere, strained, then warm | will the sun come up? It sticks, then clears |
 | 69 | "Sit down with me. Don't let me get up." | the thing you've never once skipped | tired, uneasy | FEAR (Nigel at stake): the window stays dark; how long can he leave it? He can't; he lifts it, shaking |
+| 70 | "Tell me it's still dark. ...Please." | the thing you're sure needs you | flat, quietly frightening, lost | FEAR (Nigel at stake): will he turn round; will his hands still do anything? The sun climbs past them |
+| 71 | "Sit on your hands. Like me." | the thing you hold up that would come up anyway | tender, strained, then warm | LOVE: will his hands stay down while it sticks? They twitch twice and stay; it clears on its own |
 
 The planned C and T for D26–60 are in BIBLE.md, Chapter 2. Copy each one here when its episode is made, noting any
 change.
@@ -223,6 +227,8 @@ with "you do this too" plus a list, and seven of the eight ended on an aphorism 
 | 67 | the test (you count with him) | instruction ("Put your phone down for tonight. ...I'll still be here tomorrow.") | yes |
 | 68 | the turn ("You've got one too.") | question ("What do you think happens if you don't?") | yes (a question) |
 | 69 | the question ("What happens if you skip it tomorrow?", silence) | action ("Up. ...There.") | yes ("probably"; "You've never checked" sits under it) |
+| 70 | the turn ("Something you're sure would fall apart without you probably did fine today.") | admission ("I don't know what I'm for, then.") | yes ("probably"; the ending is his own) |
+| 71 | the test (you sit on your hands with him; he waits through the sunrise) | caught ("Your hands are still under you. ...Aren't they.") | yes ("probably") |
 
 ## Upcoming
 **Re-synced to BIBLE.md on 2026-11-12 (user):** every episode belongs to an arc of 3–5 days in a row; nothing from
@@ -391,6 +397,8 @@ about or fond of. "Hope" is where Nigel is: steady, shaken, lost, back. Rows mar
 | 67 | LOVE | he gets back to us | Nigel (walled in) | back | counts the bricks out with him |
 | 68 | LOVE (with unease) | Nigel straining for everyone | Nigel (the sun, his arms) | steady | lifts with him |
 | 69 | FEAR | Nigel exhausted, can't let himself rest | Nigel (his arms; the dark window) | shaken | sits down with him |
+| 70 | FEAR | Nigel loses hope (dread day) | Nigel (what he's for) | lost | is asked to tell him it's still dark |
+| 71 | LOVE | hope back; the viewer does it with him | Nigel (his hands) | back | sits on their hands |
 
 Run D54–60: 4 LOVE-led, 2 FEAR-led, 1 both.
 
@@ -440,6 +448,8 @@ loss / letting go / last times at most one arc in three. Add a row for every epi
 | 67 | habit: the phone | taking it down, one at a time, meaning it |
 | 68 | routine / Sisyphus | the thing you do every morning so the day can start |
 | 69 | routine / Sisyphus | you've never checked what happens if you skip it |
+| 70 | routine / Sisyphus | it never needed you |
+| 71 | routine / Sisyphus | you'd get to watch it |
 
 **D43–48 in hindsight:** the lamp was one prop, but the themes wandered (healing, holding on, strangers, kindness,
 last times, the dead), and four of D41–48 were loss. From D49 the theme stays put for the whole arc.

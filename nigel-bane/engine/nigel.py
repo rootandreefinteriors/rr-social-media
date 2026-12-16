@@ -1413,6 +1413,45 @@ def draw_snail(cr, x, y, t, face=1, scale=1.0, alpha=1.0, out=1.0, horn_a=1.0, h
     cr.restore()
     cr.restore()
 
+def draw_cricket(cr, x, y, t, face=1, scale=1.0, alpha=1.0, sing=0.0, walk=0.0, ant=0.0, sid=160):
+    """A small line-drawn field cricket standing on a surface at (x, y), facing right (face=1) or left (-1). Cricket
+    arc, D72-74. sing 0..1 = wings raised and rubbing (it's chirping); walk 0..1 = legs stepping; ant = feeler sway."""
+    if alpha < 0.01:
+        return
+    cr.save(); cr.translate(x, y); cr.scale(face * scale, scale)
+    st = math.sin(t * 9.0) * walk
+    def leg(pts, w=1.6):
+        path(cr, pts); stroke_ink(cr, w, alpha=0.95 * alpha)
+    # far legs first (fainter), then the body, then near legs
+    leg([(-4, -9), (-16 + st * 2, -2), (-14 + st * 3, 0)], 1.2)
+    leg([(6, -9), (12 - st * 2, -3), (16 - st * 2, 0)], 1.2)
+    # body: abdomen, thorax, head
+    body = [(-30, -9), (-24, -15), (-8, -17), (8, -16), (14, -13), (16, -8), (10, -4), (-8, -3), (-24, -4), (-30, -9)]
+    path(cr, sketch_pts(body, amp=0.4, sid=sid, step=6))
+    cr.set_source_rgba(*PAPER, alpha); cr.fill_preserve(); stroke_ink(cr, 2.0, alpha=0.97 * alpha)
+    cr.arc(20, -11, 6.0, 0, 2 * math.pi); cr.set_source_rgba(*PAPER, alpha); cr.fill_preserve()
+    stroke_ink(cr, 2.0, alpha=0.97 * alpha)
+    cr.arc(22, -12.5, 1.6, 0, 2 * math.pi); cr.set_source_rgba(*INK, alpha); cr.fill()
+    # wings over the back: lift and shiver while it sings
+    lift = 0.22 * sing + 0.05 * sing * math.sin(t * 70.0)
+    cr.save(); cr.translate(8, -15); cr.rotate(-lift)
+    path(cr, [(0, 0), (-18, -3), (-36, -1), (-20, 2), (0, 0)]); stroke_ink(cr, 1.4, alpha=0.9 * alpha)
+    cr.restore()
+    # big hind leg: thigh up and back, shin down to the floor
+    leg([(-8, -8), (-22, -24), (-34 + st, 0)], 2.0)
+    leg([(-34 + st, 0), (-40 + st, 0)], 1.4)
+    # front legs
+    leg([(12, -6), (18 + st * 2, -1), (22 + st * 2, 0)], 1.5)
+    # feelers: long, sweeping back over it
+    for k in (0, 1):
+        a = 0.35 + 0.12 * k + 0.18 * math.sin(t * (1.7 + 0.6 * k) + k) * (0.4 + ant)
+        cr.move_to(24, -15)
+        cr.curve_to(30, -30 - 6 * k, 10 + 10 * math.cos(a), -46 - 4 * k, -14 - 20 * math.cos(a), -52 + 10 * math.sin(a) - 4 * k)
+        stroke_ink(cr, 1.0, alpha=0.85 * alpha)
+    # two tail spikes
+    leg([(-29, -10), (-38, -13)], 1.0); leg([(-29, -8), (-38, -6)], 1.0)
+    cr.restore()
+
 def draw_trail(cr, pts, alpha=1.0, sid=140):
     """the snail's trail: a thin, faint, slightly broken line along pts (world coords)"""
     if alpha < 0.01 or len(pts) < 2:
@@ -1992,6 +2031,18 @@ def synth_audio():
             out[i:i + n_] += (c - onepole(c, 0.4)) * rr.uniform(0.3, 1.0)
             x += rr.uniform(0.018, 0.05)
         return out
+    def chirp(pulses=3):   # a field cricket: a few fast pulses of a ~4.5 kHz tone
+        L = int((0.05 * pulses + 0.06) * SR); out = np.zeros(L, np.float32)
+        for k in range(pulses):
+            i = int(k * 0.05 * SR); n_ = int(0.028 * SR); tt_ = np.arange(n_) / SR
+            env_ = np.sin(np.pi * tt_ / 0.028) ** 2
+            out[i:i + n_] += (np.sin(2 * np.pi * 4500 * tt_) + 0.25 * np.sin(2 * np.pi * 9000 * tt_)) * env_
+        return out * 0.6
+    def click():   # a soft tongue click
+        L = int(0.05 * SR); tt_ = np.arange(L) / SR
+        nz = rngn.standard_normal(L).astype(np.float32)
+        s_ = (nz - onepole(nz, 0.3)) * np.exp(-tt_ / 0.004) + np.sin(2 * np.pi * 1400 * tt_) * np.exp(-tt_ / 0.006) * 0.8
+        return s_.astype(np.float32)
     for item in SFX:
         ts, kind, gain = item[:3]
         pn = item[3] if len(item) > 3 else 0.0
@@ -2022,6 +2073,10 @@ def synth_audio():
                 return (s_ + nz) * on * np.clip(d / 0.003, 0, 1) * amp
             mid = thump(0.0, 150, 1.0) + thump(0.27, 135, 0.7)
             place((0.6 * h + 0.75 * mid).astype(np.float32), ts, gain, pan=pn)
+        if kind == "chirp":
+            place(chirp(), ts, gain, pan=pn)
+        if kind == "click":
+            place(click(), ts, gain, pan=pn)
         if kind == "thrum":
             place(thrum(), ts, gain)
         if kind == "scratch":

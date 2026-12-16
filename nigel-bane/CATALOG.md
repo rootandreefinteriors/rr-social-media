@@ -900,3 +900,31 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 29.5 s (hugging his knees under the dark window, eyes on us).
 - **voice:** voiced 2026-12-16 the old way (Roboto, eleven_v3, no accent tag).
 - **script:** Hello? Is anyone out there? Sit down with me. ...Don't let me get up. ...It's morning. It should be up by now. I didn't lift it today. ...My arms are so tired. ...I just want to know. If I don't, does it come up on its own? ...It's still dark. ...Still dark. ...You've probably done something every day for years. Never once skipped it. ...What happens if you skip it tomorrow? ...You don't know. ...You've never checked. ...I can't. ...I can't leave it. ...Up. ...There.
+
+### D70 · dawning · "It came up without me" (DREAD, sun 3/4, he loses hope) · 2026-12-19 (Sat) · 62.8 s
+- **idea:** something you're sure would fall apart without you probably did fine today.
+- **you:** medium–strong. "Something you're sure would fall apart without you probably did fine today."
+- **first seconds:** at the glass, hands together: "Tell me it's still dark. ...Please." (the viewer can see the sun up behind him).
+- **prop:** none; the window (the sun already up, climbing the whole episode).
+- **tension:** strong, FEAR: will he turn round; when he lifts his arms, will it still follow them? It climbs on its own, past his hands.
+- **visual:** one continuous shot; the sun behind him before he knows; his slow turn; arms up, useless, shaking; in on his eyes going dark.
+- **dread:** yes (Chapter 3's second). Lead feeling: FEAR. Feel for Nigel: the viewer sees it first and wants to tell him; then he is lost.
+- **hook:** "I don't know what I'm for, then." *Admission.*
+- **four elements:** C "Tell me it's still dark." · R the turn · E flat, quietly frightening · T will his hands still do anything?
+- **cover:** 25.5 s (turned to the window, looking up at the sun).
+- **voice:** voiced 2026-12-16 the old way (Roboto, eleven_v3, no accent tag).
+- **script:** Hello? ...Is anyone out there? ...Tell me it's still dark. ...Please. ...I fell asleep. I didn't lift it. ...Don't tell me. I'll look. ...It's up. ...It came up without me. ...It doesn't even need my hands. ...It never did. ...Every morning. All of it. ...Something you're sure would fall apart without you probably did fine today. ...I don't know what I'm for, then.
+
+### D71 · resting · "Watching it" (sun 4/4, freedom; the arc ends) · 2026-12-20 (Sun) · 62.1 s
+- **idea:** there's probably something you hold up every day that would come up anyway; you'd get to watch it.
+- **you:** strong. "There's probably something you hold up every day that would come up anyway. ...You'd get to watch it. ...Your hands are still under you. ...Aren't they."
+- **first seconds:** sitting down on his hands, facing the dark window: "Sit on your hands. Like me."
+- **prop:** none; the window (the sun comes up on its own).
+- **tension:** medium–strong, LOVE: will his hands stay down while the sun sticks at the bottom edge? They twitch twice and stay; it clears on its own.
+- **visual:** one continuous shot; him on his hands under the window; the sun's edge sticking; the light coming in over him.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: he gets to watch, and it's the first thing he's ever just watched.
+- **hook:** "Your hands are still under you. ...Aren't they." *Caught.*
+- **four elements:** C "Sit on your hands. Like me." · R the test · E tender, strained, warm · T will his hands stay down?
+- **cover:** 32.0 s (sitting on his hands, the sun's edge in the window).
+- **voice:** voiced 2026-12-16 the old way (Roboto, eleven_v3, no accent tag).
+- **script:** Hello? Is anyone out there? Sit on your hands. Like me. ...It's nearly time. ...It comes up on its own. I found that out yesterday. ...I've never once watched it. I was always too busy holding it up. ...There. ...Don't help it. ...It's heavy, not doing it. ...Look at that. ...There's probably something you hold up every day that would come up anyway. ...You'd get to watch it. ...Your hands are still under you. ...Aren't they.

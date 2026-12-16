@@ -1,0 +1,317 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.484,
+  "end": 0.72
+ },
+ {
+  "text": "Is",
+  "start": 0.98,
+  "end": 1.75
+ },
+ {
+  "text": "anyone",
+  "start": 1.796,
+  "end": 2.07
+ },
+ {
+  "text": "out",
+  "start": 2.13,
+  "end": 2.31
+ },
+ {
+  "text": "there?",
+  "start": 2.35,
+  "end": 2.71
+ },
+ {
+  "text": "Tell",
+  "start": 3.01,
+  "end": 3.7
+ },
+ {
+  "text": "me",
+  "start": 3.753,
+  "end": 3.86
+ },
+ {
+  "text": "it's",
+  "start": 3.913,
+  "end": 4.1
+ },
+ {
+  "text": "still",
+  "start": 4.167,
+  "end": 4.5
+ },
+ {
+  "text": "dark.",
+  "start": 4.612,
+  "end": 5.14
+ },
+ {
+  "text": "Please.",
+  "start": 5.36,
+  "end": 6.87
+ },
+ {
+  "text": "I",
+  "start": 9.73,
+  "end": 10.33
+ },
+ {
+  "text": "fell",
+  "start": 10.394,
+  "end": 10.65
+ },
+ {
+  "text": "asleep.",
+  "start": 10.764,
+  "end": 11.69
+ },
+ {
+  "text": "I",
+  "start": 12.69,
+  "end": 13.09
+ },
+ {
+  "text": "didn't",
+  "start": 13.138,
+  "end": 13.49
+ },
+ {
+  "text": "lift",
+  "start": 13.57,
+  "end": 13.89
+ },
+ {
+  "text": "it.",
+  "start": 13.997,
+  "end": 14.37
+ },
+ {
+  "text": "Don't",
+  "start": 16.806,
+  "end": 16.91
+ },
+ {
+  "text": "tell",
+  "start": 16.974,
+  "end": 17.23
+ },
+ {
+  "text": "me.",
+  "start": 17.363,
+  "end": 17.71
+ },
+ {
+  "text": "I'll",
+  "start": 19.67,
+  "end": 20.11
+ },
+ {
+  "text": "look.",
+  "start": 20.206,
+  "end": 20.67
+ },
+ {
+  "text": "It's",
+  "start": 23.97,
+  "end": 24.76
+ },
+ {
+  "text": "up.",
+  "start": 24.893,
+  "end": 25.48
+ },
+ {
+  "text": "It",
+  "start": 27.94,
+  "end": 28.53
+ },
+ {
+  "text": "came",
+  "start": 28.61,
+  "end": 28.93
+ },
+ {
+  "text": "up",
+  "start": 28.983,
+  "end": 29.09
+ },
+ {
+  "text": "without",
+  "start": 29.15,
+  "end": 29.57
+ },
+ {
+  "text": "me.",
+  "start": 29.65,
+  "end": 29.97
+ },
+ {
+  "text": "It",
+  "start": 31.87,
+  "end": 32.49
+ },
+ {
+  "text": "doesn't",
+  "start": 32.543,
+  "end": 32.89
+ },
+ {
+  "text": "even",
+  "start": 32.938,
+  "end": 33.13
+ },
+ {
+  "text": "need",
+  "start": 33.194,
+  "end": 33.45
+ },
+ {
+  "text": "my",
+  "start": 33.53,
+  "end": 33.69
+ },
+ {
+  "text": "hands.",
+  "start": 33.823,
+  "end": 34.65
+ },
+ {
+  "text": "It",
+  "start": 38.53,
+  "end": 39.15
+ },
+ {
+  "text": "never",
+  "start": 39.217,
+  "end": 39.55
+ },
+ {
+  "text": "did.",
+  "start": 39.65,
+  "end": 40.19
+ },
+ {
+  "text": "Every",
+  "start": 42.65,
+  "end": 43.49
+ },
+ {
+  "text": "morning.",
+  "start": 43.56,
+  "end": 44.45
+ },
+ {
+  "text": "All",
+  "start": 45.91,
+  "end": 46.59
+ },
+ {
+  "text": "of",
+  "start": 46.67,
+  "end": 46.83
+ },
+ {
+  "text": "it.",
+  "start": 46.937,
+  "end": 47.31
+ },
+ {
+  "text": "Something",
+  "start": 49.09,
+  "end": 50.22
+ },
+ {
+  "text": "you're",
+  "start": 50.26,
+  "end": 50.54
+ },
+ {
+  "text": "sure",
+  "start": 50.604,
+  "end": 50.86
+ },
+ {
+  "text": "would",
+  "start": 50.887,
+  "end": 51.02
+ },
+ {
+  "text": "fall",
+  "start": 51.084,
+  "end": 51.34
+ },
+ {
+  "text": "apart",
+  "start": 51.407,
+  "end": 51.74
+ },
+ {
+  "text": "without",
+  "start": 51.8,
+  "end": 52.22
+ },
+ {
+  "text": "you",
+  "start": 52.34,
+  "end": 52.7
+ },
+ {
+  "text": "probably",
+  "start": 52.824,
+  "end": 53.82
+ },
+ {
+  "text": "did",
+  "start": 53.88,
+  "end": 54.06
+ },
+ {
+  "text": "fine",
+  "start": 54.156,
+  "end": 54.54
+ },
+ {
+  "text": "today.",
+  "start": 54.633,
+  "end": 55.18
+ },
+ {
+  "text": "I",
+  "start": 58.341,
+  "end": 58.354
+ },
+ {
+  "text": "don't",
+  "start": 58.394,
+  "end": 58.674
+ },
+ {
+  "text": "know",
+  "start": 58.706,
+  "end": 58.834
+ },
+ {
+  "text": "what",
+  "start": 58.882,
+  "end": 59.074
+ },
+ {
+  "text": "I'm",
+  "start": 59.114,
+  "end": 59.234
+ },
+ {
+  "text": "for,",
+  "start": 59.314,
+  "end": 59.634
+ },
+ {
+  "text": "then.",
+  "start": 59.714,
+  "end": 60.274
+ }
+]
