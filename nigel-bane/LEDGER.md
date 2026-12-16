@@ -73,6 +73,7 @@ Update after every episode. "Tally" = marks on the wall at the END of the episod
 | 66 | DREAD: The last one (bricks 3) | `sealing` | 63.3s | IDEA (owner-approved script, 2026-12-14): the phone in your hand is your brick; somebody who loves you spent today looking at the back of it. Flat grey day. The wall is over his head; his whole face shows through the last gap. "Look at me. While you still can." "I used to only build it in my sleep. Now I do it awake. My hands just keep going." He fills the gap from behind, brick by brick. "Mine's bricks. Yours is the phone in your hand. You picked it up before you were properly awake today. At dinner. Just now." "Somebody who loves you probably spent part of today looking at the back of it." The last brick goes in over his eyes. | 66 (behind the wall) | – | – | flat grey | curious → melancholy → drifting → lonely → unease | **the bricks**: the gap at his face filled on camera | "...I can still see you. ...Just. ...There." |
 | 67 | Out (bricks 4, the wall comes down) | `crumbling` | 62.9s | IDEA (owner-approved script, 2026-12-14): taking it down is slower than putting it up; you have to mean every one. The sealed wall; three knocks from behind it knock one brick out; "Hello? Is anyone out there? ...Oh. There you are." "I've been in here a long time. Count them with me." One brick out per count, One to Five, his face coming through. "Taking it down is slower than putting it up. One at a time, and you have to mean every one." "Come on." — the wall comes down toward us; he's standing in the room, sun in the window. "You won't take yours down in one go either. Put your phone down for tonight." | 67 | – | – | day, sun | curious → awe → melancholy → unease → awe → warm | **the bricks leave on camera (the arc ends)** | "...I'll still be here tomorrow." |
 | 68 | Raising the sun (sun 1/4) | `lifting` | 66.6s | IDEA: the routine you're sure everything depends on. Dawn, the window dark. "Help me. Hands up. Like this. Slowly." He lifts his arms and the sun comes up in the window with them. "Every morning I do this. If I don't, it doesn't come up. I've never missed one. Not once." It sticks near the bottom edge ("It's heavier in winter. ...Higher. ...Nearly."), clears it ("There."), and stays when he lowers his arms, shaking. "Now everyone gets a day." Then: "You've got one too. Something you do every morning so the day can start." | 68 | – | – | night → dawn → morning; the sun rises with his arms | curious → drifting → unease → awe → warm → uncanny | **the sun (raising-the-sun arc D68–71)**: no props; the window | "What do you think happens if you don't?" |
+| 69 | Skips it (sun 2/4) | `relenting` | 63.0s | IDEA: you've probably done something every day for years and never once skipped it; you've never checked what happens if you do. Morning, but the window is still dark. He sits on the floor hugging his knees: "Sit down with me. ...Don't let me get up." "It's morning. It should be up by now. I didn't lift it today. ...My arms are so tired. ...I just want to know. If I don't, does it come up on its own?" It stays dark ("Still dark."). To us: "What happens if you skip it tomorrow? ...You don't know. ...You've never checked." "I can't. ...I can't leave it." He gets up and lifts it, shaking: "Up. ...There." | 69 | – | – | dark morning, stars; the sun only comes up when he lifts | curious → drifting → melancholy → unease → uncanny → unease → awe | the sun (raising-the-sun arc D68–71): no props; the window | "Up. ...There." |
 
 ## Monetisation status (TikTok Creator Rewards; targets in BIBLE.md "The goal")
 Views come from the engagement reviews. The user tracks followers in TikTok's app; don't ask for them. AI label: never
@@ -165,6 +166,7 @@ emotional colour, or the tension mechanism (BIBLE.md, "The four required element
 | 66 | "Look at me. While you still can." | the phone in your hand, and who it shuts out | flat, quietly frightening | FEAR: he fills the last gap; will he close it? He does |
 | 67 | "Count them with me." | putting the phone down | warm, relieved | LOVE: will the wall come down? One brick per count, then all of it |
 | 68 | "Help me. Hands up. Like this. Slowly." | the morning routine you think holds your day up | sincere, strained, then warm | will the sun come up? It sticks, then clears |
+| 69 | "Sit down with me. Don't let me get up." | the thing you've never once skipped | tired, uneasy | FEAR (Nigel at stake): the window stays dark; how long can he leave it? He can't; he lifts it, shaking |
 
 The planned C and T for D26–60 are in BIBLE.md, Chapter 2. Copy each one here when its episode is made, noting any
 change.
@@ -220,6 +222,7 @@ with "you do this too" plus a list, and seven of the eight ended on an aphorism 
 | 66 | caught ("You picked it up before you were properly awake today. At dinner. Just now.") | action (the last brick; "...There.") | yes ("probably") |
 | 67 | the test (you count with him) | instruction ("Put your phone down for tonight. ...I'll still be here tomorrow.") | yes |
 | 68 | the turn ("You've got one too.") | question ("What do you think happens if you don't?") | yes (a question) |
+| 69 | the question ("What happens if you skip it tomorrow?", silence) | action ("Up. ...There.") | yes ("probably"; "You've never checked" sits under it) |
 
 ## Upcoming
 **Re-synced to BIBLE.md on 2026-11-12 (user):** every episode belongs to an arc of 3–5 days in a row; nothing from
@@ -387,6 +390,7 @@ about or fond of. "Hope" is where Nigel is: steady, shaken, lost, back. Rows mar
 | 66 | FEAR | Nigel loses hope (dread day) | Nigel (sealing himself in) | lost | looks at him while they can |
 | 67 | LOVE | he gets back to us | Nigel (walled in) | back | counts the bricks out with him |
 | 68 | LOVE (with unease) | Nigel straining for everyone | Nigel (the sun, his arms) | steady | lifts with him |
+| 69 | FEAR | Nigel exhausted, can't let himself rest | Nigel (his arms; the dark window) | shaken | sits down with him |
 
 Run D54–60: 4 LOVE-led, 2 FEAR-led, 1 both.
 
@@ -435,6 +439,7 @@ loss / letting go / last times at most one arc in three. Add a row for every epi
 | 66 | habit: the phone | someone has been looking at the back of it |
 | 67 | habit: the phone | taking it down, one at a time, meaning it |
 | 68 | routine / Sisyphus | the thing you do every morning so the day can start |
+| 69 | routine / Sisyphus | you've never checked what happens if you skip it |
 
 **D43–48 in hindsight:** the lamp was one prop, but the themes wandered (healing, holding on, strangers, kindness,
 last times, the dead), and four of D41–48 were loss. From D49 the theme stays put for the whole arc.

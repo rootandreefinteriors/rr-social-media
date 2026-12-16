@@ -886,3 +886,17 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **hook:** "What do you think happens if you don't?"
 - **cover:** 44.5 s (arms up, the sun clearing the bottom of the window).
 - **script:** Hello? Is anyone out there? Help me. Hands up. Like this. Slowly. ...Every morning I do this. If I don't, it doesn't come up. ...I've never missed one. Not once. ...It's heavier in winter. ...Higher. ...Nearly. ...There. ...Now everyone gets a day. ...You've got one too. Something you do every morning so the day can start. ...What do you think happens if you don't?
+
+### D69 · relenting · "Skips it" (sun 2/4) · 2026-12-18 (Fri) · 63.0 s
+- **idea:** you've probably done something every day for years and never once skipped it; you've never checked what happens if you do.
+- **you:** strong. "You've probably done something every day for years. Never once skipped it. ...What happens if you skip it tomorrow? ...You don't know. ...You've never checked."
+- **first seconds:** sitting down on the floor, hugging his knees: "Sit down with me. ...Don't let me get up."
+- **prop:** none; the window (dark past morning; the sun only rises when he lifts it).
+- **tension:** medium–strong, FEAR (Nigel at stake): how long can he leave it? He fidgets, holds out, breaks: "I can't. ...I can't leave it."
+- **visual:** one continuous shot; him hugging his knees under the dark window; a push toward the dark window; he stands and lifts, shaking; the sun's edge rises and clears.
+- **dread:** no. Lead feeling: FEAR. Feel for Nigel: his exhaustion, and that he can't let himself rest.
+- **hook:** "Up. ...There." *Action.*
+- **four elements:** C "Sit down with me. Don't let me get up." · R the question · E tired, uneasy · T how long can he leave it?
+- **cover:** 29.5 s (hugging his knees under the dark window, eyes on us).
+- **voice:** voiced 2026-12-16 the old way (Roboto, eleven_v3, no accent tag).
+- **script:** Hello? Is anyone out there? Sit down with me. ...Don't let me get up. ...It's morning. It should be up by now. I didn't lift it today. ...My arms are so tired. ...I just want to know. If I don't, does it come up on its own? ...It's still dark. ...Still dark. ...You've probably done something every day for years. Never once skipped it. ...What happens if you skip it tomorrow? ...You don't know. ...You've never checked. ...I can't. ...I can't leave it. ...Up. ...There.
