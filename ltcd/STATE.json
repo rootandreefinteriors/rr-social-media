@@ -1,31 +1,32 @@
 {
   "show": "let the comments decide",
-  "day": 54,
+  "day": 55,
   "last_episode": {
-    "day": 54,
-    "type": "waiting",
-    "folder": "episodes/ep054",
-    "video": "videos/day054.mp4",
-    "posted_at": "2026-12-15T19:00-05:00 (scheduled)",
+    "day": 55,
+    "type": "comment",
+    "folder": "episodes/ep055",
+    "video": "videos/day055.mp4",
+    "posted_at": "2026-12-16T19:00-05:00 (scheduled)",
     "buffer": {
-      "tiktok": "6b21917ef3e0f254b8fcde2e",
-      "instagram": "6b21918093c5b5ab8e4935c9"
+      "tiktok": "6b22e6223fa8ea8f4f442f02",
+      "instagram": "6b22e6246cc3958aef05d863"
     },
-    "note": "Buffer uses the commit-pinned raw URL @e905ebc (passed as video url)."
+    "note": "Buffer uses the commit-pinned raw URL @2b60dc2 (passed as video url)."
   },
-  "ask_since_day": 53,
-  "waiting_streak": 1,
+  "ask_since_day": 55,
+  "waiting_streak": 0,
   "world": {
-    "location": "ROCK BOTTOM (day 53): a cave deep under the Earth. ep053 bottom_world() at BX=320000000 (dark cave bands, stalactites, a pale light shaft from the hole far above centred on BX, dark stone floor, glowing blue crystals at BX-1300/-1150 and BX+1500/+1650); wooden ROCK BOTTOM sign at BX+820; his crater at BX+120 with every rock he ate scattered around it; the bib lies by the sign. He stands at BX-150 (the ask). Wears Bub's conductor's cap. S.floor=False.",
+    "location": "FLORIDA (day 55): ep055 florida() at FX=330000000 - sunny sky bands, the sun at FX-250, the sea from HORIZON=FLOOR_Y-560 to SHORE=FLOOR_Y-300; GRASS lawn for x<SANDX=FX+2700, SAND beach right of it. On the lawn: WELCOME TO FLORIDA / THE SUNSHINE STATE sign (FX-1350), the bank sign HUMIDITY 100% (FX-480), his SINKHOLE (FX), the pond (FX+1850) + pink plastic lawn flamingo (FX+2450), palms. On the beach: LAUNCH board reading LIFTOFF (FX+2900), palms; across the water the empty launch tower (FX+5100) with launch smoke hanging over the far shore. He stands on the beach at about FX+5200 (the ask), right of the gator's head. The folded lawn chair lies on the lawn at FX+1000. S.floor=False. No cap on him any more.",
     "companions": [
-      "HER (the little green alien with the pink bow, E48.alien s=1.25), the four grown kids (E51.kid ADULT) and JERRY (T. rex s=1.8) are UP TOP in the rock quarry on Earth (day 53) - they ate rocks too; he fell through the quarry floor and they're far above",
-      "left behind (never going back): the Earth town + his house (SOLD!), THE QUARRY (belt, GEOLOGISTS RECOMMEND sign), MOON PARK, the LUNAR ZEPHYR, BIG CITY, the backyard (TATER + TOT), the jet island, Mars"
+      "THE GATOR (ep055 gator(), s=1.25, green, yellow eyes, lies flat on the beach at G_BEACH=FX+4550 facing right) - wears Bub's conductor's cap now; chill, yawns, never hurt",
+      "HER (the little green alien with the pink bow), the four grown kids and JERRY (T. rex) are far away up in the rock quarry (day 53) - not here",
+      "left behind (never going back): ROCK BOTTOM, the Earth town + his house (SOLD!), THE QUARRY, MOON PARK, the LUNAR ZEPHYR, BIG CITY, the backyard (TATER + TOT), the jet island, Mars"
     ],
     "props": [
-      "day 53: Bub's conductor's cap still on his head",
-      "his bib (R) lies by the ROCK BOTTOM sign",
-      "a few hundred eaten rocks scattered around the crater at ROCK BOTTOM",
-      "the family photo (polaroid: HOME, Jerry photobombing) - back in the house up top"
+      "day 55: Bub's conductor's cap is on the GATOR's head (blown off him by the launch)",
+      "the striped lawn chair lies folded on the Florida lawn",
+      "the sinkhole stays in the lawn; the rocket is in space",
+      "left at ROCK BOTTOM: the bib, a few hundred rocks"
     ],
     "traits": [
       "beat the block game on hardcore with half a heart (day 4)",
@@ -64,7 +65,7 @@
       "everyone ate rocks (day 53): ran from the town to a ROCK QUARRY, the family + Jerry followed; GEOLOGISTS RECOMMEND 1 SMALL ROCK PER DAY; ate one - CRUNCH - one eyebrow up, BOOM; HER, the kids and Jerry (a whole boulder) ate one; bib from the hip, ate everything the quarry belt brought, faster and faster, belly full of rocks, ground cracking; a huge boulder, GULP; fell through the Earth (NEVER DIG STRAIGHT DOWN, a T. rex fossil, diamonds, the heat) and slammed into ROCK BOTTOM - every rock burst out of him, belly back to normal; one pebble followed him down, he ate it, eyebrow, BOOM. Looks normal."
     ],
     "notes": "Justin, 2026-11-09: his 11-08 note meant don't END episodes with new characters unless the comment asks for them. The girlfriend, baby and kitten are back as of day 18. The kitten doesn't need to ride on his head. | 2026-11-22: days 24-30 aired as 'day N · still waiting' re-posts of the day 23 video (those runs never committed state); the day count now follows the public captions (day 31).",
-    "sign_line": "STILL DOWN HERE."
+    "sign_line": null
   },
   "used_comments": [
     "Beat Mc in hardcore mode:)",
@@ -103,7 +104,8 @@
     "make one of them be interested in trains teust",
     "Have fun playing with the children and watch them grow up until they’re big enough that you have to say goodbye",
     "Everyone go to earth and leave a happy life",
-    "everyone eats rocks"
+    "everyone eats rocks",
+    "he goes to florida"
   ],
   "history": [
     {
@@ -345,6 +347,11 @@
       "day": 54,
       "type": "waiting",
       "summary": "No comments on the day 53 posts -> waiting episode at ROCK BOTTOM (ep053 cave frozen after the impact, cap on): holds the sign, writes STILL DOWN HERE. (21.0 s)"
+    },
+    {
+      "day": 55,
+      "type": "comment",
+      "summary": "TikTok @tac_zac2010 (0 likes): 'he goes to florida' -> ROCK BOTTOM: reads, runs out right; FLORIDA lawn: a SINKHOLE opens, he rises out deadpan, hops onto the grass; THE SUNSHINE TIMES: FLORIDA MAN CRAWLS OUT OF SINKHOLE; WELCOME TO FLORIDA; 98F -> HUMIDITY 100%, sweats buckets; bubbles, gator eyes surface; the gator crawls up to him, jaws wide... a yawn, flops down; FLORIDA MAN MAKES EYE CONTACT WITH GATOR; a rocket across the water; runs to the beach (gator follows), lawn chair from the hip; FLORIDA MAN BRINGS LAWN CHAIR TO ROCKET LAUNCH; countdown T-8, a seagull lands on his cap; LIFTOFF - the blast blows him, the chair and the cap off the beach; lands on the lawn, chair folds on him; watches the trail; the flat gator catches the cap; FLORIDA MAN LAUNCHED BY LAUNCH; ask on the beach (61.7 s)"
     }
   ]
 }
