@@ -1,29 +1,30 @@
 {
   "show": "let the comments decide",
-  "day": 58,
+  "day": 59,
   "last_episode": {
-    "day": 58,
+    "day": 59,
     "type": "comment",
-    "folder": "episodes/ep058",
-    "video": "videos/day058.mp4",
-    "posted_at": "2026-12-19T19:00-05:00 (scheduled)",
+    "folder": "episodes/ep059",
+    "video": "videos/day059.mp4",
+    "posted_at": "2026-12-20T19:00-05:00 (scheduled)",
     "buffer": {
-      "tiktok": "6b26db32c7a6e541bde4fb41",
-      "instagram": "6b26db34544619e160b8ba83"
+      "tiktok": "6b282cc3c7a6e541bd5c598e",
+      "instagram": "6b282cc88a72b0de190838e4"
     },
-    "note": "Buffer uses the commit-pinned raw URL @ca4a69a (passed as video url)."
+    "note": "Buffer uses the commit-pinned raw URL @64e2a26 (passed as video url)."
   },
-  "ask_since_day": 58,
+  "ask_since_day": 59,
   "waiting_streak": 0,
   "world": {
-    "location": "THE STEPS (day 58): ep058 steps_world() at SX=420000000 - a city plaza (pale paving, a green strip with round trees, grey city buildings behind, warm morning sky). Left to right: the glass ELEVATOR shaft (up into the sky) at SX-2600, the bronze fists-up statue on a stone plinth at SX-1500, the green THE STEPS / 72 STEPS plaque at SX-560, then the stone staircase from SX (130 steps, run 140, rise 80, handrail, a yellow HALFWAY sign at step 65) up through a cloud sea at ~8500 up to a landing with a balustrade post and a columned MUSEUM at the top, sunrise. The pigeon is on the plaza near the elevator. He stands at about SX-230 (the ask), at the bottom of the steps. S.floor=False. Plain white, just his curl.",
+    "location": "THE OFFICE (day 59): ep059 at OX=430000000 - beige wall, ceiling strip lights, grey carpet. Interview corner at OX-2000 (PC LOAD LETTER copier at IV_X-700, THE BOSS desk + big black swivel chair at IV_X+560). His CUBICLE at CUB_X=OX+3000: blue-grey partitions (top FLOOR_Y-900), clock at CUB_X+20 (reads 5:01), HANG IN THERE kitten poster at CUB_X-540, the paper tube from the ceiling at CUB_X-330. His NEW GUY desk is buried under a PAPER MOUNTAIN (ep059 paper_mountain(), CUB_X-1150..+1150, ~760 high) with a SUNDAY? sticky note on it. He stands at CUB_X+1150 (the ask), at the right foot of the mountain. S.floor=False. Plain white, just his curl.",
     "companions": [
-      "a grey city PIGEON (day 58) - lives on THE STEPS plaza, takes the elevator",
+      "the grey city PIGEON (day 58) - took the elevator up; it's THE BOSS now (tiny red tie, day 59), sits on top of the paper mountain in his cubicle",
       "THE GATOR (ep055 gator(), wears Bub's conductor's cap) stays on the FLORIDA beach - left behind",
       "HER (the little green alien with the pink bow), the four grown kids and JERRY (T. rex) are far away up in the rock quarry (day 53) - not here",
-      "left behind (never going back): IRON PIT (gym: cracked mirror, bent 500 bar, pink 1 LB, MASS shaker), SNATCHED WIGS (wig shop: bald foam heads, broken fan, torn MORE FUN poster), FLORIDA (gator, sinkhole, lawn chair), ROCK BOTTOM, the Earth town + his house (SOLD!), THE QUARRY, MOON PARK, the LUNAR ZEPHYR, BIG CITY, the backyard (TATER + TOT), the jet island, Mars"
+      "left behind (never going back): THE STEPS (plaza, 130 steps, elevator, statue), IRON PIT (gym: cracked mirror, bent 500 bar, pink 1 LB, MASS shaker), SNATCHED WIGS (wig shop: bald foam heads, broken fan, torn MORE FUN poster), FLORIDA (gator, sinkhole, lawn chair), ROCK BOTTOM, the Earth town + his house (SOLD!), THE QUARRY, MOON PARK, the LUNAR ZEPHYR, BIG CITY, the backyard (TATER + TOT), the jet island, Mars"
     ],
     "props": [
+      "day 59: got the job (HIRED), stamped every paper by 5:00 with a stamp from his hip; the OUT tower fell on him - his desk, the stamp and the SATURDAY? note are buried under the paper mountain in the cubicle; SUNDAY? note on top",
       "day 58: nothing broke - the steps, the HALFWAY sign, the statue and the elevator are all intact",
       "day 57: chugged a giant MASS protein shake, got huge (legs stayed sticks), pressed 500 overhead; legs folded, the bar slammed the floor, the air came out and he flew round the gym like a let-go balloon - back to a plain stick. The bent bar, the floor cracks, the cracked mirror and the empty shaker stay in the gym.",
       "left in the wig shop: the broken fan, the torn poster; left in Florida: the cap (on the gator)"
@@ -111,7 +112,8 @@
     "he goes to florida",
     "He gets a blond wig",
     "He goes to the gym",
-    "Do leg"
+    "Do leg",
+    "He gets a job"
   ],
   "history": [
     {
@@ -365,6 +367,7 @@
       "summary": "TikTok @parrothaircut (0 likes): 'He gets a blond wig' -> Florida beach: reads, eyes up to his curl (boing), runs out right; SNATCHED WIGS: skids in (door bell); tiny blond bob from the wall - perched, curl pokes out, tossed; beehive from the hip, 3 heads tall, sways, crashes; spotlight: THE ONE under a glass dome, he wears it (long blond hair); BLONDES HAVE MORE FUN poster, no fun; box fan from the hip: LOW slow-mo shampoo-ad hair flip + tiny smile; MED/HIGH/HURRICANE: wigs fly, poster tears, door bangs open, he clamps his wig, slides and is blown off his feet toward the door; fan smokes and BLOWS UP; every wig rains down = giant MEGA-WIG; torn poster MORE FUN, real smile; flip wobble; the broken fan's last puff floats the mega-wig out the door (snatched), curl springs back; ask in the shop (60.7 s)"
     },
     "day 57 (comment): @parrothaircut 'He goes to the gym' - shake, montage, 500 overhead, skipped leg day, balloon deflate; lives in the IRON PIT gym.",
-    "day 58 (comment): IG ariuk.0313 'Do leg' - ran out of the gym to THE STEPS (72 STEPS, really ~130 into the clouds), accelerating climb, arms up at sunrise, jelly legs, tumbled all the way down, the pigeon took the elevator; lives at THE STEPS."
+    "day 58 (comment): IG ariuk.0313 'Do leg' - ran out of the gym to THE STEPS (72 STEPS, really ~130 into the clouds), accelerating climb, arms up at sunrise, jelly legs, tumbled all the way down, the pigeon took the elevator; lives at THE STEPS.",
+    "day 59 (comment): TikTok @parrothaircut 'He gets a job' - ran out of THE STEPS to an office; the boss chair spun round: the pigeon in a tie, HIRED; stamped a paper tower faster and faster, last stamp at 5:00; SATURDAY? note; slumped on the OUT tower, buried in a paper mountain; the pigeon dropped SUNDAY?; lives in THE OFFICE cubicle."
   ]
 }
