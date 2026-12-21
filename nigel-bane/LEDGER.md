@@ -413,6 +413,14 @@ written, and a new arc, the falling star (D75–78)**, theme *the same wish*. Ch
 D70). Variation flags to avoid next: example lists (D66, D72, D73), the same R move inside an arc (turn/test,
 D68–73). **D79 onward still needs a bank.**
 
+**2026-12-21 (cloud run, production):** Buffer was covered through D73 (Dec 22). Made D74 `wintering` (the cricket
+leaves through the gap and sings from outside; the cricket arc ends), D75 `recurring`, D76 `trailing` (Christmas
+night), D77 `missing` (he loses hope) and D78 `confiding` (he tells us his wish; the falling-star arc ends; the room
+is empty again). Five takes voiced the old way (~1,400 credits), word timings from the takes themselves. New engine
+helper `engine/star.py` (the falling star, drawn through `window_hook`). D74–76 scheduled (Dec 23–25); D77–78 saved as
+dated drafts (Dec 26–27) because Buffer's 10 scheduled slots are full. **Next to make: D79**, the start of a new arc;
+**D79 on needs a bank** (Chapter 3 runs to D90; landing: he chooses the repeating day anyway; gold eyes ~D84–88).
+
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,
 "The viewer and Nigel"). Add a row for every episode from D54. "At stake" is the living thing the viewer is worried
