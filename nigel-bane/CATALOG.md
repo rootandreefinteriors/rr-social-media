@@ -973,3 +973,33 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 37.0 s (lying beside the cricket, eyes open).
 - **voice:** voiced 2026-12-21 the old way (Roboto, eleven_v3, no accent tag, one take).
 - **script:** Hello? Is anyone out there? ...Help me find it. ...Along the floor. ...There's a cricket that lives in here. By the gap in the corner. It sings every night. ...It didn't, tonight. ...It's so cold. Look at the window. ...There. ...It's not moving. ...Come on. Little one. Warm up. ...It moved. ...It's going. ...Back through the gap. ...Outside. ...It's still singing. ...It sang to me every night. It never knew I was here. ...Who got you through the worst of it? ...Just by being around. ...Do they know? ...Thank you.
+
+### D75 · recurring · "Same second" (star 1/4, arrival) · 2026-12-24 (Thu) · 65.9 s
+- **idea:** you've probably made the same wish for years; you might not even want it anymore.
+- **you:** strong. "Like the last time you blew out candles. ...You probably didn't decide what to wish for. ...It was already there."
+- **first seconds:** under the window, finger pointed up at it, counting down: "Count it down with me. ...From five."
+- **prop:** the falling star (D75–78): a short bright streak across the window at the same second every night; new to the show.
+- **tension:** medium, LOVE with unease: will it come on "one"? It does, exactly (the exactness is the eerie part).
+- **visual:** one continuous shot; wide on him and the window for the count; a drift up toward the window; a slow push in to his face for the line; out to the empty window at the end. Signature visual: the falling star.
+- **dread:** no. Lead feeling: LOVE (with unease). Feel for Nigel: how much he wants his wish, and that he won't say it.
+- **sound:** no featured sound; the silence after "One.".
+- **hook:** "Is it still the one you want?" *Question.*
+- **four elements:** C "Count it down with me." · R one scene · E eerie, wistful · T will it come on "one"?
+- **cover:** 17.2 s (pointing up, the star in the window).
+- **voice:** voiced 2026-12-21 the old way (Roboto, eleven_v3, no accent tag, one take).
+- **script:** Hello? Is anyone out there? ...Count it down with me. ...From five. ...Five. ...Four. ...Three. ...Two. ...One. ...There. ...Every night. Same second. Same corner of the window. ...A falling star. ...And every night, I make the same wish. ...I won't tell you what. If I say it, it doesn't count. ...I've made it so many times, I don't even think anymore. It's just there. ...Like the last time you blew out candles. ...You probably didn't decide what to wish for. ...It was already there. ...You've probably made the same wish for years. ...You might not even want it anymore. ...Is it still the one you want?
+
+### D76 · trailing · "Tonight it's yours" (star 2/4; Christmas night) · 2026-12-25 (Fri) · 66.5 s
+- **idea:** somebody has probably wished for you, and never told you.
+- **you:** strong. "Somebody has probably done that for you. Wished for you, on a candle, or a star. ...And never told you."
+- **first seconds:** turning up to the window, then to us: "Close your eyes when I say. ...Tonight, it's yours."
+- **prop:** the falling star (D75–78); it crosses on "Now." behind him and he doesn't look at it.
+- **tension:** medium, LOVE: will he spend tonight's wish on himself? Hands together, eyes shut, facing us: "I made one too. ...Not for me. ...For you."
+- **visual:** one continuous shot; him with the window behind for the star; a push in on his shut eyes; closer for the line.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: he gives away the one thing he has. Airs on Christmas night without naming it.
+- **sound:** one whispered stretch ("Make one."); a held silence for the star.
+- **hook:** "You opened them early. ...Didn't you." *Caught.*
+- **four elements:** C "Close your eyes when I say." · R someone else · E tender, hushed · T will he spend it on himself?
+- **cover:** 44.6 s (close, warm eyes, after the wish).
+- **voice:** voiced 2026-12-21 the old way (Roboto, eleven_v3, no accent tag, one take).
+- **script:** Hello? Is anyone out there? ...Close your eyes when I say. ...Tonight, it's yours. ...There's a falling star. It comes past my window at the same second, every night. I always wish on it. ...Tonight, you can have it. ...It's nearly time. ...Close them. ...Now. ...Make one. ...I made one too. ...Not for me. ...For you. ...You'll never know what it was. ...Somebody has probably done that for you. Wished for you, on a candle, or a star. ...And never told you. ...You opened them early. ...Didn't you.

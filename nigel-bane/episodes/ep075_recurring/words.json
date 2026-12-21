@@ -1,0 +1,532 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.369,
+  "end": 0.56
+ },
+ {
+  "text": "Is",
+  "start": 1.013,
+  "end": 1.52
+ },
+ {
+  "text": "anyone",
+  "start": 1.577,
+  "end": 1.92
+ },
+ {
+  "text": "out",
+  "start": 1.98,
+  "end": 2.16
+ },
+ {
+  "text": "there?",
+  "start": 2.213,
+  "end": 2.48
+ },
+ {
+  "text": "Count",
+  "start": 3.47,
+  "end": 3.78
+ },
+ {
+  "text": "it",
+  "start": 3.833,
+  "end": 3.94
+ },
+ {
+  "text": "down",
+  "start": 4.02,
+  "end": 4.34
+ },
+ {
+  "text": "with",
+  "start": 4.372,
+  "end": 4.5
+ },
+ {
+  "text": "me.",
+  "start": 4.607,
+  "end": 4.9
+ },
+ {
+  "text": "From",
+  "start": 5.92,
+  "end": 6.17
+ },
+ {
+  "text": "five.",
+  "start": 6.33,
+  "end": 7.05
+ },
+ {
+  "text": "Five.",
+  "start": 7.97,
+  "end": 8.66
+ },
+ {
+  "text": "Four.",
+  "start": 9.49,
+  "end": 10.05
+ },
+ {
+  "text": "Three.",
+  "start": 11.01,
+  "end": 11.64
+ },
+ {
+  "text": "Two.",
+  "start": 12.46,
+  "end": 12.99
+ },
+ {
+  "text": "One.",
+  "start": 13.89,
+  "end": 14.41
+ },
+ {
+  "text": "There.",
+  "start": 16.59,
+  "end": 17.63
+ },
+ {
+  "text": "Every",
+  "start": 18.05,
+  "end": 18.35
+ },
+ {
+  "text": "night.",
+  "start": 18.43,
+  "end": 18.99
+ },
+ {
+  "text": "Same",
+  "start": 19.95,
+  "end": 20.21
+ },
+ {
+  "text": "second.",
+  "start": 20.324,
+  "end": 21.09
+ },
+ {
+  "text": "Same",
+  "start": 21.95,
+  "end": 22.21
+ },
+ {
+  "text": "corner",
+  "start": 22.279,
+  "end": 22.69
+ },
+ {
+  "text": "of",
+  "start": 22.743,
+  "end": 22.85
+ },
+ {
+  "text": "the",
+  "start": 22.89,
+  "end": 23.01
+ },
+ {
+  "text": "window.",
+  "start": 23.09,
+  "end": 23.73
+ },
+ {
+  "text": "A",
+  "start": 24.65,
+  "end": 24.7
+ },
+ {
+  "text": "falling",
+  "start": 24.77,
+  "end": 25.26
+ },
+ {
+  "text": "star.",
+  "start": 25.388,
+  "end": 25.98
+ },
+ {
+  "text": "And",
+  "start": 26.92,
+  "end": 27.01
+ },
+ {
+  "text": "every",
+  "start": 27.063,
+  "end": 27.33
+ },
+ {
+  "text": "night,",
+  "start": 27.41,
+  "end": 27.89
+ },
+ {
+  "text": "I",
+  "start": 28.05,
+  "end": 28.21
+ },
+ {
+  "text": "make",
+  "start": 28.258,
+  "end": 28.45
+ },
+ {
+  "text": "the",
+  "start": 28.51,
+  "end": 28.69
+ },
+ {
+  "text": "same",
+  "start": 28.77,
+  "end": 29.09
+ },
+ {
+  "text": "wish.",
+  "start": 29.186,
+  "end": 29.65
+ },
+ {
+  "text": "I",
+  "start": 30.11,
+  "end": 30.61
+ },
+ {
+  "text": "won't",
+  "start": 30.67,
+  "end": 31.01
+ },
+ {
+  "text": "tell",
+  "start": 31.042,
+  "end": 31.17
+ },
+ {
+  "text": "you",
+  "start": 31.19,
+  "end": 31.25
+ },
+ {
+  "text": "what.",
+  "start": 31.33,
+  "end": 31.81
+ },
+ {
+  "text": "If",
+  "start": 32.6,
+  "end": 32.69
+ },
+ {
+  "text": "I",
+  "start": 32.77,
+  "end": 32.85
+ },
+ {
+  "text": "say",
+  "start": 32.93,
+  "end": 33.17
+ },
+ {
+  "text": "it,",
+  "start": 33.25,
+  "end": 33.65
+ },
+ {
+  "text": "it",
+  "start": 33.703,
+  "end": 33.81
+ },
+ {
+  "text": "doesn't",
+  "start": 33.85,
+  "end": 34.21
+ },
+ {
+  "text": "count.",
+  "start": 34.29,
+  "end": 34.77
+ },
+ {
+  "text": "I've",
+  "start": 35.746,
+  "end": 35.926
+ },
+ {
+  "text": "made",
+  "start": 35.974,
+  "end": 36.166
+ },
+ {
+  "text": "it",
+  "start": 36.219,
+  "end": 36.326
+ },
+ {
+  "text": "so",
+  "start": 36.433,
+  "end": 36.646
+ },
+ {
+  "text": "many",
+  "start": 36.694,
+  "end": 36.886
+ },
+ {
+  "text": "times,",
+  "start": 37.019,
+  "end": 37.846
+ },
+ {
+  "text": "I",
+  "start": 38.166,
+  "end": 38.486
+ },
+ {
+  "text": "don't",
+  "start": 38.526,
+  "end": 38.726
+ },
+ {
+  "text": "even",
+  "start": 38.774,
+  "end": 38.966
+ },
+ {
+  "text": "think",
+  "start": 39.046,
+  "end": 39.446
+ },
+ {
+  "text": "anymore.",
+  "start": 39.526,
+  "end": 40.166
+ },
+ {
+  "text": "It's",
+  "start": 41.05,
+  "end": 41.206
+ },
+ {
+  "text": "just",
+  "start": 41.334,
+  "end": 41.846
+ },
+ {
+  "text": "there.",
+  "start": 42.68,
+  "end": 43.206
+ },
+ {
+  "text": "Like",
+  "start": 44.16,
+  "end": 44.316
+ },
+ {
+  "text": "the",
+  "start": 44.356,
+  "end": 44.476
+ },
+ {
+  "text": "last",
+  "start": 44.556,
+  "end": 44.876
+ },
+ {
+  "text": "time",
+  "start": 44.956,
+  "end": 45.276
+ },
+ {
+  "text": "you",
+  "start": 45.336,
+  "end": 45.516
+ },
+ {
+  "text": "blew",
+  "start": 45.564,
+  "end": 45.756
+ },
+ {
+  "text": "out",
+  "start": 45.816,
+  "end": 45.996
+ },
+ {
+  "text": "candles.",
+  "start": 46.096,
+  "end": 46.876
+ },
+ {
+  "text": "You",
+  "start": 47.216,
+  "end": 47.846
+ },
+ {
+  "text": "probably",
+  "start": 47.917,
+  "end": 48.486
+ },
+ {
+  "text": "didn't",
+  "start": 48.534,
+  "end": 48.806
+ },
+ {
+  "text": "decide",
+  "start": 48.886,
+  "end": 49.366
+ },
+ {
+  "text": "what",
+  "start": 49.414,
+  "end": 49.606
+ },
+ {
+  "text": "to",
+  "start": 49.659,
+  "end": 49.766
+ },
+ {
+  "text": "wish",
+  "start": 49.83,
+  "end": 50.086
+ },
+ {
+  "text": "for.",
+  "start": 50.186,
+  "end": 50.646
+ },
+ {
+  "text": "It",
+  "start": 51.58,
+  "end": 51.626
+ },
+ {
+  "text": "was",
+  "start": 51.666,
+  "end": 51.786
+ },
+ {
+  "text": "already",
+  "start": 51.836,
+  "end": 52.186
+ },
+ {
+  "text": "there.",
+  "start": 52.266,
+  "end": 52.826
+ },
+ {
+  "text": "You've",
+  "start": 53.77,
+  "end": 53.936
+ },
+ {
+  "text": "probably",
+  "start": 53.998,
+  "end": 54.496
+ },
+ {
+  "text": "made",
+  "start": 54.56,
+  "end": 54.816
+ },
+ {
+  "text": "the",
+  "start": 54.856,
+  "end": 54.976
+ },
+ {
+  "text": "same",
+  "start": 55.072,
+  "end": 55.456
+ },
+ {
+  "text": "wish",
+  "start": 55.52,
+  "end": 55.776
+ },
+ {
+  "text": "for",
+  "start": 55.836,
+  "end": 56.016
+ },
+ {
+  "text": "years.",
+  "start": 56.136,
+  "end": 56.816
+ },
+ {
+  "text": "You",
+  "start": 57.216,
+  "end": 57.826
+ },
+ {
+  "text": "might",
+  "start": 57.866,
+  "end": 58.066
+ },
+ {
+  "text": "not",
+  "start": 58.126,
+  "end": 58.306
+ },
+ {
+  "text": "even",
+  "start": 58.354,
+  "end": 58.546
+ },
+ {
+  "text": "want",
+  "start": 58.626,
+  "end": 58.946
+ },
+ {
+  "text": "it",
+  "start": 58.999,
+  "end": 59.106
+ },
+ {
+  "text": "anymore.",
+  "start": 59.176,
+  "end": 59.906
+ },
+ {
+  "text": "Is",
+  "start": 60.939,
+  "end": 60.966
+ },
+ {
+  "text": "it",
+  "start": 61.019,
+  "end": 61.126
+ },
+ {
+  "text": "still",
+  "start": 61.193,
+  "end": 61.526
+ },
+ {
+  "text": "the",
+  "start": 61.566,
+  "end": 61.686
+ },
+ {
+  "text": "one",
+  "start": 61.746,
+  "end": 61.926
+ },
+ {
+  "text": "you",
+  "start": 61.966,
+  "end": 62.086
+ },
+ {
+  "text": "want?",
+  "start": 62.182,
+  "end": 62.646
+ }
+]
