@@ -1,0 +1,452 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.369,
+  "end": 1.07
+ },
+ {
+  "text": "Is",
+  "start": 1.49,
+  "end": 1.59
+ },
+ {
+  "text": "anyone",
+  "start": 1.636,
+  "end": 1.91
+ },
+ {
+  "text": "out",
+  "start": 1.97,
+  "end": 2.15
+ },
+ {
+  "text": "there?",
+  "start": 2.203,
+  "end": 2.55
+ },
+ {
+  "text": "Keep",
+  "start": 3.49,
+  "end": 3.69
+ },
+ {
+  "text": "watching",
+  "start": 3.743,
+  "end": 4.17
+ },
+ {
+  "text": "the",
+  "start": 4.19,
+  "end": 4.25
+ },
+ {
+  "text": "window.",
+  "start": 4.319,
+  "end": 4.89
+ },
+ {
+  "text": "Tell",
+  "start": 5.81,
+  "end": 5.92
+ },
+ {
+  "text": "me",
+  "start": 6.0,
+  "end": 6.16
+ },
+ {
+  "text": "if",
+  "start": 6.213,
+  "end": 6.32
+ },
+ {
+  "text": "you",
+  "start": 6.34,
+  "end": 6.4
+ },
+ {
+  "text": "see",
+  "start": 6.48,
+  "end": 6.72
+ },
+ {
+  "text": "it.",
+  "start": 6.8,
+  "end": 7.12
+ },
+ {
+  "text": "A",
+  "start": 7.62,
+  "end": 8.07
+ },
+ {
+  "text": "falling",
+  "start": 8.13,
+  "end": 8.55
+ },
+ {
+  "text": "star",
+  "start": 8.63,
+  "end": 8.95
+ },
+ {
+  "text": "comes",
+  "start": 9.03,
+  "end": 9.43
+ },
+ {
+  "text": "past,",
+  "start": 9.558,
+  "end": 10.23
+ },
+ {
+  "text": "at",
+  "start": 11.11,
+  "end": 11.16
+ },
+ {
+  "text": "the",
+  "start": 11.2,
+  "end": 11.32
+ },
+ {
+  "text": "same",
+  "start": 11.4,
+  "end": 11.72
+ },
+ {
+  "text": "second,",
+  "start": 11.8,
+  "end": 12.36
+ },
+ {
+  "text": "every",
+  "start": 12.467,
+  "end": 13.0
+ },
+ {
+  "text": "night.",
+  "start": 13.08,
+  "end": 13.64
+ },
+ {
+  "text": "I",
+  "start": 14.16,
+  "end": 14.55
+ },
+ {
+  "text": "make",
+  "start": 14.614,
+  "end": 14.87
+ },
+ {
+  "text": "a",
+  "start": 14.91,
+  "end": 14.95
+ },
+ {
+  "text": "wish",
+  "start": 15.014,
+  "end": 15.27
+ },
+ {
+  "text": "on",
+  "start": 15.323,
+  "end": 15.43
+ },
+ {
+  "text": "it.",
+  "start": 15.537,
+  "end": 15.91
+ },
+ {
+  "text": "Five.",
+  "start": 16.81,
+  "end": 17.53
+ },
+ {
+  "text": "Four.",
+  "start": 18.45,
+  "end": 19.0
+ },
+ {
+  "text": "Three.",
+  "start": 19.9,
+  "end": 20.44
+ },
+ {
+  "text": "Two.",
+  "start": 21.31,
+  "end": 21.72
+ },
+ {
+  "text": "One.",
+  "start": 22.67,
+  "end": 23.57
+ },
+ {
+  "text": "Nothing.",
+  "start": 26.19,
+  "end": 27.2
+ },
+ {
+  "text": "Again.",
+  "start": 27.62,
+  "end": 28.22
+ },
+ {
+  "text": "Five.",
+  "start": 29.13,
+  "end": 30.31
+ },
+ {
+  "text": "Four.",
+  "start": 30.74,
+  "end": 31.82
+ },
+ {
+  "text": "Three.",
+  "start": 32.21,
+  "end": 33.18
+ },
+ {
+  "text": "Two.",
+  "start": 33.6,
+  "end": 34.53
+ },
+ {
+  "text": "One.",
+  "start": 34.95,
+  "end": 35.84
+ },
+ {
+  "text": "Did",
+  "start": 38.46,
+  "end": 38.54
+ },
+ {
+  "text": "you",
+  "start": 38.58,
+  "end": 38.7
+ },
+ {
+  "text": "see",
+  "start": 38.76,
+  "end": 38.94
+ },
+ {
+  "text": "it?",
+  "start": 39.047,
+  "end": 39.34
+ },
+ {
+  "text": "It's",
+  "start": 40.369,
+  "end": 40.55
+ },
+ {
+  "text": "never",
+  "start": 40.617,
+  "end": 40.95
+ },
+ {
+  "text": "been",
+  "start": 40.998,
+  "end": 41.19
+ },
+ {
+  "text": "late.",
+  "start": 41.286,
+  "end": 41.83
+ },
+ {
+  "text": "The",
+  "start": 42.21,
+  "end": 42.77
+ },
+ {
+  "text": "stars",
+  "start": 42.85,
+  "end": 43.25
+ },
+ {
+  "text": "are",
+  "start": 43.27,
+  "end": 43.33
+ },
+ {
+  "text": "going.",
+  "start": 43.397,
+  "end": 43.97
+ },
+ {
+  "text": "It's",
+  "start": 44.82,
+  "end": 44.87
+ },
+ {
+  "text": "nearly",
+  "start": 44.927,
+  "end": 45.27
+ },
+ {
+  "text": "morning.",
+  "start": 45.33,
+  "end": 45.83
+ },
+ {
+  "text": "Nobody",
+  "start": 46.77,
+  "end": 47.12
+ },
+ {
+  "text": "said",
+  "start": 47.184,
+  "end": 47.44
+ },
+ {
+  "text": "no.",
+  "start": 47.573,
+  "end": 48.0
+ },
+ {
+  "text": "It",
+  "start": 48.48,
+  "end": 48.92
+ },
+ {
+  "text": "just",
+  "start": 48.984,
+  "end": 49.24
+ },
+ {
+  "text": "didn't",
+  "start": 49.288,
+  "end": 49.68
+ },
+ {
+  "text": "come.",
+  "start": 49.72,
+  "end": 50.04
+ },
+ {
+  "text": "Most",
+  "start": 50.97,
+  "end": 51.19
+ },
+ {
+  "text": "of",
+  "start": 51.243,
+  "end": 51.35
+ },
+ {
+  "text": "the",
+  "start": 51.39,
+  "end": 51.51
+ },
+ {
+  "text": "wishes",
+  "start": 51.556,
+  "end": 51.83
+ },
+ {
+  "text": "you've",
+  "start": 51.87,
+  "end": 52.07
+ },
+ {
+  "text": "made,",
+  "start": 52.15,
+  "end": 52.71
+ },
+ {
+  "text": "nobody",
+  "start": 53.59,
+  "end": 53.89
+ },
+ {
+  "text": "ever",
+  "start": 53.954,
+  "end": 54.21
+ },
+ {
+  "text": "told",
+  "start": 54.274,
+  "end": 54.53
+ },
+ {
+  "text": "you",
+  "start": 54.55,
+  "end": 54.61
+ },
+ {
+  "text": "no.",
+  "start": 54.743,
+  "end": 55.17
+ },
+ {
+  "text": "They",
+  "start": 56.1,
+  "end": 56.14
+ },
+ {
+  "text": "just",
+  "start": 56.204,
+  "end": 56.46
+ },
+ {
+  "text": "didn't",
+  "start": 56.492,
+  "end": 56.78
+ },
+ {
+  "text": "come.",
+  "start": 56.844,
+  "end": 57.26
+ },
+ {
+  "text": "I'll",
+  "start": 58.17,
+  "end": 58.252
+ },
+ {
+  "text": "wait",
+  "start": 58.299,
+  "end": 58.491
+ },
+ {
+  "text": "a",
+  "start": 58.531,
+  "end": 58.571
+ },
+ {
+  "text": "bit",
+  "start": 58.631,
+  "end": 58.811
+ },
+ {
+  "text": "longer.",
+  "start": 58.891,
+  "end": 59.451
+ },
+ {
+  "text": "You",
+  "start": 60.46,
+  "end": 60.501
+ },
+ {
+  "text": "don't",
+  "start": 60.541,
+  "end": 60.741
+ },
+ {
+  "text": "have",
+  "start": 60.821,
+  "end": 61.141
+ },
+ {
+  "text": "to.",
+  "start": 61.248,
+  "end": 61.621
+ }
+]

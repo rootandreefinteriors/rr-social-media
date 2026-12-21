@@ -1003,3 +1003,33 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 44.6 s (close, warm eyes, after the wish).
 - **voice:** voiced 2026-12-21 the old way (Roboto, eleven_v3, no accent tag, one take).
 - **script:** Hello? Is anyone out there? ...Close your eyes when I say. ...Tonight, it's yours. ...There's a falling star. It comes past my window at the same second, every night. I always wish on it. ...Tonight, you can have it. ...It's nearly time. ...Close them. ...Now. ...Make one. ...I made one too. ...Not for me. ...For you. ...You'll never know what it was. ...Somebody has probably done that for you. Wished for you, on a candle, or a star. ...And never told you. ...You opened them early. ...Didn't you.
+
+### D77 · missing · "It didn't come" (star 3/4, he loses hope) · 2026-12-26 (Sat) · 64.9 s
+- **idea:** most of the wishes you've made, nobody ever told you no; they just didn't come.
+- **you:** strong. "Most of the wishes you've made, nobody ever told you no. ...They just didn't come."
+- **first seconds:** under the window, looking up: "Keep watching the window. ...Tell me if you see it."
+- **prop:** the falling star (D75–78), which doesn't come; the window's stars thin out and the sky pales toward morning (the measure).
+- **tension:** medium–strong, FEAR: two countdowns, nothing; the night running out; it never comes.
+- **visual:** one continuous shot; a drift up to the empty window for the count; down to him for "Did you see it?"; he sits under the window; out wide on him small under the paling window at the end.
+- **dread:** no (Chapter 3's two dread days are used). Lead feeling: FEAR. Lost-hope day (flat, not tearful), with a measure moving and the viewer given a part (watching for him).
+- **sound:** the silences after each "One."; no featured sound.
+- **hook:** "I'll wait a bit longer. ...You don't have to." *Admission.*
+- **four elements:** C "Keep watching the window." · R the turn · E flat, lonely · T will it come before it's light?
+- **cover:** 39.5 s (straining up at the empty window after the second count).
+- **voice:** voiced 2026-12-21 the old way (Roboto, eleven_v3, no accent tag, one take).
+- **script:** Hello? Is anyone out there? ...Keep watching the window. ...Tell me if you see it. ...A falling star comes past, at the same second, every night. I make a wish on it. ...Five. Four. Three. Two. One. ...Nothing. ...Again. ...Five. Four. Three. Two. One. ...Did you see it? ...It's never been late. ...The stars are going. It's nearly morning. ...Nobody said no. ...It just didn't come. ...Most of the wishes you've made, nobody ever told you no. ...They just didn't come. ...I'll wait a bit longer. ...You don't have to.
+
+### D78 · confiding · "Somebody was out there" (star 4/4, hope back; the star leaves) · 2026-12-27 (Sun) · 63.7 s
+- **idea:** some of what you used to wish for, you've probably got now; you stopped wishing for it, so you never saw it arrive.
+- **you:** strong. "What did you used to wish for? ...Some of it, you've probably got now."
+- **first seconds:** sitting down on the floor under the window, facing us: "Sit with me. ...I'm not counting tonight."
+- **prop:** the falling star (D75–78); it crosses behind him at the end and he doesn't turn or wish on it (exit).
+- **tension:** medium, LOVE: will he tell us the wish he's kept secret? "That somebody was out there. ...That's all. Every night. ...And then, you were."
+- **visual:** one continuous shot; wide as he sits; a slow push in for the wish; out wide for the star behind him; a small low wave.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: he tells us the secret, and it was us; hope back after D77.
+- **sound:** a long held silence after "What did you used to wish for?" and before "Hello.".
+- **hook:** "...Hello." *Action.*
+- **four elements:** C "Sit with me." · R the question · E warm, quiet · T will he tell us his wish?
+- **cover:** 59.2 s (sitting, facing us, the star in the window behind him).
+- **voice:** voiced 2026-12-21 the old way (Roboto, eleven_v3, no accent tag, one take).
+- **script:** Hello? Is anyone out there? ...Sit with me. ...I'm not counting tonight. ...A falling star comes past my window, every night. I've wished on it every night. ...It didn't come last night. ...I don't mind. ...I'll tell you what I wished. I've never told anyone. ...That somebody was out there. ...That's all. Every night. ...And then, you were. ...What did you used to wish for? ...Some of it, you've probably got now. ...You stopped wishing for it, so you never saw it arrive. ...Hello.
