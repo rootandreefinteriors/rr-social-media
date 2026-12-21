@@ -94,6 +94,7 @@ Views come from the engagement reviews. The user tracks followers in TikTok's ap
 | 2026-12-06 | ~25,500 (37,283 all-time minus 11,735 at the Nov 6 snapshot; Gary vs Larry left out) | ~750 |
 | 2026-12-11 | ~26,900 (42,951 all-time minus 16,006 at the Nov 11 snapshot; Gary vs Larry left out) | ~990 |
 | 2026-12-16 | ~27,400 (47,436 all-time minus 24,627 at the Nov 21 snapshot = 22,809 over 25 days, scaled to 30; no snapshot near Nov 16; Gary vs Larry left out) | ~935 |
+| 2026-12-21 | 26,747 (51,374 all-time minus 24,627 at the Nov 21 snapshot, exactly 30 days; Gary vs Larry left out) | ~820 |
 
 ## Four elements (C / R / E / T)
 Check this before scripting. Within any 3 days, don't repeat the command's wording, the area of life R lands on, the
@@ -387,6 +388,15 @@ D72, which reuses the cricket take voiced and parked on Dec 14. D69–71 schedul
 drafts (Dec 21–22) because Buffer's 10 scheduled slots are full. New engine pieces: `draw_cricket` and the `chirp` and
 `click` sounds. **Next to make: D74** (cricket 3/3: it goes quiet in the cold and leaves through the gap); **D75 on needs
 a bank.**
+
+**2026-12-21 (cloud review, Days 66–70):** no under-performers; D67 `crumbling` (+1.06, the viewer counts the wall
+down) and D70 `dawning` (+1.02, "Tell me it's still dark") clear over; D68 (+0.76) and D69 (+0.50) mild over; D66
+(+0.45) normal. TikTok flat and slipping (680–890 a new episode; ~820 a day); Instagram growing (all five clear over
+there). THE FIRST RULE era judged: a clear improvement (D65–70 +0.76 against +0.36 for D61–64). BIBLE: "Where we are"
+updated; "Dares and tests", "Danger you can see", the hard-reset item and the lost-hope rule extended; **D74's C and T
+written, and a new arc, the falling star (D75–78)**, theme *the same wish*. Chapter 3's two dread days are used (D66,
+D70). Variation flags to avoid next: example lists (D66, D72, D73), the same R move inside an arc (turn/test,
+D68–73). **D79 onward still needs a bank.**
 
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,

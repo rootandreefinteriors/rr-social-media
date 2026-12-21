@@ -35,12 +35,13 @@ confirm them in TikTok Studio → Creator Rewards before relying on them:
 - **AI label: never (user's decision, 2026-11-05, final).** Posts go out with the AI label off. Don't raise it
   again, and don't recommend turning it on.
 
-**Where we are (2026-12-16):**
-- TikTok: about 47,400 views in total for the show, about 27,400 of them in the last 30 days, gaining about 935 a day.
-  TikTok reach is flat: D55–65 all drew 727–1,079 TikTok views however well each one held people (every one of D61–65
-  had above-median watch). Instagram: about 27,000 in total; D56, D60, D64 and D62 are among its six biggest posts.
+**Where we are (2026-12-21):**
+- TikTok: about 51,400 views in total for the show, 26,747 of them in the last 30 days, gaining about 820 a day.
+  TikTok reach is flat and slipping slightly: D55–70 all drew 680–1,079 TikTok views however well each one held
+  people. Instagram is growing: about 32,300 in total; all five of D66–70 scored clear over there, and D70 and D69 are
+  its 4th and 5th biggest posts.
 - Followers: the user tracks them in TikTok's app. Don't ask for them.
-- Needed: about 3,300 TikTok views a day, so roughly three and a half times the current rate.
+- Needed: about 3,300 TikTok views a day, so roughly four times the current rate.
 - Followers come from viewers wanting the next episode. That is why prop arcs and recurring beats matter (see "Build on
   what works").
 
@@ -106,7 +107,8 @@ something with him that seems to reach him. The kinds of arc to draw on:
 - **A lost-hope day** (D59): at most one per arc, never the arc's last day, and hope comes back within two days.
   He goes flat and calm, not tearful. The opener is still said; how he says it shows where he is. Keep a measure
   moving on screen and one question open, even though he has stopped fighting (review 2026-12-11: D59, the calmest
-  episode of its batch, had its lowest TikTok views and watch).
+  episode of its batch, had its lowest TikTok views and watch). Give the viewer a part in it (review 2026-12-21: D70,
+  "Tell me it's still dark", +1.02, against D66, sealed in with nothing for the viewer to do, +0.45).
 - **A closeness payoff** (D60): something the viewer does seems to reach him. Kept rare so it stays a shock: a knock
   from our side about every 10 days at most, as before, and never explained in Arc 1.
 
@@ -282,7 +284,10 @@ Compound what has already worked, rather than adding a new kind of thing each da
   confidence. Even a prop's exit or a lost-hope day keeps something visibly at risk. **Confirmed again (review 2026-12-16):** the bricks
   (Nigel walled off from us; D64–65) average +0.61 overall against +0.39 for the sand (a grain of sand at stake;
   D61–63). The sand's two tender days (D61, D63) were the batch's lowest. Low–medium confidence (the gap is on
-  Instagram; on TikTok alone the order flips).
+  Instagram; on TikTok alone the order flips). **And again (review 2026-12-21):** the sun arc (D68–70: no object
+  at all, just Nigel, his arms and the window) averages +0.76; what carries an arc is Nigel at stake with a visible
+  yes/no, not the prop. The two LOVE-led episodes of D66–70 (D67, D68; both with Nigel at stake) beat the three
+  FEAR-led ones (+0.91 against +0.66), so the earlier FEAR lean hasn't held. Low–medium confidence.
 - **Catch the viewer in the act (review 2026-11-06).** A line about what the viewer is doing *right now*, while
   watching: "the face you're making right now, watching this" (D24), "Try to stop watching me" (D18), "it was you"
   (D20), "most people only ever see the word for you" (D12). These four have the highest shares/saves of the show and
@@ -296,6 +301,11 @@ Compound what has already worked, rather than adding a new kind of thing each da
   the steps out loud with him; +0.99, the best of Days 41–45, best watch on both platforms) and D42 (arms out to your
   own walls; +0.41, most TikTok shares of the batch) (review 2026-11-26). **Up to two a week, only where the scene
   gives one naturally** (the command stays plain; never a dare bolted on). Keep the answer on camera.
+  **Give the viewer a part in the arc's hard moment (review 2026-12-21):** D67 (the viewer counts the wall down with
+  him; +1.06, most TikTok shares and comments of its batch) and D70 (he begs "Tell me it's still dark" while the viewer
+  can see the sun behind him; +1.02, most TikTok comments, the show's second-most Instagram shares) were the clear
+  over-performers of D66–70; D66 (the wall sealed with nothing for the viewer to do) was the lowest (+0.45).
+  Low–medium confidence.
 - **The hard reset (D43 on; review 2026-11-26):** D43–45 average +0.29 overall, about level with D36–40 (+0.33);
   TikTok likes per view are up, watch % a little down. **Judged again 2026-12-01 with D46–50:** D43–50 average +0.38
   overall / +0.32 TikTok against +0.29 / +0.16 for D36–42 (fresh numbers); TikTok likes per view 9.2% against 8.5%.
@@ -304,6 +314,10 @@ Compound what has already worked, rather than adding a new kind of thing each da
   theme likely wasn't it. The one-arc-in-three cap on loss stays as a craft rule.) **Judged 2026-12-06:** the love/fear
   tension rule (D49 on) averages +0.58 overall / +0.67 TikTok for D49–53 against +0.38 / +0.28 for D43–48, and "The
   viewer and Nigel" (D54 on) +1.04 / +0.72 for D54–55; both improvements, low–medium and low confidence.
+  **THE FIRST RULE (D65 on), judged 2026-12-21:** D65–70 average +0.76 overall / +0.33 TikTok against +0.36 / +0.11
+  for D61–64; every rate is up on both platforms (TikTok likes per view 10.0% against 9.2%, comments per view 0.79%
+  against 0.50%). A clear improvement, low–medium confidence (the newer episodes are younger, and Instagram's growth
+  flatters them).
 - **Tension from form:** D16's repeated open was an over-performer and got the most comments of any dread day. Use it
   on dread days. The first two dread days were positive overall (D16 +0.67, D23 +0.22); the next two were in the normal
   range but below the batch (D35 −0.07, D39 −0.25, the lowest TikTok views of Days 31–40), both quiet, flat-grey and
@@ -825,10 +839,55 @@ every episode, so it reads cold.
   get home?" "Have you eaten?" **C:** "Click your tongue. Like this. ...Soft." · **T (love):** will it answer? A
   silence, then two chirps. **R:** the test · **Ending:** flat fact ("Somebody usually says yes.")
   **Feel for Nigel:** he recognises himself in it; the viewer joins in.
-- **74 · FEAR→LOVE (CRICKET 3/3, the cricket leaves)** — cold night, frost on the window; it has gone quiet and he's
-  afraid it's died. The exit carries the idea: a chirp comes from outside, through the gap. Line to find (truth-tested):
-  the people who kept you company don't know they did. **C** and **T** to write with the script; the phone/screen may
-  come back as R from here (D65–67 used it three days running).
+- **74 · `wintering` FEAR→LOVE (CRICKET 3/3, the cricket leaves)** — *Somebody probably got you through the worst of
+  something just by being around, and has no idea they did.* Cold night, snow outside the window. The room has gone
+  quiet; he's afraid the cold has killed it. He finds it lying still by the gap, breathes on it to warm it; its feelers
+  move; it walks into the gap; a silence; then a chirp from outside, through the wall. **Bridge:** it sang to him every
+  night without knowing he was there, and he'd have been alone without it → the person who got you through something
+  hard just by being around. **C:** "Help me find it. ...Along the floor." · **T (fear→love, a creature at stake):** is
+  it alive? Its feelers move; it goes; it sings from outside. **R:** the question ("Who got you through the worst of
+  it? ...Do they know?", silence) · **Ending:** action (his palm flat on the floor by the gap: "...Thank you.")
+  **Feel for Nigel:** his fear for it, his breath on it, and that he thanks it.
+
+**Chapter 3's two dread days are used (D66, D70).** No more dread days before Chapter 4 (D91).
+
+### Ch 3 fifth arc: the falling star (D75–78) — theme: *the same wish* (written by the 2026-12-21 review)
+Levers: closeness (the viewer has a part every day: counts it down, makes the wish, watches for him, hears his wish),
+Nigel losing hope and getting it back, the unsettling exactness of it. Lead feelings: LOVE (with unease), LOVE, FEAR,
+LOVE. Theme family: wishing / hope (new). Prop: a falling star that crosses the window at the same second every night,
+top left to bottom right, a short bright streak (new to the show; drawn in the window). He notices how exact it is; it
+is never explained. Named every episode ("a falling star"), so it reads cold. Its exit (D78): it crosses one last time
+and he doesn't wish on it. Chapter tie: repetition (the same wish, every year) and the D90 landing. Nigel's own wish
+stays secret until D78. No example lists in this arc (review 2026-12-21).
+- **75 · `recurring` LOVE, with unease (STAR 1/4, arrival)** — *You've probably made the same wish for years. You might
+  not even want it anymore.* Night. He's under the window, looking up, a finger raised. **Bridge:** the star comes back
+  at the same second every night, and so does his wish → the wish you make on every candle without thinking.
+  **C:** "Count it down with me. ...From five." · **T (love, with unease):** will it come on "one", the same as every
+  night? It does, exactly. **R:** one scene (the last candles you blew out: the wish was already there) · **Ending:**
+  question ("Is it still the one you want?")
+  **Feel for Nigel:** how much he wants his wish, and that he won't say it ("If I say it, it doesn't count.").
+- **76 · `trailing` LOVE (STAR 2/4; airs Christmas night)** — *Somebody has probably wished for you, and never told
+  you.* He gives tonight's wish away: the viewer closes their eyes and makes one; we see him make his for the viewer.
+  **Bridge:** he wishes for someone who can't see him do it → someone has done that for you. **C:** "Close your eyes
+  when I say. ...Tonight it's yours." · **T (love):** will he spend it on himself? He spends it on you. **R:** someone
+  else · **Ending:** caught ("...You opened them early. ...Didn't you.")
+  **Feel for Nigel:** he gives away the one thing he has.
+- **77 · `missing` FEAR (STAR 3/4, he loses hope)** — *Most of the wishes you've made, nobody ever told you no. They just
+  didn't come.* He counts down; nothing. Again; nothing. The window's other stars thin out toward morning (the measure
+  moving; the question open: will it come before it gets light?). It doesn't. **Bridge:** nothing stopped it and
+  nothing said no; it just didn't come → most wishes end like that. **C:** "Keep watching the window. ...Tell me if
+  you see it." (the viewer watches for him) · **T (fear, Nigel at stake: his hope):** will it come? It doesn't.
+  **R:** the turn · **Ending:** admission ("I'll wait a bit longer. ...You don't have to.")
+  **Feel for Nigel:** he goes flat and small; the viewer is the one watching for him.
+- **78 · `confiding` LOVE (STAR 4/4, hope back; the star leaves)** — *Some of what you used to wish for, you've probably
+  got now. You stopped wishing for it, so you never saw it arrive.* The next night he isn't counting; he sits with his
+  back to the window and, for the first time, tells the viewer his wish: that somebody was out there. The star crosses
+  behind him and he doesn't turn or wish on it (exit). **Bridge:** he stopped needing the wish the night it came true
+  → what you have now that you used to wish for. **C:** "Sit with me. ...I'm not counting tonight." · **T (love):**
+  will he tell us his wish? He does. **R:** the question ("What did you used to wish for? ...Have you got it?",
+  silence) ·
+  **Ending:** action (the star crosses behind him; he doesn't look; "...Hello.")
+  **Feel for Nigel:** he tells us the secret, and it was us.
 
 **Ch 4 — The Other Window (D91–120) · Are there other minds?** Sonder, empathy, the people you'll never know. Prop: a far
 window across the way; a light; a figure (stays). Seeds: *everyone you passed today has a head as loud as yours* · *you're
