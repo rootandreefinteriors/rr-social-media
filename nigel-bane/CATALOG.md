@@ -958,3 +958,18 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 40.0 s (sitting, listening, the cricket by the gap).
 - **voice:** voiced 2026-12-16 the old way (Roboto, eleven_v3, no accent tag).
 - **script:** Hello? Is anyone out there? Click your tongue. Like this. ...Soft. ...There's a cricket in here. By the gap in the corner. It sings every night. ...I think I know what it's saying. ...Is anyone out there? ...Same as me. ...Nobody ever answers it. So we will. Click with me. ...Now. ...Wait. ...It answered. ...It answered us. ...Half of what you say to people means the same thing. "Did you get home?" "Have you eaten?" ...Are you there. ...Somebody usually says yes.
+
+### D74 · wintering · "Thank you" (cricket 3/3, the cricket leaves) · 2026-12-23 (Wed) · 67.0 s
+- **idea:** somebody probably got you through the worst of something just by being around, and has no idea they did.
+- **you:** strong. "Who got you through the worst of it? ...Just by being around. ...Do they know?"
+- **first seconds:** down on his knees, looking along the floor: "Help me find it. ...Along the floor."
+- **prop:** the cricket (D72–74), lying still by the hairline gap in the cold; it walks back into the gap and sings from outside (exit). Snow in the window.
+- **tension:** medium–strong, FEAR→LOVE: is it alive? He lies beside it, face close ("Come on. Little one. Warm up."); its feelers stir; it goes; a silence; a faint chirp from outside.
+- **visual:** one continuous shot; the camera keeps the corner out of shot while he searches, finds it on "There."; close at floor level; his palm on the floor by the gap at the end.
+- **dread:** no. Lead feeling: FEAR→LOVE. Feel for Nigel: his fear for it, his face close to it, and that he thanks it.
+- **sound:** the room silent (no chirp) until a faint chirp comes through the wall from outside; one whispered stretch ("Come on. Little one. Warm up.").
+- **hook:** "...Thank you." *Action.*
+- **four elements:** C "Help me find it." · R the question · E frightened, then tender · T is it alive?
+- **cover:** 37.0 s (lying beside the cricket, eyes open).
+- **voice:** voiced 2026-12-21 the old way (Roboto, eleven_v3, no accent tag, one take).
+- **script:** Hello? Is anyone out there? ...Help me find it. ...Along the floor. ...There's a cricket that lives in here. By the gap in the corner. It sings every night. ...It didn't, tonight. ...It's so cold. Look at the window. ...There. ...It's not moving. ...Come on. Little one. Warm up. ...It moved. ...It's going. ...Back through the gap. ...Outside. ...It's still singing. ...It sang to me every night. It never knew I was here. ...Who got you through the worst of it? ...Just by being around. ...Do they know? ...Thank you.

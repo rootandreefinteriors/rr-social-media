@@ -78,6 +78,7 @@ Update after every episode. "Tally" = marks on the wall at the END of the episod
 | 71 | Watching it (sun 4/4, freedom; the arc ends) | `resting` | 62.1s | IDEA: there's probably something you hold up every day that would come up anyway; you'd get to watch it. Before dawn he sits on the floor facing the window, on his hands: "Sit on your hands. Like me. ...It's nearly time. ...It comes up on its own. I found that out yesterday. ...I've never once watched it. I was always too busy holding it up." The sun's edge appears and sticks at the bottom of the window: "Don't help it. ...It's heavy, not doing it." His hands twitch under him twice; they stay. It clears on its own: "Look at that." The light comes in over him. "Your hands are still under you. ...Aren't they." | 71 | – | – | night → dawn → morning; the sun rises on its own; a beam over him | curious → drifting → melancholy → unease → awe → warm → uncanny | the sun-raising ends here; the room is empty again | "Your hands are still under you. ...Aren't they." |
 | 72 | Keep going (cricket 1/3, arrival) | `stopping` | 63.5s | IDEA: there's a sound in your home you've stopped hearing; you'd notice the second it stopped. Night. He drops flat on the floor by the hairline gap in the corner: "Shh. Don't move. ...Listen." Chirping. "Every night, that sound. I thought it was the room humming. ...It's a cricket. Somewhere by the wall. ...It stops when I get close." He edges closer; it stops ("See?"). "So I'm going to stay very still, and let it forget I'm here." It starts again; the cricket walks out of the gap and sings in front of his face: "There you are. ...I've heard you every night. I only noticed you tonight, because you stopped." To us: "There's a sound in your home you've stopped hearing. The fridge. Someone breathing in the next room. ...You'd notice the second it stopped." It has gone quiet. "Keep going." It chirps. | 72 | – | – | night, stars | curious → unease → drifting → curious → awe → warm → lonely → warm | **the cricket (cricket arc D72–74)**: arrives out of the gap in the corner; leaves through it on D74 | "Keep going." |
 | 73 | It answered (cricket 2/3, contact) | `echoing` | 62.9s | IDEA: half of what you say to people just means "are you there?" Night. He sits on the floor facing the corner, where a cricket sits by the hairline gap; he clicks his tongue, softly: "Click your tongue. Like this. ...Soft." "There's a cricket in here. By the gap in the corner. It sings every night. ...I think I know what it's saying. ...Is anyone out there? ...Same as me. ...Nobody ever answers it. So we will. Click with me. ...Now." Two clicks; a silence; "Wait." Two chirps answer. "It answered. ...It answered us." To us: "Half of what you say to people means the same thing. 'Did you get home?' 'Have you eaten?' ...Are you there." "Somebody usually says yes." It chirps once more. | 73 | – | – | night, stars | curious → drifting → lonely → unease → awe → warm | the cricket (D72–74), by the gap | "Somebody usually says yes." |
+| 74 | Thank you (cricket 3/3, the cricket leaves) | `wintering` | 67.0s | IDEA: somebody probably got you through the worst of something just by being around, and has no idea they did. Cold night, snow outside. On his knees on the floor: "Help me find it. ...Along the floor. ...There's a cricket that lives in here. By the gap in the corner. It sings every night. ...It didn't, tonight. ...It's so cold." (the window: snow). "There." — it's lying still by the gap. He lies down beside it, face close: "It's not moving. ...Come on. Little one. Warm up." Its feelers stir ("It moved."); it walks back into the gap. A silence; a faint chirp from outside, through the wall: "Outside. ...It's still singing." To us: "It sang to me every night. It never knew I was here. ...Who got you through the worst of it? ...Just by being around. ...Do they know?" His palm flat on the floor by the gap. | 74 (already there) | – | – | night, snow falling, snow on the ledge | curious → unease → lonely → unease → awe → warm → drifting → lonely → warm | **the cricket leaves on camera (cricket arc D72–74 ends)**: back through the gap; it sings from outside | "...Thank you." |
 
 ## Monetisation status (TikTok Creator Rewards; targets in BIBLE.md "The goal")
 Views come from the engagement reviews. The user tracks followers in TikTok's app; don't ask for them. AI label: never
@@ -176,6 +177,7 @@ emotional colour, or the tension mechanism (BIBLE.md, "The four required element
 | 71 | "Sit on your hands. Like me." | the thing you hold up that would come up anyway | tender, strained, then warm | LOVE: will his hands stay down while it sticks? They twitch twice and stay; it clears on its own |
 | 72 | "Shh. Don't move. ...Listen." | the sound in your home you've stopped hearing | tender, hushed, a little eerie | LOVE: will it sing again with him right there? It does, out in the open |
 | 73 | "Click your tongue. Like this. ...Soft." | what you say to the people you love | tender, lonely, then warm | LOVE: will it answer? A silence, then two chirps |
+| 74 | "Help me find it. ...Along the floor." | whoever got you through something hard just by being around | frightened, then tender | FEAR→LOVE (a creature at stake): it's lying still in the cold; is it alive? Its feelers move; it goes; it sings from outside |
 
 The planned C and T for D26–60 are in BIBLE.md, Chapter 2. Copy each one here when its episode is made, noting any
 change.
@@ -236,6 +238,7 @@ with "you do this too" plus a list, and seven of the eight ended on an aphorism 
 | 71 | the test (you sit on your hands with him; he waits through the sunrise) | caught ("Your hands are still under you. ...Aren't they.") | yes ("probably") |
 | 72 | the turn (he only talks about the cricket; "There's a sound in your home...") | instruction ("Keep going.", to the cricket; it does) | yes (two examples, both common; "you'd notice") |
 | 73 | the test (you click with him; he waits through the silence) | flat fact ("Somebody usually says yes.") | yes ("half" and "usually" are hedges) |
+| 74 | the question ("Who got you through the worst of it? ...Do they know?", silence) | action (palm flat on the floor by the gap: "...Thank you.") | yes (a question; the rest is his own) |
 
 ## Upcoming
 **Re-synced to BIBLE.md on 2026-11-12 (user):** every episode belongs to an arc of 3–5 days in a row; nothing from
@@ -425,6 +428,7 @@ about or fond of. "Hope" is where Nigel is: steady, shaken, lost, back. Rows mar
 | 71 | LOVE | hope back; the viewer does it with him | Nigel (his hands) | back | sits on their hands |
 | 72 | LOVE | affection for a creature; stillness | the cricket (will it sing) | steady | holds still and listens |
 | 73 | LOVE | closeness; affection for a creature; he recognises himself | the cricket (will it answer) | steady | clicks their tongue with him |
+| 74 | FEAR→LOVE | affection for a creature; a scare; it leaves | the cricket (is it alive?) | shaken → steady | helps him look along the floor |
 
 Run D54–60: 4 LOVE-led, 2 FEAR-led, 1 both.
 
@@ -478,6 +482,7 @@ loss / letting go / last times at most one arc in three. Add a row for every epi
 | 71 | routine / Sisyphus | you'd get to watch it |
 | 72 | company: what you only notice when it stops | the sound you'd notice the second it stopped |
 | 73 | company: what you only notice when it stops | half of what you say means "are you there?" |
+| 74 | company: what you only notice when it stops | the one who got you through it doesn't know |
 
 **D43–48 in hindsight:** the lamp was one prop, but the themes wandered (healing, holding on, strangers, kindness,
 last times, the dead), and four of D41–48 were loss. From D49 the theme stays put for the whole arc.
