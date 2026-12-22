@@ -8,9 +8,10 @@
     "video": "videos/day061.mp4",
     "posted_at": "2026-12-22T19:00-05:00 (scheduled)",
     "buffer": {
-      "tiktok": "TBD",
-      "instagram": "TBD"
-    }
+      "tiktok": "6b2ad084686d599fa87281d1",
+      "instagram": "6b2ad087686d599fa87281d6"
+    },
+    "note": "Buffer uses the commit-pinned raw URL @ab819cd (passed as video url)."
   },
   "ask_since_day": 61,
   "waiting_streak": 0,
