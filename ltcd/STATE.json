@@ -1,29 +1,29 @@
 {
   "show": "let the comments decide",
-  "day": 60,
+  "day": 61,
   "last_episode": {
-    "day": 60,
+    "day": 61,
     "type": "comment",
-    "folder": "episodes/ep060",
-    "video": "videos/day060.mp4",
-    "posted_at": "2026-12-21T19:00-05:00 (scheduled)",
+    "folder": "episodes/ep061",
+    "video": "videos/day061.mp4",
+    "posted_at": "2026-12-22T19:00-05:00 (scheduled)",
     "buffer": {
-      "tiktok": "6b297d3009c616b361b2a9fc",
-      "instagram": "6b297d3298a1fe2d5a74ab1d"
-    },
-    "note": "Buffer uses the commit-pinned raw URL @4638c0a (passed as video url)."
+      "tiktok": "TBD",
+      "instagram": "TBD"
+    }
   },
-  "ask_since_day": 60,
+  "ask_since_day": 61,
   "waiting_streak": 0,
   "world": {
-    "location": "THE STREET (day 60): ep060 at HX=520000000 - a night city street (O.draw_city_night, lamps at HX-1650 and HX+1650). RECORDS shop front behind him (ep060 shopfront(), SHOP_X0=HX-1250..SHOP_X1=HX+330: NOW SPINNING window with vinyl, dark door with an OPEN sign; its RECORDS sign was blown off in the bass drop - gone). A giant black CONCERT SPEAKER STACK at STK_X=HX+860 (900 wide, 2300 tall, 4 rows of cones), fuse blown, dead, smoking a little; its knob panel (dial 0-11, set to 11, red PLAY button) at HX+80..HX+370. He stands at HX-90 (the ask). S.floor=False. Plain white, just his curl.",
+    "location": "THE MATRIX (day 61): ep061 at MX=530000000 - a black-green world of falling green code (ep061 matrix_world(): two code_rain layers + a green haze band at body height so his ink reads + a glowing green grid floor below FLOOR_Y). Nothing else is there: the basement room (desk, CRT, keyboard, FOLLOW THE WHITE RABBIT poster) dissolved into code; every agent and every code chunk burst into code (gone). A black DEJA-VU CAT wanders through now and then (it walked out backwards). He stands at MX (the ask). S.floor=False. Plain white, just his curl.",
     "companions": [
-      "the grey city PIGEON (day 58) - still THE BOSS (tiny red tie); followed him to the street and now wears his big red HEADPHONES (blown off in the bass drop), bobbing its head to the tinny music on the sidewalk at HX-430",
+      "the grey city PIGEON (day 58) - THE BOSS (tiny red tie), wearing his red HEADPHONES - LEFT BEHIND on THE STREET (day 60), bobbing outside the RECORDS shop",
       "THE GATOR (ep055 gator(), wears Bub's conductor's cap) stays on the FLORIDA beach - left behind",
       "HER (the little green alien with the pink bow), the four grown kids and JERRY (T. rex) are far away up in the rock quarry (day 53) - not here",
       "left behind (never going back): THE OFFICE (cubicle, paper mountain, SUNDAY? note, PC LOAD LETTER copier), THE STEPS (plaza, 130 steps, elevator, statue), IRON PIT (gym: cracked mirror, bent 500 bar, pink 1 LB, MASS shaker), SNATCHED WIGS (wig shop: bald foam heads, broken fan, torn MORE FUN poster), FLORIDA (gator, sinkhole, lawn chair), ROCK BOTTOM, the Earth town + his house (SOLD!), THE QUARRY, MOON PARK, the LUNAR ZEPHYR, BIG CITY, the backyard (TATER + TOT), the jet island, Mars"
     ],
     "props": [
+      "day 61: made a matrix - typed it into existence on an old computer in a basement (99%... ENTER), it ate the room; bullet-time dodged the agents' code chunks, stopped the second volley with one hand, snapped his fingers and the whole agent crowd burst into code. Left on THE STREET: the dead speaker stack, the pigeon in the headphones",
       "day 59: got the job (HIRED), stamped every paper by 5:00 with a stamp from his hip; the OUT tower fell on him - his desk, the stamp and the SATURDAY? note are buried under the paper mountain in the cubicle; SUNDAY? note on top",
       "day 58: nothing broke - the steps, the HALFWAY sign, the statue and the elevator are all intact",
       "day 57: chugged a giant MASS protein shake, got huge (legs stayed sticks), pressed 500 overhead; legs folded, the bar slammed the floor, the air came out and he flew round the gym like a let-go balloon - back to a plain stick. The bent bar, the floor cracks, the cracked mirror and the empty shaker stay in the gym.",
@@ -66,7 +66,8 @@
       "everyone ate rocks (day 53): ran from the town to a ROCK QUARRY, the family + Jerry followed; GEOLOGISTS RECOMMEND 1 SMALL ROCK PER DAY; ate one - CRUNCH - one eyebrow up, BOOM; HER, the kids and Jerry (a whole boulder) ate one; bib from the hip, ate everything the quarry belt brought, faster and faster, belly full of rocks, ground cracking; a huge boulder, GULP; fell through the Earth (NEVER DIG STRAIGHT DOWN, a T. rex fossil, diamonds, the heat) and slammed into ROCK BOTTOM - every rock burst out of him, belly back to normal; one pebble followed him down, he ate it, eyebrow, BOOM. Looks normal.",
       "got a blond wig (day 56): ran from the Florida beach into SNATCHED WIGS; a tiny blond bob (his curl poked out the top), a beehive from his hip that toppled and crashed, then THE ONE under a glass dome - long flowing blond hair; BLONDES HAVE MORE FUN, he wasn't; a box fan from his hip: LOW = slow-mo shampoo-ad hair flip and a tiny smile; cranked to HURRICANE, every wig flew, he was blown off his feet toward the door; the fan blew up and every wig rained down into one giant mega-wig; the torn poster read MORE FUN and he smiled for real; the broken fan's last puff snatched the mega-wig out the door. Back to normal, just his curl.",
       "went to the gym (day 57): the pink 1 LB dumbbell dragged his arm down; chugged a MASS protein shake, got massive by an accelerating curl montage (stick legs), mirror flex cracked the mirror, chalk clap, pressed 500 overhead (the bar bent); NEVER SKIP LEG DAY - his legs folded, the bar slammed the floor, he sprang a leak and flew around the gym deflating; landed a plain stick; the 1 LB is still too heavy. He lives in the gym now. Looks normal.",
-      "did leg (day 58): ran out of the gym past NEVER SKIP LEG DAY to THE STEPS; the plaque said 72 STEPS, the stairs went up past the clouds to a museum; three shaking steps, then climbed faster and faster to a blur (a pigeon, HALFWAY, a plane, the clouds); at the top: hands on knees, then arms up at sunrise; turned to go down - jelly legs (after leg day), they folded and he tumbled down the whole staircase, slid across the plaza and bonked the statue's plinth; DING - the pigeon walked out of the elevator. Looks normal."
+      "did leg (day 58): ran out of the gym past NEVER SKIP LEG DAY to THE STEPS; the plaque said 72 STEPS, the stairs went up past the clouds to a museum; three shaking steps, then climbed faster and faster to a blur (a pigeon, HALFWAY, a plane, the clouds); at the top: hands on knees, then arms up at sunrise; turned to go down - jelly legs (after leg day), they folded and he tumbled down the whole staircase, slid across the plaza and bonked the statue's plinth; DING - the pigeon walked out of the elevator. Looks normal.",
+      "made a matrix (day 61): ran off THE STREET into a basement with one old computer, pulled a keyboard from his hip, typed faster and faster until keys flew off, 99% stall, ENTER - the code poured out and dissolved the room into a green code world; the same black cat walked past twice (deja vu); an agent in shades glitched in and copied itself into a crowd; they hurled glowing code chunks - bullet-time lean-back; second volley stopped mid-air with one raised hand, flicked to the floor; the beckon; they charged; he snapped and they all burst into code; the cat came by a third time and walked out backwards. He lives in the matrix now. Looks normal."
     ],
     "notes": "Justin, 2026-11-09: his 11-08 note meant don't END episodes with new characters unless the comment asks for them. The girlfriend, baby and kitten are back as of day 18. The kitten doesn't need to ride on his head. | 2026-11-22: days 24-30 aired as 'day N · still waiting' re-posts of the day 23 video (those runs never committed state); the day count now follows the public captions (day 31).",
     "sign_line": null
@@ -114,7 +115,8 @@
     "He goes to the gym",
     "Do leg",
     "He gets a job",
-    "He listens to music"
+    "He listens to music",
+    "He makes a matrix"
   ],
   "history": [
     {
@@ -370,6 +372,7 @@
     "day 57 (comment): @parrothaircut 'He goes to the gym' - shake, montage, 500 overhead, skipped leg day, balloon deflate; lives in the IRON PIT gym.",
     "day 58 (comment): IG ariuk.0313 'Do leg' - ran out of the gym to THE STEPS (72 STEPS, really ~130 into the clouds), accelerating climb, arms up at sunrise, jelly legs, tumbled all the way down, the pigeon took the elevator; lives at THE STEPS.",
     "day 59 (comment): TikTok @parrothaircut 'He gets a job' - ran out of THE STEPS to an office; the boss chair spun round: the pigeon in a tie, HIRED; stamped a paper tower faster and faster, last stamp at 5:00; SATURDAY? note; slumped on the OUT tower, buried in a paper mountain; the pigeon dropped SUNDAY?; lives in THE OFFICE cubicle.",
-    "day 60 (comment): TikTok @parrothaircut 'He listens to music' - ran out of THE OFFICE to a night street by a RECORDS shop; earbuds, a bass car drowned him out, headphones vs a trunk of subwoofers, a boombox over his head vs hydraulics; dug deep: a concert speaker stack dropped from the sky, the car went quiet, knob to 11, PLAY - the bass drop blew the car down the street; the fuse blew; the pigeon walked in wearing his blown-off headphones; lives on THE STREET."
+    "day 60 (comment): TikTok @parrothaircut 'He listens to music' - ran out of THE OFFICE to a night street by a RECORDS shop; earbuds, a bass car drowned him out, headphones vs a trunk of subwoofers, a boombox over his head vs hydraulics; dug deep: a concert speaker stack dropped from the sky, the car went quiet, knob to 11, PLAY - the bass drop blew the car down the street; the fuse blew; the pigeon walked in wearing his blown-off headphones; lives on THE STREET.",
+    "day 61 (comment): TikTok @parrothaircut 'He makes a matrix' - ran off THE STREET into a basement, typed a matrix into existence (99%, ENTER), it ate the room; deja-vu cat twice; an agent copied itself into a crowd; bullet time; stopped the code mid-air; snapped - the crowd burst into code; the cat walked out backwards; lives in THE MATRIX."
   ]
 }
