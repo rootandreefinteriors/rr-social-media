@@ -18,7 +18,7 @@ from star import falling_star
 
 N.setup()
 T, TE = N.T, N.TE
-OX = 200.0
+OX = 90.0                                # left of the window, so looking up at it reads as looking at it
 
 t_count, t_from, t_one = T("count"), T("from"), TE("one", 1)
 t_there, t_every, t_falling, t_wont, t_ive, t_like, t_youve, t_might, t_is, t_end = (
@@ -27,9 +27,9 @@ COUNTS = [T("five", 2), T("four"), T("three"), T("two"), T("one", 1)]
 STAR = t_one + 0.25                      # exactly on "One."
 
 # ------------------------------------------------------------------ poses (before OX)
-UP = P(STAND, head=(452, 990), look=(0.75, -0.9), tilt=0.12)
-UP_POINT = P(UP, relb=(562, 1088), rhand=(672, 1024), finger=1.0)          # finger raised toward the window
-UP_TICK = P(UP_POINT, rhand=(676, 1036))
+UP = P(STAND, head=(468, 766), look=(0.85, -0.8), tilt=0.13, swing=0.0)
+UP_POINT = P(UP, relb=(562, 992), rhand=(672, 878), finger=1.0)          # finger raised toward the window
+UP_TICK = P(UP_POINT, relb=(560, 1002), rhand=(664, 906))
 UP_SEE = P(UP_POINT, eyescale=1.18, tilt=0.16)
 CAM = P(STAND, look=(0.0, 0.0), tilt=0.03)
 CAM_SOFT = P(CAM, shut=0.2, tilt=0.06)
@@ -45,7 +45,7 @@ keys += [
     (t_ive - 0.2, CAM_SOFT, 1.2),                    # "I've made it so many times..."
     (t_like - 0.3, CAM, 1.0),                        # the candles
     (t_youve - 0.3, CAM_CLOSE, 1.0),                 # the line
-    (t_is - 0.4, P(UP, look=(0.5, -0.7)), 1.4),      # a glance back up at the window
+    (t_is - 0.4, UP, 1.2),      # a glance back up at the window
     (t_end - 0.3, CAM, 1.0),
 ]
 pose_track = Track(keys)
@@ -62,14 +62,14 @@ class Env:
 env_track = Env()
 
 # ------------------------------------------------------------------ camera: ONE continuous shot
-TWO = (720, 720, 1.15)                               # him and the window together
+TWO = (650, 850, 1.15)                               # him and the window together
 cam_track = Track([
     (0, (OX + 470, 880, 1.6), 0),
     (t_count + 0.3, TWO, 2.6),                       # out: him, finger up, the window
-    (STAR + 1.4, (800, 560, 1.25), 2.4),             # drift up toward the window: "Every night. Same second."
-    (t_wont - 0.6, (OX + 470, 900, 1.6), 3.0),       # down to him
-    (t_ive, (OX + 470, 880, 2.1), 3.5),              # in slowly
-    (t_youve - 0.4, (OX + 468, 870, 2.6), 3.5),      # closer for the line
+    (STAR + 1.4, (720, 690, 1.3), 2.4),             # drift up toward the window: "Every night. Same second."
+    (t_wont - 0.6, (OX + 480, 860, 1.6), 3.0),       # down to him
+    (t_ive, (OX + 470, 830, 1.8), 3.5),              # in slowly
+    (t_youve - 0.4, (OX + 460, 800, 2.0), 3.5),      # closer for the line
     (t_is - 0.8, TWO, 2.6),                          # out: him and the empty window
 ])
 follow_track = Track([(0, 0.0, 0)])

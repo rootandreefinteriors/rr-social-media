@@ -989,7 +989,7 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **voice:** voiced 2026-12-21 the old way (Roboto, eleven_v3, no accent tag, one take).
 - **script:** Hello? Is anyone out there? ...Count it down with me. ...From five. ...Five. ...Four. ...Three. ...Two. ...One. ...There. ...Every night. Same second. Same corner of the window. ...A falling star. ...And every night, I make the same wish. ...I won't tell you what. If I say it, it doesn't count. ...I've made it so many times, I don't even think anymore. It's just there. ...Like the last time you blew out candles. ...You probably didn't decide what to wish for. ...It was already there. ...You've probably made the same wish for years. ...You might not even want it anymore. ...Is it still the one you want?
 
-### D76 · trailing · "Tonight it's yours" (star 2/4; Christmas night) · 2026-12-25 (Fri) · 66.5 s
+### D76 · trailing · "Tonight it's yours" (star 2/4; Christmas night) · 2026-12-25 (Fri) · 62.7 s
 - **idea:** somebody has probably wished for you, and never told you.
 - **you:** strong. "Somebody has probably done that for you. Wished for you, on a candle, or a star. ...And never told you."
 - **first seconds:** turning up to the window, then to us: "Close your eyes when I say. ...Tonight, it's yours."
@@ -1000,8 +1000,8 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **sound:** one whispered stretch ("Make one."); a held silence for the star.
 - **hook:** "You opened them early. ...Didn't you." *Caught.*
 - **four elements:** C "Close your eyes when I say." · R someone else · E tender, hushed · T will he spend it on himself?
-- **cover:** 44.6 s (close, warm eyes, after the wish).
-- **voice:** voiced 2026-12-21 the old way (Roboto, eleven_v3, no accent tag, one take).
+- **cover:** 42.8 s (close, warm eyes, after the wish).
+- **voice:** re-recorded 2026-12-24 (the owner: the first take's accent was off); Roboto, eleven_v3, no accent tag.
 - **script:** Hello? Is anyone out there? ...Close your eyes when I say. ...Tonight, it's yours. ...There's a falling star. It comes past my window at the same second, every night. I always wish on it. ...Tonight, you can have it. ...It's nearly time. ...Close them. ...Now. ...Make one. ...I made one too. ...Not for me. ...For you. ...You'll never know what it was. ...Somebody has probably done that for you. Wished for you, on a candle, or a star. ...And never told you. ...You opened them early. ...Didn't you.
 
 ### D77 · missing · "It didn't come" (star 3/4, he loses hope) · 2026-12-26 (Sat) · 64.9 s

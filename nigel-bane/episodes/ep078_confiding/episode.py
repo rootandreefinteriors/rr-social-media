@@ -20,7 +20,7 @@ from star import falling_star
 
 N.setup()
 T, TE = N.T, N.TE
-OX = 220.0
+OX = 110.0
 
 t_sit, t_im, t_falling, t_ive, t_didnt, t_dont, t_ill, t_never, t_that, t_thats, t_and, t_you = (
     T("sit"), T("i'm"), T("falling"), T("i've"), T("didn't"), T("don't"), T("i'll"), T("never"), T("that"),
@@ -29,18 +29,19 @@ t_what, t_some, t_stopped, t_arrive, t_hello2 = T("what", 2), T("some"), T("stop
 STAR = t_arrive + 0.9
 
 # ------------------------------------------------------------------ poses (before OX): sitting, facing us
-SITC = P(SIT, head=(440, 1004), tilt=0.03, look=(0.0, 0.0))
+SITC = P(SIT, head=(440, 1004), tilt=0.03, look=(0.0, 0.0),        # one hand on the floor, one on his knee:
+         lelb=(380, 1330), lhand=(338, 1462), relb=(522, 1262), rhand=(560, 1272))   # every limb shows
 SIT_DOWN = P(SITC, look=(0.1, 0.5), tilt=-0.06)              # looking at the floor
 SIT_SHY = P(SIT_DOWN, shut=0.25, tilt=-0.1)
 SIT_WARM = P(SITC, eyescale=1.1, tilt=0.08)
 SIT_SOFT = P(SITC, shut=0.2, tilt=0.05)
-SIT_WAVE = P(SIT_WARM, relb=(560, 1250), rhand=(615, 1185))   # a small wave, low and out to the side
+SIT_WAVE = P(SIT_WARM, relb=(565, 1215), rhand=(628, 1110))   # a small wave, low and out to the side
 
 pose_track = Track([
     (0, KNOCK, 0),
     (t_sit - 0.1, P(STAND, look=(0.0, 0.3)), 0.6),
     (t_sit + 0.5, SITC, 1.5),                       # down onto the floor: "Sit with me."
-    (t_falling - 0.2, P(SITC, look=(0.3, -0.5), tilt=0.1), 1.2),   # a glance up and back toward the window
+    (t_falling - 0.2, P(SITC, head=(450, 1002), look=(0.85, -0.8), tilt=0.17), 1.2),   # a glance up and back toward the window
     (t_ive + 0.4, SITC, 1.2),
     (t_didnt - 0.2, SIT_DOWN, 1.0),                 # "It didn't come last night."
     (t_dont - 0.2, SITC, 1.0),                      # "I don't mind."
@@ -68,12 +69,12 @@ class Env:
 env_track = Env()
 
 # ------------------------------------------------------------------ camera: ONE continuous shot
-TWO = (720, 760, 1.12)                               # him on the floor, the window behind him
+TWO = (650, 850, 1.12)                               # him on the floor, the window behind him
 cam_track = Track([
     (0, (OX + 470, 880, 1.6), 0),
     (t_sit + 0.2, TWO, 2.6),                         # out with him as he sits
     (t_ill - 0.5, (OX + 450, 1060, 1.6), 3.0),       # in on him: "I'll tell you what I wished."
-    (t_that - 0.2, (OX + 445, 1050, 2.1), 3.5),      # closer for the wish
+    (t_that - 0.2, (OX + 450, 1070, 1.85), 3.5),      # closer for the wish
     (t_what - 0.6, (OX + 450, 1060, 1.7), 2.6),
     (t_arrive - 1.0, TWO, 3.0),                      # out: the window behind him, for the star
 ])

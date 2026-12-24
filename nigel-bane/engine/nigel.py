@@ -172,6 +172,14 @@ def configure(mood_track, pose_track, x_track, cam_track, follow_track, env_trac
     """Install an episode's timelines and precompute everything derived from them.
     draw_hook(cr, t, pose, env): episode-specific drawing in world space, right after Nigel is drawn."""
     g = globals()
+    # a head keyed down onto the torso hides the chest and arms ("half his body disappears", D75-77 first cuts)
+    for k in getattr(pose_track, "keys", []):
+        p = k[1]
+        if isinstance(p, dict) and "head" in p and not g.get("ALLOW_HEAD_ON_BODY"):
+            d = math.hypot(p["head"][0] - p["neck"][0], p["head"][1] - p["neck"][1])
+            if d < 120:
+                raise SystemExit(f"pose at t={k[0]:.2f}: head {p['head']} is only {d:.0f} from neck {p['neck']} (normal ~170): "
+                                 "it would cover his body. Move the neck too, or set N.ALLOW_HEAD_ON_BODY = True.")
     g["DRAW_HOOK"] = draw_hook
     g["LENS_BUGS"] = list(lens_bugs)
     g["GLASS_TAPS"] = list(glass_taps)

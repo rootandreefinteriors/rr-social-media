@@ -19,7 +19,7 @@ from star import falling_star
 
 N.setup()
 T, TE = N.T, N.TE
-OX = 200.0
+OX = 90.0                                # left of the window, so looking up at it reads as looking at it
 
 t_close, t_tonight, t_theres, t_always, t_tonight2, t_nearly, t_close2, t_now = (
     T("close"), T("tonight"), T("there's"), T("always"), T("tonight", 2), T("nearly"), T("close", 2), TE("now"))
@@ -31,7 +31,7 @@ STAR = t_now + 0.7
 # ------------------------------------------------------------------ poses (before OX)
 CAM = P(STAND, look=(0.0, 0.0), tilt=0.03)
 CAM_WARM = P(CAM, eyescale=1.06, tilt=0.07)
-WIN = P(STAND, head=(454, 992), look=(0.75, -0.85), tilt=0.12)
+WIN = P(STAND, head=(468, 766), look=(0.85, -0.8), tilt=0.13, swing=0.0)
 WISH = P(CAM, lelb=(400, 1250), lhand=(446, 1222), relb=(505, 1250), rhand=(462, 1222), shut=1.0, tilt=0.05)
 AFTER = P(CAM, shut=0.25, tilt=0.06)
 CAUGHT = P(CAM, eyescale=0.92, tilt=-0.1, look=(0.05, 0.05))
@@ -65,14 +65,14 @@ class Env:
 env_track = Env()
 
 # ------------------------------------------------------------------ camera: ONE continuous shot
-TWO = (720, 740, 1.15)                               # him and the window behind him
+TWO = (650, 850, 1.15)                               # him and the window behind him
 cam_track = Track([
     (0, (OX + 470, 880, 1.6), 0),
     (t_theres - 0.5, TWO, 2.8),                      # out: the window comes into view
-    (t_close2 - 0.4, (740, 760, 1.2), 2.0),          # held, a touch closer
-    (STAR + 1.6, (OX + 470, 900, 1.7), 3.0),         # in on him, eyes shut
-    (t_somebody - 0.6, (OX + 468, 880, 2.2), 3.5),   # closer for the line
-    (t_opened - 0.5, (OX + 465, 870, 2.6), 2.5),
+    (t_close2 - 0.4, (660, 840, 1.2), 2.0),          # held, a touch closer
+    (STAR + 1.6, (OX + 480, 850, 1.65), 3.0),         # in on him, eyes shut
+    (t_somebody - 0.6, (OX + 465, 820, 1.85), 3.5),   # closer for the line
+    (t_opened - 0.5, (OX + 460, 800, 2.0), 2.5),
 ])
 follow_track = Track([(0, 0.0, 0)])
 

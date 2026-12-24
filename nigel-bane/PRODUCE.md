@@ -317,6 +317,10 @@ flow `Hd8ptIktXVoBR4RvHhKB` (reuse it). Buffer (Nigel's own account): org `6ad3b
    run makes ~5, so ~3.5k). If it fails on quota, stop making episodes and report it. Then
    `creative_get_flow_run_status(flow_id, session_ids)` until done → `media[].url` (signed, expires in 2 h; download
    right away).
+   **Check the take before animating (owner, 2026-12-24: D76's accent was "way off").** Same voice, tags and settings
+   still give an off take now and then. Run `engine/check_voice.py` on the last 8 or so episodes plus the new one; if
+   its openerDist or words/s falls outside the others' range, make one new take and use the better one. Say in the
+   report that you can't hear the takes, only measure them.
 3. **Transcribe** for word timings: `creative_transcribe_audio(model_id="eleven_scribe_v1", flow_id=…, connect_from=[<the
    speech node_id>])`, then `creative_get_flow_run_status` → `transcripts[].words_download_url`.
 4. **Audio prep**, in a new folder `episodes/epNNN_slug/`:
@@ -464,6 +468,12 @@ the env var `NIGEL_FONT` overrides it).
 **Gotchas**
 - Hands near the head are hidden behind it; a hand held up beside the face can read as scratching the head or waving.
   Keep reaching/pointing hands out to the side, below the shoulder line.
+- **Head on the body (owner, 2026-12-24: "half his body disappears", D75–77 first cuts).** Standing, his head is at
+  y≈775; seated, ≈1005. The first cuts looked up at the window with a standing body and the head at y≈990, so it slid
+  down over his chest and arms. To look up at the window: `P(STAND, head=(468, 766), look=(0.85, -0.8), tilt=0.13)`
+  with him left of the window (offset ≈ 90). `configure` now refuses a pose whose head is under 120 from the neck. In
+  every still, check that the neck, body, both arms and both legs show. Seated, keep the arms clear of the legs (D78:
+  one hand on the floor, one on the knee).
 - Screen-space effects (crack, tape, palm, knuckle marks) sit on OUR side of the glass and don't move with the camera.
 - **Audio is stereo** (2026-11-10): the voice follows Nigel's screen position (`VOICE_WIDTH` 0.35) and warms slightly in
   close-ups; sounds pan to where they happen (`SFX_WIDTH` 0.5). `python3 episode.py --audio` remixes the sound of an

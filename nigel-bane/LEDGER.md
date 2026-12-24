@@ -421,6 +421,14 @@ helper `engine/star.py` (the falling star, drawn through `window_hook`). D74–7
 dated drafts (Dec 26–27) because Buffer's 10 scheduled slots are full. **Next to make: D79**, the start of a new arc;
 **D79 on needs a bank** (Chapter 3 runs to D90; landing: he chooses the repeating day anyway; gold eyes ~D84–88).
 
+**2026-12-24 (owner, after watching D75–78):** (1) D76's accent was "way off": re-recorded (one new take, same voice,
+tags, settings and script; ~270 credits). The first take measured as the outlier of D69–78 (opener distance 62.0
+against 48–58; slowest pace); the new one sits inside the range. New `engine/check_voice.py` runs this check on every
+new take. (2) "Half his body disappears": in D75–77 the look-up-at-the-window pose dropped his head onto his chest.
+Redone standing at full height, left of the window; D78's seated arms no longer fold into his legs. The engine now
+refuses a pose with the head on the body. Close-ups pulled back a little so the captions are bigger. All four
+being re-rendered; once checked, they replace the videos in the same Buffer posts (`?v=2`).
+
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,
 "The viewer and Nigel"). Add a row for every episode from D54. "At stake" is the living thing the viewer is worried
