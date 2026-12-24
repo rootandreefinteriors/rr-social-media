@@ -1,30 +1,32 @@
 {
   "show": "let the comments decide",
-  "day": 62,
+  "day": 63,
   "last_episode": {
-    "day": 62,
+    "day": 63,
     "type": "comment",
-    "folder": "episodes/ep062",
-    "video": "videos/day062.mp4",
-    "posted_at": "2026-12-23T19:00-05:00 (scheduled)",
+    "folder": "episodes/ep063",
+    "video": "videos/day063.mp4",
+    "posted_at": "2026-12-24T19:00-05:00 (scheduled)",
     "buffer": {
-      "tiktok": "6b2c21750af4bcbb625a5e8b",
-      "instagram": "6b2c21782880381f190ba058"
+      "tiktok": "6b2d73a3bc1a406ff0bbd9d7",
+      "instagram": "6b2d73a67d6a8c0c228cf38b"
     },
-    "note": "Buffer uses the commit-pinned raw URL @cfa690f (passed as video url)."
+    "note": "Buffer uses the commit-pinned raw URL @9e72696 (passed as video url)."
   },
-  "ask_since_day": 62,
+  "ask_since_day": 63,
   "waiting_streak": 0,
   "world": {
-    "location": "THE WAREHOUSE (day 62): ep062 at KX=640000000 - an endless government warehouse (wh_bg(): brown back wall with rows of ceiling lamps, depth rows of identical wooden crates stacked to the horizon, a concrete floor). His own crate (TOP SECRET / DO NOT OPEN / 9906753, lid off on the floor to its right) stands right behind his spot; two more identical crates at KX-760 and KX+760 each hold the black deja-vu cat (it peeks out of both). He stands at KX-20 (the ask). S.floor=False. Plain white, just his curl.",
+    "location": "THE PLAYGROUND (day 63): ep063 at PG=700000000 - a playground at dusk (pg_world(): solid purple/pink/orange sky bands with first stars, purple house silhouettes with lit windows, a chain-link fence with a green PLAYGROUND / OPEN TILL DARK sign at PG+2300, grass band, sandy ground; slide at PG-2700, swing set at PG-1250, sandbox at PG+2450, lamp post at PG+1650, O.draw_bench at BEN=PG+700). He stands at BEN-520 (the ask). S.floor=False. Plain white, his curl; HELLO ? name sticker on his chest; friendship bracelet on his right wrist.",
     "companions": [
-      "the black DEJA-VU CAT (from the matrix) - glitched into the warehouse, lives in two crates at once next to his (not really his)",
+      "THE FRIEND (day 63): a stick figure like him in a BLUE BEANIE with a white pompom (draw_beanie in ep063), same HELLO '?' sticker, same deadpan, and he can pull things out of his hip too. Ticked YES on the note. Sits on the playground bench.",
+      "the black DEJA-VU CAT - stays in the two crates in THE WAREHOUSE (left behind, day 63)",
       "the grey city PIGEON (day 58) - THE BOSS (tiny red tie), wearing his red HEADPHONES - LEFT BEHIND on THE STREET (day 60), bobbing outside the RECORDS shop",
       "THE GATOR (ep055 gator(), wears Bub's conductor's cap) stays on the FLORIDA beach - left behind",
       "HER (the little green alien with the pink bow), the four grown kids and JERRY (T. rex) are far away up in the rock quarry (day 53) - not here",
       "left behind (never going back): THE OFFICE (cubicle, paper mountain, SUNDAY? note, PC LOAD LETTER copier), THE STEPS (plaza, 130 steps, elevator, statue), IRON PIT (gym: cracked mirror, bent 500 bar, pink 1 LB, MASS shaker), SNATCHED WIGS (wig shop: bald foam heads, broken fan, torn MORE FUN poster), FLORIDA (gator, sinkhole, lawn chair), ROCK BOTTOM, the Earth town + his house (SOLD!), THE QUARRY, MOON PARK, the LUNAR ZEPHYR, BIG CITY, the backyard (TATER + TOT), the jet island, Mars"
     ],
     "props": [
+      "day 63: left the warehouse through the EXIT roller door; the cat(s) ducked back into their crates. At THE PLAYGROUND: HELLO MY NAME IS '?' sticker (on his chest), a FREE HUGS sign lying flat on the ground right of the bench, the fired rocket's empty stick on the ground, a friendship bracelet (his right wrist), the YES/NO note went back into his hip",
       "day 62: answered the ringing payphone out of the matrix (the matrix payphone stays there) into a night parking lot; a helicopter spotlight, two black SUVs, a clown car of agents in suits/shades/earpieces (left in the lot); hands up, TOP SECRET folder, dogpile; back seat between two agents; SUBLEVEL 99 interrogation room (lamp, one-way mirror, EXHIBIT A/B folder on the table, STORE button) - won the stare-off, the agent hit STORE, a giant crate dropped over him and sank through the floor into THE WAREHOUSE",
       "day 61: made a matrix - typed it into existence on an old computer in a basement (99%... ENTER), it ate the room; bullet-time dodged the agents' code chunks, stopped the second volley with one hand, snapped his fingers and the whole agent crowd burst into code. Left on THE STREET: the dead speaker stack, the pigeon in the headphones",
       "day 59: got the job (HIRED), stamped every paper by 5:00 with a stamp from his hip; the OUT tower fell on him - his desk, the stamp and the SATURDAY? note are buried under the paper mountain in the cubicle; SUNDAY? note on top",
@@ -120,7 +122,8 @@
     "He gets a job",
     "He listens to music",
     "He makes a matrix",
-    "He gets kidnapped by the Secret Service for building a matrix."
+    "He gets kidnapped by the Secret Service for building a matrix.",
+    "He tries to make a friend."
   ],
   "history": [
     {
@@ -378,6 +381,7 @@
     "day 59 (comment): TikTok @parrothaircut 'He gets a job' - ran out of THE STEPS to an office; the boss chair spun round: the pigeon in a tie, HIRED; stamped a paper tower faster and faster, last stamp at 5:00; SATURDAY? note; slumped on the OUT tower, buried in a paper mountain; the pigeon dropped SUNDAY?; lives in THE OFFICE cubicle.",
     "day 60 (comment): TikTok @parrothaircut 'He listens to music' - ran out of THE OFFICE to a night street by a RECORDS shop; earbuds, a bass car drowned him out, headphones vs a trunk of subwoofers, a boombox over his head vs hydraulics; dug deep: a concert speaker stack dropped from the sky, the car went quiet, knob to 11, PLAY - the bass drop blew the car down the street; the fuse blew; the pigeon walked in wearing his blown-off headphones; lives on THE STREET.",
     "day 61 (comment): TikTok @parrothaircut 'He makes a matrix' - ran off THE STREET into a basement, typed a matrix into existence (99%, ENTER), it ate the room; deja-vu cat twice; an agent copied itself into a crowd; bullet time; stopped the code mid-air; snapped - the crowd burst into code; the cat walked out backwards; lives in THE MATRIX.",
-    "day 62 (comment): TikTok @parrothaircut 'He gets kidnapped by the Secret Service for building a matrix.' - answered a ringing payphone out of the matrix into a night lot; spotlight, two SUVs, clown car of agents, hands up, TOP SECRET folder, dogpile; squished in the back seat; SUBLEVEL 99 interrogation, won the stare-off; the agent hit STORE: a giant crate dropped on him and shipped him to the endless warehouse; popped out; the deja-vu cat in two crates; lives in THE WAREHOUSE."
+    "day 62 (comment): TikTok @parrothaircut 'He gets kidnapped by the Secret Service for building a matrix.' - answered a ringing payphone out of the matrix into a night lot; spotlight, two SUVs, clown car of agents, hands up, TOP SECRET folder, dogpile; squished in the back seat; SUBLEVEL 99 interrogation, won the stare-off; the agent hit STORE: a giant crate dropped on him and shipped him to the endless warehouse; popped out; the deja-vu cat in two crates; lives in THE WAREHOUSE.",
+    "day 63 (comment): TikTok @parrothaircut 'He tries to make a friend.' - the deja-vu cat ducked back into its crate (twice); ran out of THE WAREHOUSE through EXIT to a playground at dusk; HELLO '?' sticker; a newspaper guy on the bench raised his paper higher and left; FREE HUGS scared off a jogger; a firework rocket taller than him wrote BE MY FRIEND? across the sky and its stick bonked him; a guy in a blue beanie (same '?' sticker) walked in, ticked YES on the note; fist bump, smiles; on the bench the friend pulled a friendship bracelet out of HIS hip; lives at THE PLAYGROUND."
   ]
 }
