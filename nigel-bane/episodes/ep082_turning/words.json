@@ -1,0 +1,392 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.317,
+  "end": 0.48
+ },
+ {
+  "text": "Is",
+  "start": 0.827,
+  "end": 1.52
+ },
+ {
+  "text": "anyone",
+  "start": 1.577,
+  "end": 1.92
+ },
+ {
+  "text": "out",
+  "start": 1.98,
+  "end": 2.16
+ },
+ {
+  "text": "there?",
+  "start": 2.213,
+  "end": 2.56
+ },
+ {
+  "text": "Wait",
+  "start": 3.32,
+  "end": 3.8
+ },
+ {
+  "text": "with",
+  "start": 3.864,
+  "end": 4.12
+ },
+ {
+  "text": "me.",
+  "start": 4.253,
+  "end": 4.6
+ },
+ {
+  "text": "It's",
+  "start": 6.355,
+  "end": 6.76
+ },
+ {
+  "text": "nearly",
+  "start": 6.806,
+  "end": 7.08
+ },
+ {
+  "text": "midnight.",
+  "start": 7.16,
+  "end": 7.88
+ },
+ {
+  "text": "This",
+  "start": 8.54,
+  "end": 9.02
+ },
+ {
+  "text": "clock",
+  "start": 9.1,
+  "end": 9.5
+ },
+ {
+  "text": "has",
+  "start": 9.56,
+  "end": 9.74
+ },
+ {
+  "text": "an",
+  "start": 9.767,
+  "end": 9.82
+ },
+ {
+  "text": "alarm.",
+  "start": 9.927,
+  "end": 10.54
+ },
+ {
+  "text": "I",
+  "start": 11.1,
+  "end": 11.59
+ },
+ {
+  "text": "set",
+  "start": 11.67,
+  "end": 11.91
+ },
+ {
+  "text": "it",
+  "start": 11.937,
+  "end": 11.99
+ },
+ {
+  "text": "myself,",
+  "start": 12.104,
+  "end": 12.87
+ },
+ {
+  "text": "for",
+  "start": 12.97,
+  "end": 13.27
+ },
+ {
+  "text": "midnight.",
+  "start": 13.341,
+  "end": 14.07
+ },
+ {
+  "text": "Every",
+  "start": 14.705,
+  "end": 15.26
+ },
+ {
+  "text": "night",
+  "start": 15.327,
+  "end": 15.66
+ },
+ {
+  "text": "I've",
+  "start": 15.74,
+  "end": 15.9
+ },
+ {
+  "text": "listened",
+  "start": 15.953,
+  "end": 16.38
+ },
+ {
+  "text": "to",
+  "start": 16.46,
+  "end": 16.62
+ },
+ {
+  "text": "it",
+  "start": 16.7,
+  "end": 16.86
+ },
+ {
+  "text": "tick.",
+  "start": 16.94,
+  "end": 17.42
+ },
+ {
+  "text": "Tonight",
+  "start": 17.955,
+  "end": 18.66
+ },
+ {
+  "text": "it",
+  "start": 18.74,
+  "end": 18.9
+ },
+ {
+  "text": "gets",
+  "start": 18.964,
+  "end": 19.22
+ },
+ {
+  "text": "to",
+  "start": 19.273,
+  "end": 19.38
+ },
+ {
+  "text": "ring.",
+  "start": 19.46,
+  "end": 19.94
+ },
+ {
+  "text": "I",
+  "start": 20.675,
+  "end": 20.93
+ },
+ {
+  "text": "don't",
+  "start": 20.99,
+  "end": 21.25
+ },
+ {
+  "text": "know",
+  "start": 21.298,
+  "end": 21.49
+ },
+ {
+  "text": "what",
+  "start": 21.538,
+  "end": 21.73
+ },
+ {
+  "text": "it'll",
+  "start": 21.783,
+  "end": 22.05
+ },
+ {
+  "text": "change.",
+  "start": 22.141,
+  "end": 22.77
+ },
+ {
+  "text": "Nearly.",
+  "start": 24.077,
+  "end": 24.34
+ },
+ {
+  "text": "Oh.",
+  "start": 28.77,
+  "end": 29.1
+ },
+ {
+  "text": "It",
+  "start": 29.72,
+  "end": 30.05
+ },
+ {
+  "text": "rang.",
+  "start": 30.162,
+  "end": 30.77
+ },
+ {
+  "text": "Same",
+  "start": 32.28,
+  "end": 32.76
+ },
+ {
+  "text": "room.",
+  "start": 32.872,
+  "end": 33.96
+ },
+ {
+  "text": "Same",
+  "start": 34.28,
+  "end": 34.76
+ },
+ {
+  "text": "me.",
+  "start": 34.893,
+  "end": 35.32
+ },
+ {
+  "text": "I",
+  "start": 37.045,
+  "end": 37.3
+ },
+ {
+  "text": "thought",
+  "start": 37.34,
+  "end": 37.62
+ },
+ {
+  "text": "something",
+  "start": 37.668,
+  "end": 38.1
+ },
+ {
+  "text": "would",
+  "start": 38.127,
+  "end": 38.26
+ },
+ {
+  "text": "be",
+  "start": 38.313,
+  "end": 38.42
+ },
+ {
+  "text": "different,",
+  "start": 38.484,
+  "end": 39.58
+ },
+ {
+  "text": "after.",
+  "start": 39.667,
+  "end": 40.18
+ },
+ {
+  "text": "Tomorrow,",
+  "start": 41.16,
+  "end": 41.94
+ },
+ {
+  "text": "you'll",
+  "start": 41.98,
+  "end": 42.18
+ },
+ {
+  "text": "probably",
+  "start": 42.242,
+  "end": 42.74
+ },
+ {
+  "text": "wake",
+  "start": 42.804,
+  "end": 43.06
+ },
+ {
+  "text": "up",
+  "start": 43.167,
+  "end": 43.38
+ },
+ {
+  "text": "as",
+  "start": 43.487,
+  "end": 43.7
+ },
+ {
+  "text": "exactly",
+  "start": 43.79,
+  "end": 44.42
+ },
+ {
+  "text": "the",
+  "start": 44.46,
+  "end": 44.58
+ },
+ {
+  "text": "same",
+  "start": 44.644,
+  "end": 44.9
+ },
+ {
+  "text": "person.",
+  "start": 44.991,
+  "end": 45.62
+ },
+ {
+  "text": "You",
+  "start": 46.275,
+  "end": 46.68
+ },
+ {
+  "text": "don't",
+  "start": 46.7,
+  "end": 46.84
+ },
+ {
+  "text": "have",
+  "start": 46.904,
+  "end": 47.16
+ },
+ {
+  "text": "to",
+  "start": 47.213,
+  "end": 47.32
+ },
+ {
+  "text": "fix",
+  "start": 47.4,
+  "end": 47.64
+ },
+ {
+  "text": "that",
+  "start": 47.704,
+  "end": 47.96
+ },
+ {
+  "text": "first.",
+  "start": 48.067,
+  "end": 49.22
+ },
+ {
+  "text": "It's",
+  "start": 50.639,
+  "end": 50.81
+ },
+ {
+  "text": "all",
+  "start": 50.85,
+  "end": 50.97
+ },
+ {
+  "text": "right.",
+  "start": 51.05,
+  "end": 51.53
+ },
+ {
+  "text": "Look.",
+  "start": 53.22,
+  "end": 53.7
+ },
+ {
+  "text": "Somebody's",
+  "start": 53.869,
+  "end": 55.13
+ },
+ {
+  "text": "celebrating.",
+  "start": 55.197,
+  "end": 56.09
+ }
+]
