@@ -100,6 +100,7 @@ Views come from the engagement reviews. The user tracks followers in TikTok's ap
 | 2026-12-11 | ~26,900 (42,951 all-time minus 16,006 at the Nov 11 snapshot; Gary vs Larry left out) | ~990 |
 | 2026-12-16 | ~27,400 (47,436 all-time minus 24,627 at the Nov 21 snapshot = 22,809 over 25 days, scaled to 30; no snapshot near Nov 16; Gary vs Larry left out) | ~935 |
 | 2026-12-21 | 26,747 (51,374 all-time minus 24,627 at the Nov 21 snapshot, exactly 30 days; Gary vs Larry left out) | ~820 |
+| 2026-12-26 | 26,895 (54,914 all-time minus 28,019 at the Nov 26 snapshot, exactly 30 days; Gary vs Larry left out) | ~740 |
 
 ## Four elements (C / R / E / T)
 Check this before scripting. Within any 3 days, don't repeat the command's wording, the area of life R lands on, the
@@ -428,6 +429,15 @@ new take. (2) "Half his body disappears": in D75–77 the look-up-at-the-window 
 Redone standing at full height, left of the window; D78's seated arms no longer fold into his legs. The engine now
 refuses a pose with the head on the body. Close-ups pulled back a little so the captions are bigger. All four
 re-rendered, checked and swapped into the same Buffer posts (`?v=2`), all still scheduled.
+
+**2026-12-26 (cloud review, Days 71–75):** no under-performers overall. The cricket arc was the chapter's best run
+(D74 `wintering` +0.95, D72 `stopping` +0.80, D73 `echoing` +0.80); D71 `resting` (+0.34, the calm arc-ending) and
+D75 `recurring` (−0.45, its TikTok counted only 100 views at 17.5 h, young and unexplained; Instagram normal) were
+normal. TikTok ~740 a day, 26,895 in 30 days; Instagram growing (~1,240 a day). BIBLE: "Where we are", "A creature
+he's tender with", "Danger you can see" and "Dares and tests" updated; **new arc the clock (D79–82)** and **the cold
+(D83–86; D83 in full, D84–86 sketched)**, FEAR-led to correct the LOVE drift (D71–78: six LOVE-led of eight).
+Variation flags to avoid next: "tender" as the colour several days running (D71–73), the turn/test alternation
+(D70–73). **D84 onward needs full entries.**
 
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,

@@ -35,13 +35,13 @@ confirm them in TikTok Studio → Creator Rewards before relying on them:
 - **AI label: never (user's decision, 2026-11-05, final).** Posts go out with the AI label off. Don't raise it
   again, and don't recommend turning it on.
 
-**Where we are (2026-12-21):**
-- TikTok: about 51,400 views in total for the show, 26,747 of them in the last 30 days, gaining about 820 a day.
-  TikTok reach is flat and slipping slightly: D55–70 all drew 680–1,079 TikTok views however well each one held
-  people. Instagram is growing: about 32,300 in total; all five of D66–70 scored clear over there, and D70 and D69 are
-  its 4th and 5th biggest posts.
+**Where we are (2026-12-26):**
+- TikTok: about 54,900 views in total for the show, 26,895 of them in the last 30 days, gaining about 740 a day.
+  TikTok reach is flat: D55–74 all drew 680–1,079 TikTok views however well each one held people (D75 started at
+  100, young and unexplained). Instagram is growing: about 38,400 in total, ~1,240 a day; all five of D71–75 scored
+  clear over there.
 - Followers: the user tracks them in TikTok's app. Don't ask for them.
-- Needed: about 3,300 TikTok views a day, so roughly four times the current rate.
+- Needed: about 3,300 TikTok views a day, so roughly four and a half times the current rate.
 - Followers come from viewers wanting the next episode. That is why prop arcs and recurring beats matter (see "Build on
   what works").
 
@@ -271,6 +271,10 @@ Compound what has already worked, rather than adding a new kind of thing each da
   D54 (he waits on his stomach for the snail to come out; +1.08) and D55 (the snail crosses his hand to your finger on
   the glass; +1.00, the best Instagram watch since D43), both scored clear over. Confirms the owner's "affection for
   creatures" lever. Keep it about one arc in five so it stays special. Low–medium confidence (both young).
+  **The cricket (D72–74) was the best arc of Chapter 3 (review 2026-12-26):** +0.85 overall / +0.61 TikTok, the
+  batch's best TikTok watch and like rates. Its scare did best: D74 (the cricket lying still in the cold; the viewer
+  helps him look for it; +0.95, 13% of TikTok viewers liked it). Medium confidence. Still one creature arc in five:
+  what to carry into other arcs is the scare the viewer helps with.
 - **Rates up, TikTok reach patchy (review 2026-12-06).** D51–55 have the best TikTok like and watch rates of the show,
   but D51, D53 and D54 reached only 320–560 TikTok viewers against ~900–1,000 for D46–50, D52 and D55. Nothing in the
   episodes separates the two groups (low confidence that the D53–54 voice differences played a part; the voice is
@@ -287,7 +291,9 @@ Compound what has already worked, rather than adding a new kind of thing each da
   Instagram; on TikTok alone the order flips). **And again (review 2026-12-21):** the sun arc (D68–70: no object
   at all, just Nigel, his arms and the window) averages +0.76; what carries an arc is Nigel at stake with a visible
   yes/no, not the prop. The two LOVE-led episodes of D66–70 (D67, D68; both with Nigel at stake) beat the three
-  FEAR-led ones (+0.91 against +0.66), so the earlier FEAR lean hasn't held. Low–medium confidence.
+  FEAR-led ones (+0.91 against +0.66), so the earlier FEAR lean hasn't held. Low–medium confidence. **The calm
+  ending dipped again (review 2026-12-26):** D71 (the sun comes up on its own, nothing alive at risk; +0.34, the
+  batch's lowest TikTok like rate) trails the three cricket episodes, like D57 and D63 before it.
 - **Catch the viewer in the act (review 2026-11-06).** A line about what the viewer is doing *right now*, while
   watching: "the face you're making right now, watching this" (D24), "Try to stop watching me" (D18), "it was you"
   (D20), "most people only ever see the word for you" (D12). These four have the highest shares/saves of the show and
@@ -305,7 +311,8 @@ Compound what has already worked, rather than adding a new kind of thing each da
   him; +1.06, most TikTok shares and comments of its batch) and D70 (he begs "Tell me it's still dark" while the viewer
   can see the sun behind him; +1.02, most TikTok comments, the show's second-most Instagram shares) were the clear
   over-performers of D66–70; D66 (the wall sealed with nothing for the viewer to do) was the lowest (+0.45).
-  Low–medium confidence.
+  Low–medium confidence. **D73** (the viewer clicks their tongue with him; a silence; two chirps answer) drew
+  the most TikTok comments per view and the best TikTok watch of D71–75 (review 2026-12-26).
 - **The hard reset (D43 on; review 2026-11-26):** D43–45 average +0.29 overall, about level with D36–40 (+0.33);
   TikTok likes per view are up, watch % a little down. **Judged again 2026-12-01 with D46–50:** D43–50 average +0.38
   overall / +0.32 TikTok against +0.29 / +0.16 for D36–42 (fresh numbers); TikTok likes per view 9.2% against 8.5%.
@@ -888,6 +895,67 @@ stays secret until D78. No example lists in this arc (review 2026-12-21).
   silence) ·
   **Ending:** action (the star crosses behind him; he doesn't look; "...Hello.")
   **Feel for Nigel:** he tells us the secret, and it was us.
+
+### Ch 3 sixth arc: the clock (D79–82) — theme: *waiting for it to be time* (written by the 2026-12-26 review)
+Levers: Nigel at stake (scared of what happens when it rings; skipping his own day), tenderness with an object (he
+winds it back to life against his cheek), the viewer in the hard moment ("Tell me when to stop"). Lead feelings: FEAR,
+FEAR, LOVE, LOVE (D71–78 drifted to six LOVE-led of eight; this corrects it). Theme family: waiting / "when it's time"
+(new). Prop: a small wind-up alarm clock with two bells on top and a paper tag "for nigel" (tagged gifts; new to the
+show), on the floor; its tick is the featured close sound every day. Named every episode ("a clock"), so it reads cold.
+Exit (D82): after it rings at midnight, the camera drifts to the window, and when it drifts back the clock is gone; he
+looks at the empty floor, then at us (no floating, nothing seen moving it). D82 airs on New Year's Eve: midnight and
+the far-off fireworks in the window carry it, never named. No example lists.
+- **79 · `expecting` FEAR (CLOCK 1/4, arrival)** — *There probably isn't going to be a moment that tells you it's time.
+  You'd have heard it by now.* Day. The clock on the floor, ticking; he crouches well back from it. Somebody set the
+  alarm ("Not me."). He has waited all day, scared, for it to ring; the big hand creeps to the alarm hand (close on
+  the face); it gets there; a long silence; it doesn't ring. **Bridge:** he waited all day for it to tell him
+  something → you're waiting to be told it's time (to start, to leave, to say it). **C:** "Stay back with me. ...It's
+  going to ring." · **T (fear, Nigel at stake):** what happens when it rings? It doesn't. **R:** caught ("You thought
+  of it, just now.") · **Ending:** flat fact ("You'd have heard it by now.")
+  **Feel for Nigel:** he is scared of a little clock, and he waited all day for it.
+- **80 · `skipping` FEAR (CLOCK 2/4)** — *You've probably wished whole weeks away to get to one day. They were yours
+  too.* Morning. He holds the clock and turns its knob to wind the hands on, so the alarm (set for tonight) comes
+  sooner. As the hands spin, the window races through the day: the sun climbs, crosses, goes orange (the signature
+  visual: a time-lapse window). He stops himself at dusk, just before the alarm. **Bridge:** he wound the day away
+  to get to the ringing → the weeks you wish away to get to one day. **C:** "Tell me when to stop." · **T (fear,
+  Nigel at stake: his day):** will he stop before it's all gone? Only just, at dusk. **R:** the test (he winds and
+  waits for you to say stop) · **Ending:** caught ("You didn't tell me to stop. ...You wanted to see it ring too.")
+  **Feel for Nigel:** he looks at the dusk he skipped; the viewer let him.
+- **81 · `abiding` LOVE (CLOCK 3/4)** — *There's probably someone you're going to call when you have time. ...Call them
+  before you have time.* Night. Silence: the clock has run down. He lies on the floor with it, winds the key on its
+  back (the ratchet is the close sound), holds it to his ear; nothing; a tiny shake; then a tick, and ticking. "There
+  you are." **Bridge:** it stopped because nobody wound it; he was so busy waiting on it he forgot to look after it →
+  the person waiting for you to have time. They keep going a long time on very little. Not forever. **C:** "Put your
+  ear close. ...Like me." · **T (love):** will it start again? It does. **R:** someone else · **Ending:** instruction
+  ("Call them. ...Before you have time.")
+  **Feel for Nigel:** the clock against his cheek; his relief.
+- **82 · `turning` LOVE (CLOCK 4/4, the clock leaves; airs New Year's Eve)** — *Tomorrow you'll probably wake up as
+  exactly the same person. You don't have to fix that first.* Night. He set the alarm himself, for midnight, and sits
+  facing it. It rings (two little bells); he flinches, then lets it ring out; tiny fireworks far off in the window.
+  Nothing in the room changes. **Bridge:** he waited for the bell to change something; it rang, and he's the same →
+  you, tomorrow. **C:** "Wait with me. ...It's nearly midnight." · **T (love, with unease):** will it ring, and what
+  then? It rings; nothing changes; he's all right. **R:** the turn · **Ending:** action (the camera drifts to the
+  fireworks; back: the clock is gone; he looks at the empty floor, then at us).
+  **Feel for Nigel:** his flinch, then his small calm; he lets it go.
+
+### Ch 3 seventh arc: the cold (D83–86) — theme: *getting through* (written by the 2026-12-26 review; D84–86 to be written in full by the next run)
+Levers: Nigel in danger (the cold, with a visible measure: frost creeping across the inside of the window, his breath
+showing, his hands slowing), the viewer warming him, the first gold in his eyes (spine: ~D84–88). Lead feelings: FEAR,
+LOVE, FEAR, LOVE. Theme family: endurance / getting through (new). Prop: frost on the inside of the window glass,
+growing from the corners; snow outside. Exit (D86): the sun reaches the window and the frost melts and runs off on
+camera.
+- **83 · `enduring` FEAR (COLD 1/4; airs New Year's Day)** — *The hardest thing you've got through, probably nobody
+  saw. You did it like this: one small thing, then the next.* Morning, freezing. Ice on the inside of the window,
+  creeping in from the corners; his breath shows. He rubs his hands, breathes on them, keeps moving; if he stops, he
+  slows. Partway he does slow, nearly stops, eyes heavy (the scare); he makes himself start again. **Bridge:** he
+  gets through the cold by doing the next small thing, and nobody sees it → the hardest thing you got through.
+  **C:** "Rub your hands together. Like this. ...Faster." · **T (fear, Nigel at stake):** will he keep moving? He
+  nearly stops, then goes on; the frost stops short of the middle. **R:** the test ("Are yours warm yet?") ·
+  **Ending:** admission ("I don't know how long it lasts. ...I'm not stopping to find out.")
+  **Feel for Nigel:** he's freezing and won't stop; the viewer rubs their hands with him.
+- 84 (sketch) · LOVE — too cold to move his hands; the viewer breathes on the screen and the fog reaches him; the
+  first flicker of gold in his eyes. 85 (sketch) · FEAR — the frost nearly closes the window; he loses hope (flat,
+  calm), a measure still moving. 86 (sketch) · LOVE — the sun reaches the glass; the frost melts and runs off (exit).
 
 **Ch 4 — The Other Window (D91–120) · Are there other minds?** Sonder, empathy, the people you'll never know. Prop: a far
 window across the way; a light; a figure (stays). Seeds: *everyone you passed today has a head as loud as yours* · *you're
