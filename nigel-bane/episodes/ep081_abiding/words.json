@@ -1,0 +1,477 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.443,
+  "end": 0.64
+ },
+ {
+  "text": "Is",
+  "start": 0.88,
+  "end": 1.36
+ },
+ {
+  "text": "anyone",
+  "start": 1.406,
+  "end": 1.68
+ },
+ {
+  "text": "out",
+  "start": 1.76,
+  "end": 2.0
+ },
+ {
+  "text": "there?",
+  "start": 2.053,
+  "end": 2.4
+ },
+ {
+  "text": "Put",
+  "start": 3.125,
+  "end": 3.53
+ },
+ {
+  "text": "your",
+  "start": 3.578,
+  "end": 3.77
+ },
+ {
+  "text": "ear",
+  "start": 3.85,
+  "end": 4.09
+ },
+ {
+  "text": "close.",
+  "start": 4.223,
+  "end": 4.97
+ },
+ {
+  "text": "Like",
+  "start": 5.74,
+  "end": 6.22
+ },
+ {
+  "text": "me.",
+  "start": 6.353,
+  "end": 6.7
+ },
+ {
+  "text": "Hear",
+  "start": 7.38,
+  "end": 7.86
+ },
+ {
+  "text": "that?",
+  "start": 7.972,
+  "end": 8.5
+ },
+ {
+  "text": "Nothing.",
+  "start": 10.895,
+  "end": 11.6
+ },
+ {
+  "text": "This",
+  "start": 13.03,
+  "end": 13.51
+ },
+ {
+  "text": "clock",
+  "start": 13.617,
+  "end": 14.15
+ },
+ {
+  "text": "has",
+  "start": 14.21,
+  "end": 14.39
+ },
+ {
+  "text": "ticked",
+  "start": 14.47,
+  "end": 14.87
+ },
+ {
+  "text": "next",
+  "start": 14.966,
+  "end": 15.35
+ },
+ {
+  "text": "to",
+  "start": 15.403,
+  "end": 15.51
+ },
+ {
+  "text": "me",
+  "start": 15.617,
+  "end": 15.83
+ },
+ {
+  "text": "since",
+  "start": 15.897,
+  "end": 16.23
+ },
+ {
+  "text": "it",
+  "start": 16.283,
+  "end": 16.39
+ },
+ {
+  "text": "came.",
+  "start": 16.502,
+  "end": 17.03
+ },
+ {
+  "text": "Tonight,",
+  "start": 18.445,
+  "end": 19.15
+ },
+ {
+  "text": "it",
+  "start": 19.23,
+  "end": 19.39
+ },
+ {
+  "text": "stopped.",
+  "start": 19.48,
+  "end": 20.27
+ },
+ {
+  "text": "Nobody",
+  "start": 21.03,
+  "end": 21.66
+ },
+ {
+  "text": "wound",
+  "start": 21.74,
+  "end": 22.14
+ },
+ {
+  "text": "it.",
+  "start": 22.22,
+  "end": 22.46
+ },
+ {
+  "text": "I",
+  "start": 23.315,
+  "end": 23.57
+ },
+ {
+  "text": "was",
+  "start": 23.63,
+  "end": 23.81
+ },
+ {
+  "text": "so",
+  "start": 23.917,
+  "end": 24.13
+ },
+ {
+  "text": "busy",
+  "start": 24.194,
+  "end": 24.45
+ },
+ {
+  "text": "waiting",
+  "start": 24.51,
+  "end": 24.93
+ },
+ {
+  "text": "for",
+  "start": 24.99,
+  "end": 25.17
+ },
+ {
+  "text": "it",
+  "start": 25.223,
+  "end": 25.33
+ },
+ {
+  "text": "to",
+  "start": 25.383,
+  "end": 25.49
+ },
+ {
+  "text": "ring,",
+  "start": 25.57,
+  "end": 26.13
+ },
+ {
+  "text": "I",
+  "start": 26.33,
+  "end": 26.53
+ },
+ {
+  "text": "forgot",
+  "start": 26.587,
+  "end": 26.93
+ },
+ {
+  "text": "to",
+  "start": 26.983,
+  "end": 27.09
+ },
+ {
+  "text": "look",
+  "start": 27.122,
+  "end": 27.25
+ },
+ {
+  "text": "after",
+  "start": 27.33,
+  "end": 27.73
+ },
+ {
+  "text": "it.",
+  "start": 27.837,
+  "end": 28.13
+ },
+ {
+  "text": "There's",
+  "start": 28.63,
+  "end": 29.26
+ },
+ {
+  "text": "a",
+  "start": 29.28,
+  "end": 29.3
+ },
+ {
+  "text": "key",
+  "start": 29.42,
+  "end": 29.78
+ },
+ {
+  "text": "on",
+  "start": 29.833,
+  "end": 29.94
+ },
+ {
+  "text": "the",
+  "start": 29.96,
+  "end": 30.02
+ },
+ {
+  "text": "back.",
+  "start": 30.148,
+  "end": 30.82
+ },
+ {
+  "text": "Come",
+  "start": 34.024,
+  "end": 34.05
+ },
+ {
+  "text": "on.",
+  "start": 34.183,
+  "end": 34.53
+ },
+ {
+  "text": "There.",
+  "start": 37.745,
+  "end": 38.3
+ },
+ {
+  "text": "There",
+  "start": 38.935,
+  "end": 39.49
+ },
+ {
+  "text": "you",
+  "start": 39.55,
+  "end": 39.73
+ },
+ {
+  "text": "are.",
+  "start": 39.81,
+  "end": 40.21
+ },
+ {
+  "text": "It",
+  "start": 41.163,
+  "end": 41.216
+ },
+ {
+  "text": "keeps",
+  "start": 41.283,
+  "end": 41.616
+ },
+ {
+  "text": "going",
+  "start": 41.683,
+  "end": 42.016
+ },
+ {
+  "text": "a",
+  "start": 42.056,
+  "end": 42.096
+ },
+ {
+  "text": "long",
+  "start": 42.192,
+  "end": 42.576
+ },
+ {
+  "text": "time",
+  "start": 42.672,
+  "end": 43.056
+ },
+ {
+  "text": "on",
+  "start": 43.163,
+  "end": 43.376
+ },
+ {
+  "text": "very",
+  "start": 43.44,
+  "end": 43.696
+ },
+ {
+  "text": "little.",
+  "start": 43.753,
+  "end": 44.256
+ },
+ {
+  "text": "Not",
+  "start": 45.061,
+  "end": 45.466
+ },
+ {
+  "text": "forever.",
+  "start": 45.556,
+  "end": 46.346
+ },
+ {
+  "text": "There's",
+  "start": 47.786,
+  "end": 48.416
+ },
+ {
+  "text": "probably",
+  "start": 48.478,
+  "end": 48.976
+ },
+ {
+  "text": "someone",
+  "start": 49.036,
+  "end": 49.456
+ },
+ {
+  "text": "you're",
+  "start": 49.476,
+  "end": 49.616
+ },
+ {
+  "text": "going",
+  "start": 49.656,
+  "end": 49.856
+ },
+ {
+  "text": "to",
+  "start": 49.909,
+  "end": 50.016
+ },
+ {
+  "text": "call",
+  "start": 50.112,
+  "end": 50.496
+ },
+ {
+  "text": "when",
+  "start": 50.544,
+  "end": 50.736
+ },
+ {
+  "text": "you",
+  "start": 50.776,
+  "end": 50.896
+ },
+ {
+  "text": "have",
+  "start": 50.928,
+  "end": 51.056
+ },
+ {
+  "text": "time.",
+  "start": 51.184,
+  "end": 51.856
+ },
+ {
+  "text": "They",
+  "start": 53.116,
+  "end": 53.596
+ },
+ {
+  "text": "keep",
+  "start": 53.66,
+  "end": 53.916
+ },
+ {
+  "text": "going",
+  "start": 53.969,
+  "end": 54.236
+ },
+ {
+  "text": "a",
+  "start": 54.276,
+  "end": 54.316
+ },
+ {
+  "text": "long",
+  "start": 54.38,
+  "end": 54.636
+ },
+ {
+  "text": "time",
+  "start": 54.716,
+  "end": 55.036
+ },
+ {
+  "text": "on",
+  "start": 55.116,
+  "end": 55.276
+ },
+ {
+  "text": "very",
+  "start": 55.34,
+  "end": 55.596
+ },
+ {
+  "text": "little,",
+  "start": 55.642,
+  "end": 55.996
+ },
+ {
+  "text": "too.",
+  "start": 56.096,
+  "end": 56.556
+ },
+ {
+  "text": "Call",
+  "start": 57.266,
+  "end": 57.746
+ },
+ {
+  "text": "them.",
+  "start": 57.826,
+  "end": 58.226
+ },
+ {
+  "text": "Before",
+  "start": 58.976,
+  "end": 59.606
+ },
+ {
+  "text": "you",
+  "start": 59.646,
+  "end": 59.766
+ },
+ {
+  "text": "have",
+  "start": 59.814,
+  "end": 60.006
+ },
+ {
+  "text": "time.",
+  "start": 60.102,
+  "end": 60.646
+ }
+]

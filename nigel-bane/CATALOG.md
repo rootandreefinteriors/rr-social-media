@@ -1048,3 +1048,33 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 8.7 s (crouched back from the clock, the window behind).
 - **voice:** voiced 2026-12-26 the old way (Roboto, eleven_v3, no accent tag); the first take measured fast (3.07 words/s against 2.36–2.73), so one more take was made and used (2.91, timbre in range).
 - **script:** Hello? Is anyone out there? ...Stay back with me. ...It's going to ring. ...This was here when I woke up. A clock. With a tag on it. For Nigel. ...Somebody set the alarm. ...Not me. ...See the little arrow on the front? ...When the big hand gets there, it rings. ...I don't know what happens then. ...I've waited all day. ...Nearly. ...Nearly. ...Now. ...Nothing. ...It didn't ring. ...I waited all day for it to tell me something. ...You've got one too. Something you're waiting to be told it's time for. ...You thought of it, just now. ...There probably isn't going to be a bell. ...You'd have heard it by now.
+
+### D80 · skipping · "Tell me when to stop" (clock 2/4) · 2026-12-29 (Tue) · 64.5 s
+- **idea:** you've probably wished whole weeks away to get to one day; they were yours too.
+- **you:** strong. "You've probably wished whole weeks away, to get to one day. ...They were yours too." Then caught: "You didn't tell me to stop."
+- **first seconds:** standing left of the window, the clock in his hands: "Tell me when to stop."
+- **prop:** the wind-up alarm clock (D79–82); he winds the hands on toward the alarm set for tonight.
+- **tension:** medium–strong, FEAR: the window races through the day while he winds; will he stop before it's gone? He stops himself at dusk, just short of the alarm.
+- **visual:** one continuous shot; out to him and the window; a slow push while the day goes. Signature visual: the time-lapse window (sun climbs, crosses, goes orange; clouds race).
+- **dread:** no. Lead feeling: FEAR. Feel for Nigel: he looks at the dusk he skipped; the viewer let him.
+- **sound:** the tick, then the winding ratchet the whole time the day goes, then the tick again.
+- **hook:** "You didn't tell me to stop. ...You wanted to see it ring too." *Caught.*
+- **four elements:** C "Tell me when to stop." · R the test · E wistful, uneasy · T will he stop before the day's gone?
+- **cover:** 33.0 s (looking up at the orange window, the clock in his hands).
+- **voice:** voiced 2026-12-26 the old way (Roboto, eleven_v3, no accent tag, one take).
+- **script:** Hello? Is anyone out there? ...Tell me when to stop. ...This clock has an alarm on it. Somebody set it for tonight. ...I don't want to wait all day. ...So I'm winding it on. ...Look at the window. ...There goes the morning. ...There goes the afternoon. ...Tell me when. ...It's getting orange. ...Stop. ...Stop. ...It's nearly dark. ...I skipped today. ...I didn't even look at it. ...I just wanted to get to the ringing. ...You've probably wished whole weeks away, to get to one day. ...They were yours too. ...You didn't tell me to stop. ...You wanted to see it ring too.
+
+### D81 · abiding · "There you are" (clock 3/4) · 2026-12-30 (Wed) · 63.2 s
+- **idea:** there's probably someone you're going to call when you have time; call them before you have time.
+- **you:** strong. "There's probably someone you're going to call when you have time. ...They keep going a long time on very little, too."
+- **first seconds:** down flat on the floor, ear to the silent clock: "Put your ear close. ...Like me."
+- **prop:** the wind-up alarm clock (D79–82), run down; he winds the key on its back and it starts again.
+- **tension:** medium, LOVE: will it start again? He winds it, whispers "Come on.", a silence, then a tick.
+- **visual:** one continuous shot, low on the floor: his face and the clock; in for the winding; in on "There you are."; to his face for the end.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: the clock against his cheek; his relief.
+- **sound:** silence for the first half (no tick); the winding ratchet; one whispered "Come on."; then the tick to the end.
+- **hook:** "Call them. ...Before you have time." *Instruction.*
+- **four elements:** C "Put your ear close." · R someone else · E lonely, tender, warm · T will it start again?
+- **cover:** 38.5 s (close on the floor, winding it, eyes open).
+- **voice:** voiced 2026-12-26 the old way (Roboto, eleven_v3, no accent tag, one take).
+- **script:** Hello? Is anyone out there? ...Put your ear close. ...Like me. ...Hear that? ...Nothing. ...This clock has ticked next to me since it came. ...Tonight, it stopped. ...Nobody wound it. ...I was so busy waiting for it to ring, I forgot to look after it. ...There's a key on the back. ...Come on. ...There. ...There you are. ...It keeps going a long time on very little. ...Not forever. ...There's probably someone you're going to call when you have time. ...They keep going a long time on very little, too. ...Call them. ...Before you have time.
