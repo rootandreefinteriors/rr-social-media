@@ -2051,6 +2051,38 @@ def synth_audio():
         nz = rngn.standard_normal(L).astype(np.float32)
         s_ = (nz - onepole(nz, 0.3)) * np.exp(-tt_ / 0.004) + np.sin(2 * np.pi * 1400 * tt_) * np.exp(-tt_ / 0.006) * 0.8
         return s_.astype(np.float32)
+    def clock_tick(tock=False):   # a small wind-up clock: a dry, woody tick (D79-82)
+        L = int(0.05 * SR); tt_ = np.arange(L) / SR
+        f = 2300 if not tock else 1900
+        nz = rngn.standard_normal(L).astype(np.float32)
+        s_ = (np.sin(2 * np.pi * f * tt_) * np.exp(-tt_ / 0.0035) * 0.7 + np.sin(2 * np.pi * 4100 * tt_) * np.exp(-tt_ / 0.0015) * 0.35
+              + (nz - onepole(nz, 0.3)) * np.exp(-tt_ / 0.0012) * 0.5)
+        return s_.astype(np.float32)
+    def ring(dur=2.5):   # an alarm clock's bells: a hammer chattering between two little bells
+        L = int((dur + 0.6) * SR); out = np.zeros(L, np.float32)
+        k = 0; x = 0.0
+        while x < dur:
+            i = int(x * SR); n_ = int(0.5 * SR); tt_ = np.arange(n_) / SR
+            f0 = 2650 if k % 2 == 0 else 3180
+            b = (np.sin(2 * np.pi * f0 * tt_) + 0.45 * np.sin(2 * np.pi * f0 * 2.76 * tt_) * np.exp(-tt_ / 0.05)
+                 + 0.25 * np.sin(2 * np.pi * f0 * 5.4 * tt_) * np.exp(-tt_ / 0.02)) * np.exp(-tt_ / 0.16)
+            m = min(n_, L - i); out[i:i + m] += b[:m] * 0.5
+            x += 1 / 19.0; k += 1
+        fade = np.clip((dur + 0.6 - np.arange(L) / SR) / 0.6, 0, 1)
+        return (out * fade / 3.0).astype(np.float32)
+    def wind(dur=1.2):   # winding the key: a run of small ratchet clicks
+        L = int((dur + 0.05) * SR); out = np.zeros(L, np.float32); x = 0.0
+        rr = random.Random(int(dur * 331))
+        while x < dur:
+            c = clock_tick(rr.random() < 0.5) * rr.uniform(0.5, 1.0)
+            i = int(x * SR); m = min(len(c), L - i); out[i:i + m] += c[:m]
+            x += rr.uniform(0.07, 0.11)
+        return out
+    def pop_far():   # a firework far away: a soft, low thump with a tail
+        L = int(1.2 * SR); tt_ = np.arange(L) / SR
+        nz = onepole(rngn.standard_normal(L).astype(np.float32), 0.03)
+        s_ = (np.sin(2 * np.pi * 55 * tt_) * np.exp(-tt_ / 0.09) + nz * np.exp(-tt_ / 0.25) * 2.5) * np.clip(tt_ / 0.01, 0, 1)
+        return s_.astype(np.float32)
     for item in SFX:
         ts, kind, gain = item[:3]
         pn = item[3] if len(item) > 3 else 0.0
@@ -2083,6 +2115,14 @@ def synth_audio():
             place((0.6 * h + 0.75 * mid).astype(np.float32), ts, gain, pan=pn)
         if kind == "chirp":
             place(chirp(), ts, gain, pan=pn)
+        if kind in ("clock_tick", "clock_tock"):
+            place(clock_tick(kind == "clock_tock"), ts, gain, pan=pn)
+        if kind == "ring":
+            place(ring(item[4] if len(item) > 4 else 2.5), ts, gain, pan=pn)
+        if kind == "wind":
+            place(wind(item[4] if len(item) > 4 else 1.2), ts, gain, pan=pn)
+        if kind == "pop_far":
+            place(pop_far(), ts, gain, pan=pn)
         if kind == "click":
             place(click(), ts, gain, pan=pn)
         if kind == "thrum":

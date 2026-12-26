@@ -1033,3 +1033,18 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 59.2 s (sitting, facing us, the star in the window behind him).
 - **voice:** voiced 2026-12-21 the old way (Roboto, eleven_v3, no accent tag, one take).
 - **script:** Hello? Is anyone out there? ...Sit with me. ...I'm not counting tonight. ...A falling star comes past my window, every night. I've wished on it every night. ...It didn't come last night. ...I don't mind. ...I'll tell you what I wished. I've never told anyone. ...That somebody was out there. ...That's all. Every night. ...And then, you were. ...What did you used to wish for? ...Some of it, you've probably got now. ...You stopped wishing for it, so you never saw it arrive. ...Hello.
+
+### D79 · expecting · "Nobody rings it" (clock 1/4, arrival) · 2026-12-28 (Mon) · 64.9 s
+- **idea:** there probably isn't going to be a moment that tells you it's time; you'd have heard it by now.
+- **you:** strong. "You've got one too. Something you're waiting to be told it's time for. ...You thought of it, just now."
+- **first seconds:** dropping to a crouch well back from the clock: "Stay back with me. ...It's going to ring."
+- **prop:** a small wind-up alarm clock with two bells and a "for nigel" tag (clock arc D79–82, tagged gifts); new to the show (engine `clock.py`).
+- **tension:** medium–strong, FEAR: the big hand creeps to the little arrow; what happens when it rings? "Nearly. ...Nearly. ...Now." A long silence. It doesn't ring.
+- **visual:** one continuous shot; down with him; across to the clock and its tag; close on the face for the arrow and for "Now."; out to him; a slow push in for the line. The window warm, going to dusk.
+- **dread:** no. Lead feeling: FEAR. Feel for Nigel: he's scared of a little clock, and he waited all day for it.
+- **sound:** the clock's tick, all episode (the featured close sound); a held silence after "Now.".
+- **hook:** "There probably isn't going to be a bell. ...You'd have heard it by now." *Flat fact.*
+- **four elements:** C "Stay back with me." · R caught · E uneasy, then lonely · T what happens when it rings?
+- **cover:** 8.7 s (crouched back from the clock, the window behind).
+- **voice:** voiced 2026-12-26 the old way (Roboto, eleven_v3, no accent tag); the first take measured fast (3.07 words/s against 2.36–2.73), so one more take was made and used (2.91, timbre in range).
+- **script:** Hello? Is anyone out there? ...Stay back with me. ...It's going to ring. ...This was here when I woke up. A clock. With a tag on it. For Nigel. ...Somebody set the alarm. ...Not me. ...See the little arrow on the front? ...When the big hand gets there, it rings. ...I don't know what happens then. ...I've waited all day. ...Nearly. ...Nearly. ...Now. ...Nothing. ...It didn't ring. ...I waited all day for it to tell me something. ...You've got one too. Something you're waiting to be told it's time for. ...You thought of it, just now. ...There probably isn't going to be a bell. ...You'd have heard it by now.
