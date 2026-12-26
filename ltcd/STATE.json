@@ -1,20 +1,20 @@
 {
  "show": "let the comments decide",
- "day": 64,
+ "day": 65,
  "last_episode": {
-  "day": 64,
-  "type": "comment",
-  "folder": "episodes/ep064",
-  "video": "videos/day064.mp4",
-  "posted_at": "2026-12-25T19:00-05:00 (scheduled)",
+  "day": 65,
+  "type": "waiting",
+  "folder": "episodes/ep065",
+  "video": "videos/day065.mp4",
+  "posted_at": "2026-12-26T19:00-05:00 (scheduled)",
   "buffer": {
-   "tiktok": "6b2ec50d2b0a871074f189cc",
-   "instagram": "6b2ec5161190b2fe84b7b17d"
+   "tiktok": "6b3012146a8dfd2bf75a4bde",
+   "instagram": "6b3012172b0a871074665f61"
   },
-  "note": "Buffer uses the commit-pinned raw URL @8ecca63 (passed as video url; upload_asset refused: connector needs extra permissions)."
+  "note": "Buffer uses the commit-pinned raw URL @b6290de (passed as video url)."
  },
  "ask_since_day": 64,
- "waiting_streak": 0,
+ "waiting_streak": 1,
  "world": {
   "location": "THE TOWN SQUARE (day 64): ep064 at TS=900000000 - a snowy town square on Christmas night (ts_world(): solid navy sky bands, stars, a full moon at TS+1300, purple house silhouettes with snowy roofs, lit windows and string lights, snowy ground; the big Christmas tree at TS-1650; a VISIT SANTA / TONIGHT! board on posts at TS+250 with the SANTA IS SICK. SORRY KIDS note taped on it; the big red Santa armchair at TS+250; a milk-and-cookies table at TS+720; lamp posts with wreaths; falling snow). He stands at TS-200 (the ask). S.floor=False. Plain white, his curl, a red SANTA HAT on his head; HELLO ? sticker on his chest; friendship bracelet on his right wrist.",
   "companions": [
@@ -77,7 +77,7 @@
    "made a matrix (day 61): ran off THE STREET into a basement with one old computer, pulled a keyboard from his hip, typed faster and faster until keys flew off, 99% stall, ENTER - the code poured out and dissolved the room into a green code world; the same black cat walked past twice (deja vu); an agent in shades glitched in and copied itself into a crowd; they hurled glowing code chunks - bullet-time lean-back; second volley stopped mid-air with one raised hand, flicked to the floor; the beckon; they charged; he snapped and they all burst into code; the cat came by a third time and walked out backwards. He lives in the matrix now. Looks normal."
   ],
   "notes": "Justin, 2026-11-09: his 11-08 note meant don't END episodes with new characters unless the comment asks for them. The girlfriend, baby and kitten are back as of day 18. The kitten doesn't need to ride on his head. | 2026-11-22: days 24-30 aired as 'day N · still waiting' re-posts of the day 23 video (those runs never committed state); the day count now follows the public captions (day 31).",
-  "sign_line": null
+  "sign_line": "CHRISTMAS IS OVER."
  },
  "used_comments": [
   "Beat Mc in hardcore mode:)",
@@ -386,6 +386,7 @@
   "day 61 (comment): TikTok @parrothaircut 'He makes a matrix' - ran off THE STREET into a basement, typed a matrix into existence (99%, ENTER), it ate the room; deja-vu cat twice; an agent copied itself into a crowd; bullet time; stopped the code mid-air; snapped - the crowd burst into code; the cat walked out backwards; lives in THE MATRIX.",
   "day 62 (comment): TikTok @parrothaircut 'He gets kidnapped by the Secret Service for building a matrix.' - answered a ringing payphone out of the matrix into a night lot; spotlight, two SUVs, clown car of agents, hands up, TOP SECRET folder, dogpile; squished in the back seat; SUBLEVEL 99 interrogation, won the stare-off; the agent hit STORE: a giant crate dropped on him and shipped him to the endless warehouse; popped out; the deja-vu cat in two crates; lives in THE WAREHOUSE.",
   "day 63 (comment): TikTok @parrothaircut 'He tries to make a friend.' - the deja-vu cat ducked back into its crate (twice); ran out of THE WAREHOUSE through EXIT to a playground at dusk; HELLO '?' sticker; a newspaper guy on the bench raised his paper higher and left; FREE HUGS scared off a jogger; a firework rocket taller than him wrote BE MY FRIEND? across the sky and its stick bonked him; a guy in a blue beanie (same '?' sticker) walked in, ticked YES on the note; fist bump, smiles; on the bench the friend pulled a friendship bracelet out of HIS hip; lives at THE PLAYGROUND.",
-  "day 64 (comment): TikTok @parrothaircut 'He dresses up as Santa for the 25th for kids' - snow at the playground, sleigh bells; ran with the friend through a whiteout into THE TOWN SQUARE on Christmas night; SANTA IS SICK. SORRY KIDS; hat (over his eyes), beard, POOF suit; a kid doubted the stick belly - one burger, BOING; a sack bigger than him; the line went off screen, faster and faster, the sack ran out; the shy smallest kid - his hip was empty, the friend's wasn't: a teddy; group hug, PFFFT, across the full moon, snowbank; hat floated back, a present TO: ?; donation page (Toys for Tots); lives in THE TOWN SQUARE."
+  "day 64 (comment): TikTok @parrothaircut 'He dresses up as Santa for the 25th for kids' - snow at the playground, sleigh bells; ran with the friend through a whiteout into THE TOWN SQUARE on Christmas night; SANTA IS SICK. SORRY KIDS; hat (over his eyes), beard, POOF suit; a kid doubted the stick belly - one burger, BOING; a sack bigger than him; the line went off screen, faster and faster, the sack ran out; the shy smallest kid - his hip was empty, the friend's wasn't: a teddy; group hug, PFFFT, across the full moon, snowbank; hat floated back, a present TO: ?; donation page (Toys for Tots); lives in THE TOWN SQUARE.",
+  "day 65 (waiting): no comments on the day 64 posts. In THE TOWN SQUARE with the friend + the smallest kid, still in the Santa hat; wrote CHRISTMAS IS OVER. on the sign."
  ]
 }
