@@ -87,6 +87,7 @@ Update after every episode. "Tally" = marks on the wall at the END of the episod
 | 80 | Tell me when to stop (clock 2/4) | `skipping` | 64.5s | IDEA: you've probably wished whole weeks away to get to one day; they were yours too. Morning. He stands left of the window holding the wind-up alarm clock: "Tell me when to stop. ...This clock has an alarm on it. Somebody set it for tonight. ...I don't want to wait all day. ...So I'm winding it on." As the hands spin, the window races through the day: "Look at the window. ...There goes the morning. ...There goes the afternoon. ...Tell me when. ...It's getting orange. ...Stop. ...Stop." Dusk. "It's nearly dark. ...I skipped today. ...I didn't even look at it. ...I just wanted to get to the ringing." To us: "You've probably wished whole weeks away, to get to one day. ...They were yours too. ...You didn't tell me to stop. ...You wanted to see it ring too." | 80 (already there) | – | – | **time-lapse**: morning → noon → afternoon → orange → dusk while he winds; clouds race | curious → drifting → awe → unease → melancholy → lonely → uncanny | the clock (D79–82), in his hands; wound on to 17:42, just short of the alarm at 18:00 | "You wanted to see it ring too." |
 | 81 | There you are (clock 3/4) | `abiding` | 63.2s | IDEA: there's probably someone you're going to call when you have time; call them before you have time. Night. The room silent; he lies on the floor, ear to the clock: "Put your ear close. ...Like me. ...Hear that? ...Nothing. ...This clock has ticked next to me since it came. ...Tonight, it stopped. ...Nobody wound it. ...I was so busy waiting for it to ring, I forgot to look after it. ...There's a key on the back." He winds it (ratchet); whispered: "Come on." A silence; a tick; ticking. "There. ...There you are." Cheek to it: "It keeps going a long time on very little. ...Not forever." To us: "There's probably someone you're going to call when you have time. ...They keep going a long time on very little, too. ...Call them. ...Before you have time." | 81 (already there) | – | – | night, clear, stars | curious → drifting → lonely → melancholy → unease → warm → lonely → drifting → warm | the clock (D79–82): run down; wound; ticking again | "Call them. ...Before you have time." |
 | 82 | It rang (clock 4/4, the clock leaves; New Year's Eve) | `turning` | 62.7s | IDEA: tomorrow you'll probably wake up as exactly the same person; you don't have to fix that first. Night. He sits on the floor facing the clock: "Wait with me. ...It's nearly midnight. ...This clock has an alarm. I set it myself, for midnight. ...Every night I've listened to it tick. ...Tonight it gets to ring. ...I don't know what it'll change. ...Nearly." It rings (two little bells); he flinches, then lets it ring out. Far-off fireworks start in the window. "Oh. ...It rang." Out wide: "Same room. ...Same me. ...I thought something would be different, after." Close: "Tomorrow, you'll probably wake up as exactly the same person. ...You don't have to fix that first. ...It's all right. ...Look. Somebody's celebrating." The camera drifts up to the fireworks; when it drifts back the clock is gone; he looks at the empty floor, then at us. | 82 (already there) | – | – | night, clear, stars; small far-off fireworks from midnight on | curious → drifting → warm → unease → awe → warm → drifting → warm → awe → drifting → warm | **the clock leaves (clock arc D79–82 ends)**: it rings at midnight; gone while the camera is on the window | (silent: he looks at the empty floor, then at us) |
+| 83 | Keep going (cold 1/4; New Year's Day) | `enduring` | 66.3s | IDEA: the hardest thing you've got through, probably nobody saw; you did it one small thing, then the next. Morning, freezing, snow outside; frost on the inside of the window glass, creeping in from the corners; his breath shows. Rubbing his hands: "Rub your hands together. Like this. ...Faster. ...It's so cold in here. ...Look at the window. ...That's ice. On the inside. ...It's been creeping in all night. ...If I stop moving, I get slow. ...So I don't stop. ...I just do the next small thing. ...Rub. ...Breathe on them. ...Again. ...I'm so tired." His hands slow and stop; his eyes close; the frost creeps further. "No. ...Keep going." To us: "Are yours warm yet?" (silence) "The hardest thing you've got through, probably nobody saw. ...You did it like this. ...One small thing. Then the next. ...I don't know how long it lasts. ...I'm not stopping to find out." | 83 (already there) | – | – | cold morning, snow; frost on the inside of the glass (engine `frost.py`), growing; a little warmer light at the end | curious → unease → lonely → drifting → melancholy → unease → curious → lonely → drifting | **the frost arrives (cold arc D83–86)**: in from the corners of the window, stopping short of the middle; his breath shows | "I'm not stopping to find out." |
 
 ## Monetisation status (TikTok Creator Rewards; targets in BIBLE.md "The goal")
 Views come from the engagement reviews. The user tracks followers in TikTok's app; don't ask for them. AI label: never
@@ -195,6 +196,7 @@ emotional colour, or the tension mechanism (BIBLE.md, "The four required element
 | 80 | "Tell me when to stop." | the weeks you wish away to get to one day | wistful, then uneasy, then caught | FEAR (Nigel at stake: his day): will he stop before it's gone? Only at dusk |
 | 81 | "Put your ear close. ...Like me." | the person waiting for you to have time | lonely, tender, then warm | LOVE: will it start again? A silence, then a tick |
 | 82 | "Wait with me. ...It's nearly midnight." | the person you'll wake up as tomorrow | warm, with unease, then calm | LOVE with unease: will it ring, and what then? It rings; nothing changes; he's all right |
+| 83 | "Rub your hands together. Like this. ...Faster." | the hardest thing you got through that nobody saw | cold, tired, then dogged | FEAR (Nigel at stake: the cold): will he keep moving? His hands stop, his eyes close; "No. ...Keep going." |
 
 The planned C and T for D26–60 are in BIBLE.md, Chapter 2. Copy each one here when its episode is made, noting any
 change.
@@ -264,6 +266,7 @@ with "you do this too" plus a list, and seven of the eight ended on an aphorism 
 | 80 | the test (he winds and waits for you to say stop) | caught ("You didn't tell me to stop. ...You wanted to see it ring too.") | yes ("probably"; the ending is about this video) |
 | 81 | someone else (the person you'll call when you have time) | instruction ("Call them. ...Before you have time.") | yes ("probably") |
 | 82 | the turn (he only talks about the bell; "Tomorrow, you'll probably wake up...") | action (fireworks; back down, the clock is gone; he looks at the floor, then at us) | yes ("probably") |
+| 83 | the test ("Are yours warm yet?", silence) | admission ("I don't know how long it lasts. ...I'm not stopping to find out.") | yes ("probably") |
 
 ## Upcoming
 **Re-synced to BIBLE.md on 2026-11-12 (user):** every episode belongs to an arc of 3–5 days in a row; nothing from
@@ -451,6 +454,15 @@ he's tender with", "Danger you can see" and "Dares and tests" updated; **new arc
 Variation flags to avoid next: "tender" as the colour several days running (D71–73), the turn/test alternation
 (D70–73). **D84 onward needs full entries.**
 
+**2026-12-26 (cloud run, production):** Buffer was covered through D78 (Dec 27). Made D79 `expecting`, D80
+`skipping`, D81 `abiding` and D82 `turning` (the clock arc: it arrives, he winds the day away, it runs down and he winds
+it back, it rings at midnight on New Year's Eve and is gone) and D83 `enduring` (the cold arc opens on New Year's Day:
+frost on the inside of the window). Six takes voiced the old way (~1,790 credits; D79's first take measured fast, so
+one more was made and used). New engine pieces: `engine/clock.py` (the alarm clock), `engine/frost.py` (frost on the
+glass, breath), sounds `clock_tick`/`clock_tock`, `ring`, `wind`, `pop_far`. D79–81 scheduled (Dec 28–30); D82–83
+saved as dated drafts (Dec 31, Jan 1) because Buffer's 10 scheduled slots are full. **Next to make: D84** (cold 2/4;
+sketch in BIBLE.md: the viewer warms him; first gold flicker); D84–86 need full entries first.
+
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,
 "The viewer and Nigel"). Add a row for every episode from D54. "At stake" is the living thing the viewer is worried
@@ -487,6 +499,7 @@ about or fond of. "Hope" is where Nigel is: steady, shaken, lost, back. Rows mar
 | 80 | FEAR | Nigel loses his own day; the viewer let him | Nigel (his day) | shaken | is asked to say stop |
 | 81 | LOVE | tenderness with an object; relief | the clock (will it start) | shaken → steady | puts their ear close |
 | 82 | LOVE (with unease) | his flinch, then calm; he lets it go | Nigel (what the bell will change) | steady | waits with him for midnight |
+| 83 | FEAR | Nigel in danger (the cold); he nearly stops | Nigel (the cold; his hands) | shaken | rubs their hands with him |
 
 Run D54–60: 4 LOVE-led, 2 FEAR-led, 1 both.
 
@@ -549,6 +562,7 @@ loss / letting go / last times at most one arc in three. Add a row for every epi
 | 80 | waiting: "when it's time" | the weeks you wish away were yours too |
 | 81 | waiting: "when it's time" | the person waiting for you to have time |
 | 82 | waiting: "when it's time" | you don't have to fix yourself first |
+| 83 | endurance: getting through | the hardest thing you got through, nobody saw |
 
 **D43–48 in hindsight:** the lamp was one prop, but the themes wandered (healing, holding on, strangers, kindness,
 last times, the dead), and four of D41–48 were loss. From D49 the theme stays put for the whole arc.

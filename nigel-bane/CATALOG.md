@@ -1093,3 +1093,18 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 28.0 s (the flinch as it rings, the clock beside him).
 - **voice:** voiced 2026-12-26 the old way (Roboto, eleven_v3, no accent tag, one take).
 - **script:** Hello? Is anyone out there? ...Wait with me. ...It's nearly midnight. ...This clock has an alarm. I set it myself, for midnight. ...Every night I've listened to it tick. ...Tonight it gets to ring. ...I don't know what it'll change. ...Nearly. ...Oh. ...It rang. ...Same room. ...Same me. ...I thought something would be different, after. ...Tomorrow, you'll probably wake up as exactly the same person. ...You don't have to fix that first. ...It's all right. ...Look. Somebody's celebrating.
+
+### D83 · enduring · "Keep going" (cold 1/4; New Year's Day) · 2027-01-01 (Fri) · 66.3 s
+- **idea:** the hardest thing you've got through, probably nobody saw; you did it one small thing, then the next.
+- **you:** strong. "Are yours warm yet?" (silence) "The hardest thing you've got through, probably nobody saw. ...You did it like this."
+- **first seconds:** rubbing his hands hard: "Rub your hands together. Like this. ...Faster."
+- **prop:** frost on the inside of the window glass, creeping in from the corners (cold arc D83–86; engine `frost.py`); his breath showing; snow outside. New to the show.
+- **tension:** medium–strong, FEAR: will he keep moving? He slows, his hands stop, his eyes close while the frost creeps further; "No. ...Keep going." It stops short of the middle.
+- **visual:** one continuous shot; his hands; up to the frosted window; close for breath on his hands; his face as he nods off; out to the window; close for the line. The window warms a little at the end.
+- **dread:** no. Lead feeling: FEAR. Feel for Nigel: he's freezing and won't stop; the viewer rubs their hands with him.
+- **sound:** no featured sound beyond the room; a held silence while he nods off and after "Are yours warm yet?".
+- **hook:** "I don't know how long it lasts. ...I'm not stopping to find out." *Admission.*
+- **four elements:** C "Rub your hands together." · R the test · E cold, tired, dogged · T will he keep moving?
+- **cover:** 47.0 s (facing us, the frosted window behind).
+- **voice:** voiced 2026-12-26 the old way (Roboto, eleven_v3, no accent tag, one take).
+- **script:** Hello? Is anyone out there? ...Rub your hands together. Like this. ...Faster. ...It's so cold in here. ...Look at the window. ...That's ice. On the inside. ...It's been creeping in all night. ...If I stop moving, I get slow. ...So I don't stop. ...I just do the next small thing. ...Rub. ...Breathe on them. ...Again. ...I'm so tired. ...No. ...Keep going. ...Are yours warm yet? ...The hardest thing you've got through, probably nobody saw. ...You did it like this. ...One small thing. Then the next. ...I don't know how long it lasts. ...I'm not stopping to find out.
