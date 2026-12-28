@@ -1079,7 +1079,7 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **voice:** voiced 2026-12-26 the old way (Roboto, eleven_v3, no accent tag, one take).
 - **script:** Hello? Is anyone out there? ...Put your ear close. ...Like me. ...Hear that? ...Nothing. ...This clock has ticked next to me since it came. ...Tonight, it stopped. ...Nobody wound it. ...I was so busy waiting for it to ring, I forgot to look after it. ...There's a key on the back. ...Come on. ...There. ...There you are. ...It keeps going a long time on very little. ...Not forever. ...There's probably someone you're going to call when you have time. ...They keep going a long time on very little, too. ...Call them. ...Before you have time.
 
-### D82 · turning · "It rang" (clock 4/4, the clock leaves; New Year's Eve) · 2026-12-31 (Thu) · 62.7 s
+### D82 · turning · "It rang" (clock 4/4, the clock leaves; New Year's Eve) · 2026-12-31 (Thu) · 66.8 s
 - **idea:** tomorrow you'll probably wake up as exactly the same person; you don't have to fix that first.
 - **you:** strong. "Tomorrow, you'll probably wake up as exactly the same person. ...You don't have to fix that first."
 - **first seconds:** sitting down on the floor facing the clock: "Wait with me. ...It's nearly midnight."
@@ -1088,11 +1088,11 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **visual:** one continuous shot; down with him; the clock; both, close, waiting; out wide for "Same room."; close for the line; up to the window for the fireworks; back down to the empty floor.
 - **dread:** no. Lead feeling: LOVE (with unease). Feel for Nigel: his flinch, then his small calm; he lets it go.
 - **sound:** the tick, then the alarm's two bells (about 2.4 s), then the tick again; soft far-off firework thumps from midnight on.
-- **hook:** silent: the clock is gone; he looks at the floor, then at us. *Action.*
+- **hook:** the clock is gone; he looks at the floor, then at us: "Happy New Year. ...Wherever you are." (added at the owner's request, 2026-12-28) *Action + greeting.*
 - **four elements:** C "Wait with me." · R the turn · E warm, uneasy, calm · T will it ring, and what then?
 - **cover:** 28.0 s (the flinch as it rings, the clock beside him).
-- **voice:** voiced 2026-12-26 the old way (Roboto, eleven_v3, no accent tag, one take).
-- **script:** Hello? Is anyone out there? ...Wait with me. ...It's nearly midnight. ...This clock has an alarm. I set it myself, for midnight. ...Every night I've listened to it tick. ...Tonight it gets to ring. ...I don't know what it'll change. ...Nearly. ...Oh. ...It rang. ...Same room. ...Same me. ...I thought something would be different, after. ...Tomorrow, you'll probably wake up as exactly the same person. ...You don't have to fix that first. ...It's all right. ...Look. Somebody's celebrating.
+- **voice:** voiced 2026-12-26 the old way (Roboto, eleven_v3, no accent tag, one take); the last line voiced 2026-12-28 the same way (`voice_hny.mp3`) and joined on.
+- **script:** Hello? Is anyone out there? ...Wait with me. ...It's nearly midnight. ...This clock has an alarm. I set it myself, for midnight. ...Every night I've listened to it tick. ...Tonight it gets to ring. ...I don't know what it'll change. ...Nearly. ...Oh. ...It rang. ...Same room. ...Same me. ...I thought something would be different, after. ...Tomorrow, you'll probably wake up as exactly the same person. ...You don't have to fix that first. ...It's all right. ...Look. Somebody's celebrating. ...Happy New Year. ...Wherever you are.
 
 ### D83 · enduring · "Keep going" (cold 1/4; New Year's Day) · 2027-01-01 (Fri) · 66.3 s
 - **idea:** the hardest thing you've got through, probably nobody saw; you did it one small thing, then the next.

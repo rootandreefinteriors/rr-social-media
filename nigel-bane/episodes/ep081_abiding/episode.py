@@ -15,7 +15,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "engine"))
 import nigel as N
 from nigel import P, SKY, Track, mood_vec, KNOCK, STAND, smooth
-from clock import draw_clock
+from clock import draw_clock, ticked, hands
 
 N.setup()
 T, TE = N.T, N.TE
@@ -30,6 +30,7 @@ t_key, t_back, t_come, t_there, t_thereyou, t_keeps, t_not = (T("key"), TE("back
 t_someone, t_they, t_call, t_before, t_end = T("there's", 2), T("they"), T("call", 2), T("before"), TE("time", 4)
 W0, W1 = t_back + 0.2, t_come - 0.3            # he winds the key
 TICK0 = t_there - 0.9                          # the first tick, in the silence before "There."
+TICKS = [TICK0 + k for k in range(int(t_end + 2 - TICK0))]
 
 # ------------------------------------------------------------------ the clock
 def under(cr, t, pose, env):
@@ -38,9 +39,8 @@ def under(cr, t, pose, env):
         shake = 0.05 * math.sin(t * 30) * smooth((t - (TE("on", 2) - 0.6)) / 0.3)
     if W0 < t < W1:
         shake = 0.03 * math.sin(t * 12)
-    run = max(0.0, t - TICK0)
-    m = 17.0 + run / 60.0
-    draw_clock(cr, CLX, F, t, scale=0.85, hour=(3 + m / 60) / 12 * 2 * math.pi, minute=m / 60 * 2 * math.pi,
+    h, m, sec = hands(3 * 3600 + 17 * 60 + 42 + ticked(t, TICKS))   # stopped until the first tick
+    draw_clock(cr, CLX, F, t, scale=0.85, hour=h, minute=m, second=sec,
                alarm=6 / 12 * 2 * math.pi, tilt=shake, sid=300)
 
 # ------------------------------------------------------------------ poses (before OX): flat on the floor, by it
@@ -117,8 +117,7 @@ class Env:
 env_track = Env()
 
 SFX = [(W0 + 0.05, "wind", 0.13, 0.25, W1 - W0 - 0.1)]
-SFX += [(TICK0 + k, "clock_tock" if k % 2 else "clock_tick", 0.075 if k else 0.11, 0.25)
-        for k in range(int(t_end + 1.2 - TICK0))]
+SFX += [(k, "clock_tock" if i % 2 else "clock_tick", 0.075 if i else 0.11, 0.25) for i, k in enumerate(TICKS)]
 
 N.configure(mood_track, pose_track, x_track, cam_track, follow_track, env_track, tally_base=81,
             under_hook=under, pose_hook=pose_hook, sfx=SFX, tail=0.55,

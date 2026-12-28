@@ -16,7 +16,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "engine"))
 import nigel as N
 from nigel import P, SKY, Track, mood_vec, KNOCK, STAND, SIT, SIT_CAM, SIT_UP, smooth
-from clock import draw_clock
+from clock import draw_clock, ticked, hands
 
 N.setup()
 T, TE = N.T, N.TE
@@ -29,21 +29,25 @@ t_wait, t_nearly, t_this, t_iset, t_every, t_tonight, t_idk = (T("wait"), T("nea
 t_near2, t_oh, t_rang, t_room, t_me, t_ithought = (T("nearly", 2), T("oh"), T("rang"), T("same"), T("same", 2), T("i", 3))
 t_tomorrow, t_fix, t_allright, t_look, t_cele, t_end = (T("tomorrow"), T("fix"), T("it's", 2), T("look"),
                                                         T("celebrating"), TE("celebrating"))
+t_hny, t_final = T("happy"), TE("are")
 RING0 = TE("nearly", 2) + 0.45                   # midnight
 RING1 = RING0 + 2.4
 GONE = t_end + 0.6                               # the clock goes while the camera is on the window
 BACK = t_end + 1.3                               # the camera starts back down
-DUR = t_end + 4.6
+DUR = t_final + 0.8
 
 # ------------------------------------------------------------------ the clock
+# A real clock: the second hand steps on every tick; the minute and hour hands move with it. The ticks are laid so
+# one lands exactly at midnight (12:00:00), when it rings.
+TICKS = sorted(RING0 + k for k in range(-int(RING0 - 0.3), int(GONE - RING0) + 1))
+N_RING = sum(1 for k in TICKS if k <= RING0)
+
 def under(cr, t, pose, env):
     if t >= GONE:
         return
     ring = 1.0 if RING0 <= t < RING1 else (max(0.0, 1 - (t - RING1) / 0.3) if t >= RING1 else 0.0)
-    m = 58.6 + max(0.0, t) / 60.0 * 1.0
-    m = min(m, 60.0) if t < RING0 else 60.0 + (t - RING0) / 60.0
-    draw_clock(cr, CLX, F, t, scale=0.95, hour=(11 + m / 60) / 12 * 2 * math.pi, minute=m / 60 * 2 * math.pi,
-               alarm=0.0, ring=ring, sid=300)
+    h, m, sec = hands(12 * 3600 - N_RING + ticked(t, TICKS))
+    draw_clock(cr, CLX, F, t, scale=0.95, hour=h, minute=m, second=sec, alarm=0.0, ring=ring, sid=300)
 
 # ------------------------------------------------------------------ fireworks, small and far, in the window
 rng = random.Random(82)
@@ -103,7 +107,7 @@ pose_track = Track([
     (t_allright - 0.2, P(SITC, shut=0.2, tilt=0.08), 1.0),
     (t_look - 0.3, SIT_LOOKUP, 1.2),               # "Look. Somebody's celebrating."
     (BACK + 0.6, SIT_EMPTY, 1.2),                  # back down: the clock is gone; he looks at the spot
-    (DUR - 1.3, P(SITC, eyescale=1.05), 1.0),      # then at us
+    (t_hny - 1.0, SIT_WARM, 1.0),                  # then at us: "Happy New Year. ...Wherever you are."
 ])
 x_track = Track([(0, OX, 0)])
 
@@ -120,6 +124,7 @@ cam_track = Track([
     (t_tomorrow - 0.6, (OX + 460, 1050, 1.8), 3.0),  # close on him for the line
     (t_look - 0.2, WINDOW, 2.6),                   # up to the window: the fireworks
     (BACK, TWO, 2.8),                              # back down: the clock is gone
+    (t_hny - 0.6, (OX + 465, 1040, 1.65), 3.4),    # a slow push in for "Happy New Year."
 ])
 follow_track = Track([(0, 0.0, 0)])
 
@@ -134,7 +139,7 @@ mood_track = Track([
     (t_tomorrow, mood_vec("warm"), 1.5),
     (t_look, mood_vec("awe"), 1.2),
     (BACK + 0.6, mood_vec("drifting"), 1.0),
-    (DUR - 1.3, mood_vec("warm"), 1.0),
+    (t_hny - 1.0, mood_vec("warm"), 1.0),
 ])
 
 NIGHT = SKY(top=(10, 14, 42), bot=(26, 30, 66), stars=0.75, clouds=0.1, cloud_v=1.0, drone=0.0)
@@ -143,12 +148,12 @@ class Env:
         return NIGHT
 env_track = Env()
 
-SFX = [(2.6 + k, "clock_tock" if k % 2 else "clock_tick", 0.065, 0.3) for k in range(int(RING0 - 2.6))]
+SFX = [(k, "clock_tock" if i % 2 else "clock_tick", 0.065 if k < RING0 else 0.05, 0.3) for i, k in enumerate(TICKS)
+       if k > 2.4 and not (RING0 - 0.05 < k < RING1 + 0.5)]
 SFX.append((RING0, "ring", 0.26, 0.3, RING1 - RING0))
-SFX += [(RING1 + 1.0 + k, "clock_tock" if k % 2 else "clock_tick", 0.05, 0.3) for k in range(int(GONE - RING1 - 1.0))]
 SFX += [(b[0], "pop_far", 0.05 if b[0] < t_look else 0.07, 0.45) for b in BURSTS]
 
 N.configure(mood_track, pose_track, x_track, cam_track, follow_track, env_track, tally_base=82,
-            under_hook=under, window_hook=window_hook, sfx=SFX, tail=DUR - t_end,
+            under_hook=under, window_hook=window_hook, sfx=SFX, tail=DUR - t_final,
             caption_avoid=[(0, GONE, lambda t: (CLX - 80, F - 230, CLX + 170, F + 10))])
 N.main("nigel_bane_ep082_turning.mp4")
