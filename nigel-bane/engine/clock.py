@@ -11,8 +11,23 @@ def hand_ang(hours):
     return (hours % 12) / 12 * 2 * math.pi
 
 
+def ticked(t, ticks, ease=0.07):
+    """How many ticks have happened by time t (a float: each step eases over `ease` s, like a real second hand)."""
+    import bisect
+    i = bisect.bisect_right(ticks, t)
+    if i and t - ticks[i - 1] < ease:
+        return i - 1 + (t - ticks[i - 1]) / ease
+    return float(i)
+
+
+def hands(secs):
+    """(hour, minute, second) angles for a clock time in seconds since midnight; every hand moves with the others."""
+    s = secs % 43200
+    return s / 43200 * 2 * math.pi, (s % 3600) / 3600 * 2 * math.pi, (s % 60) / 60 * 2 * math.pi
+
+
 def draw_clock(cr, x, base_y, t=0.0, scale=1.0, hour=0.0, minute=0.0, alarm=None, ring=0.0, alpha=1.0,
-               tag=True, tag_flip=1.0, tilt=0.0, sid=300):
+               tag=True, tag_flip=1.0, tilt=0.0, sid=300, second=None):
     if alpha < 0.01:
         return
     s = scale
@@ -60,6 +75,10 @@ def draw_clock(cr, x, base_y, t=0.0, scale=1.0, hour=0.0, minute=0.0, alarm=None
         N.path(cr, [(cx - 0.08 * R * math.sin(ang), cy + 0.08 * R * math.cos(ang)),
                     (cx + ln * R * math.sin(ang), cy - ln * R * math.cos(ang))])
         N.stroke_ink(cr, w * s, alpha=0.95 * alpha)
+    if second is not None:   # the second hand: thin, long, a short tail past the centre
+        N.path(cr, [(cx - 0.18 * R * math.sin(second), cy + 0.18 * R * math.cos(second)),
+                    (cx + 0.76 * R * math.sin(second), cy - 0.76 * R * math.cos(second))])
+        N.stroke_ink(cr, 1.5 * s, alpha=0.9 * alpha)
     cr.arc(cx, cy, 4.5 * s, 0, 2 * math.pi); cr.set_source_rgba(*N.INK, alpha); cr.fill()
     cr.restore()
     if tag:   # a paper tag on a string from the right foot, lying on the floor

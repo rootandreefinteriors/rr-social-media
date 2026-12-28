@@ -15,7 +15,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "engine"))
 import nigel as N
 from nigel import P, SKY, Track, mood_vec, KNOCK, STAND, smooth
-from clock import draw_clock
+from clock import draw_clock, ticked, hands
 
 N.setup()
 T, TE = N.T, N.TE
@@ -34,15 +34,17 @@ t_nothing, t_didnt, t_iw, t_youve, t_youth, t_there, t_youd, t_end = (S("nothing
 RING_AT = TE("now") + 0.1        # the big hand reaches the arrow on "Now."
 
 # ------------------------------------------------------------------ the clock
-def minutes(t):
-    if t < RING_AT:
-        return 54.0 + 6.0 * smooth(min(1.0, t / RING_AT)) ** 0.6
-    return 60.0 + (t - RING_AT) * 0.03
+# A real clock: the second hand steps on every tick you hear; the minute and hour hands move with it.
+# The ticks are laid so one lands exactly on "Now.", when the big hand reaches 12 (4:00:00, the alarm arrow).
+TICKS = sorted(RING_AT + k for k in range(-int(RING_AT) + 0, int(t_end + 2 - RING_AT)) if RING_AT + k > 0.3)
+N_RING = sum(1 for k in TICKS if k <= RING_AT)
+
+def clock_secs(t):
+    return 16 * 3600 - N_RING + ticked(t, TICKS)
 
 def under(cr, t, pose, env):
-    m = minutes(t)
-    draw_clock(cr, CLX, F, t, scale=1.0, hour=(3 + m / 60) / 12 * 2 * math.pi, minute=m / 60 * 2 * math.pi,
-               alarm=0.0, sid=300)
+    h, m, sec = hands(clock_secs(t))
+    draw_clock(cr, CLX, F, t, scale=1.0, hour=h, minute=m, second=sec, alarm=0.0, sid=300)
 
 # ------------------------------------------------------------------ poses (before OX)
 KNEEL = P(STAND, head=(470, 1120), neck=(455, 1250), hip=(400, 1390), lknee=(470, 1470), lfoot=(300, 1476),
@@ -116,7 +118,7 @@ DUSK = dict(top=(110, 96, 128), bot=(196, 150, 138), clouds=0.45, cloud_v=5.0, s
 env_track = Track([(0, SKY(**EVE, drone=0.02), 0), (t_nothing, SKY(**DUSK, drone=0.0), 14.0)])
 
 # its tick, the episode's close sound; it never misses one
-SFX = [(2.6 + k, "clock_tock" if k % 2 else "clock_tick", 0.07, 0.3) for k in range(int(t_end + 1.5 - 2.6))]
+SFX = [(k, "clock_tock" if i % 2 else "clock_tick", 0.07, 0.3) for i, k in enumerate(TICKS) if k > 2.4]
 
 N.configure(mood_track, pose_track, x_track, cam_track, follow_track, env_track, tally_base=79,
             under_hook=under, sfx=SFX, tail=0.55,

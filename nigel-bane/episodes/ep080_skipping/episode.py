@@ -15,7 +15,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "engine"))
 import nigel as N
 from nigel import P, SKY, Track, mood_vec, KNOCK, STAND, smooth
-from clock import draw_clock
+from clock import draw_clock, ticked, hands
 
 N.setup()
 T, TE = N.T, N.TE
@@ -31,14 +31,22 @@ t_youve, t_they, t_you, t_wanted, t_end = T("you've"), T("they"), T("you"), T("w
 W0, W1 = t_on - 0.3, t_stop2 + 0.15            # he winds from "on." until the second "Stop."
 
 # ------------------------------------------------------------------ the clock in his hands; the day it winds away
-def hours(t):
-    """Clock time in hours: 8:00 in the morning, wound on to 17:42, stopping just short of the alarm at 18:00."""
+# A real clock: the second hand steps on every tick; turning the knob spins the minute hand round (the hour hand
+# goes with it), 8:00 in the morning on to 17:42, just short of the alarm at 18:00.
+TICKS = [2.6 + k for k in range(int(t_end + 2))]
+WOUND = 9.7 * 3600 - 60.0
+
+def wound(t):
     if t < W0:
-        return 8.0 + (t / W0) * 0.02
-    if t < W1:
-        u = (t - W0) / (W1 - W0)
-        return 8.0 + 9.7 * (u ** 1.15)
-    return 17.7 + (t - W1) * 0.0006
+        return 0.0
+    u = min(1.0, (t - W0) / (W1 - W0))
+    return WOUND * (u ** 1.15)
+
+def clock_secs(t):
+    return 8 * 3600 + ticked(t, TICKS) + wound(t)
+
+def hours(t):
+    return clock_secs(t) / 3600.0
 
 def winding(t):
     return 1.0 if W0 < t < W1 else 0.0
@@ -48,8 +56,8 @@ def over(cr, t, pose, env):
     k = smooth((t - (t_tell - 0.3)) / 1.0)          # in his left hand at his side through the knock, then held up
     cx = lh[0] * (1 - k) + (lh[0] + rh[0]) / 2 * k
     base = (lh[1] + 70) * (1 - k) + ((lh[1] + rh[1]) / 2 + 52) * k
-    h = hours(t)
-    draw_clock(cr, cx, base, t, scale=0.8, hour=h / 12 * 2 * math.pi, minute=(h % 1.0) * 2 * math.pi,
+    h, m, sec = hands(clock_secs(t))
+    draw_clock(cr, cx, base, t, scale=0.8, hour=h, minute=m, second=sec,
                alarm=6 / 12 * 2 * math.pi, tag=False, tilt=0.04 * math.sin(t * 9) * winding(t), sid=300)
 
 def pose_hook(t, p):
@@ -132,12 +140,10 @@ class Env:
                    stars=0.25 * dusk if t > W1 else 0.0, drone=0.02)
 env_track = Env()
 
-SFX = [(2.6 + k, "clock_tock" if k % 2 else "clock_tick", 0.06, 0.0) for k in range(int(W0 - 2.6))]
-k = 0
+SFX = [(k, "clock_tock" if i % 2 else "clock_tick", 0.035 if W0 < k < W1 else 0.06, 0.0) for i, k in enumerate(TICKS)]
 x = W0
 while x < W1 - 0.6:                                  # the ratchet while he winds
     SFX.append((x, "wind", 0.10, 0.0, 1.2)); x += 1.2
-SFX += [(W1 + 1.0 + k, "clock_tock" if k % 2 else "clock_tick", 0.06, 0.0) for k in range(int(t_end + 1.0 - W1 - 1.0))]
 
 N.configure(mood_track, pose_track, x_track, cam_track, follow_track, env_track, tally_base=80,
             draw_hook=over, pose_hook=pose_hook, sfx=SFX, tail=0.55)
