@@ -938,24 +938,11 @@ the far-off fireworks in the window carry it, never named. No example lists.
   fireworks; back: the clock is gone; he looks at the empty floor, then at us).
   **Feel for Nigel:** his flinch, then his small calm; he lets it go.
 
-### Ch 3 seventh arc: the cold (D83–86) — theme: *getting through* (written by the 2026-12-26 review; D84–86 to be written in full by the next run)
-Levers: Nigel in danger (the cold, with a visible measure: frost creeping across the inside of the window, his breath
-showing, his hands slowing), the viewer warming him, the first gold in his eyes (spine: ~D84–88). Lead feelings: FEAR,
-LOVE, FEAR, LOVE. Theme family: endurance / getting through (new). Prop: frost on the inside of the window glass,
-growing from the corners; snow outside. Exit (D86): the sun reaches the window and the frost melts and runs off on
-camera.
-- **83 · `enduring` FEAR (COLD 1/4; airs New Year's Day)** — *The hardest thing you've got through, probably nobody
-  saw. You did it like this: one small thing, then the next.* Morning, freezing. Ice on the inside of the window,
-  creeping in from the corners; his breath shows. He rubs his hands, breathes on them, keeps moving; if he stops, he
-  slows. Partway he does slow, nearly stops, eyes heavy (the scare); he makes himself start again. **Bridge:** he
-  gets through the cold by doing the next small thing, and nobody sees it → the hardest thing you got through.
-  **C:** "Rub your hands together. Like this. ...Faster." · **T (fear, Nigel at stake):** will he keep moving? He
-  nearly stops, then goes on; the frost stops short of the middle. **R:** the test ("Are yours warm yet?") ·
-  **Ending:** admission ("I don't know how long it lasts. ...I'm not stopping to find out.")
-  **Feel for Nigel:** he's freezing and won't stop; the viewer rubs their hands with him.
-- 84 (sketch) · LOVE — too cold to move his hands; the viewer breathes on the screen and the fog reaches him; the
-  first flicker of gold in his eyes. 85 (sketch) · FEAR — the frost nearly closes the window; he loses hope (flat,
-  calm), a measure still moving. 86 (sketch) · LOVE — the sun reaches the glass; the frost melts and runs off (exit).
+### Ch 3 seventh arc (D83–): to be written from the owner's idea
+The cold arc (D83–86) was dropped by the owner on 2026-12-28: D83 `enduring` was "nonsensical", with no link from the
+action (the cold) to what it said about the viewer ("the hardest thing you got through"). Lesson: the bridge has to be
+something the prop literally does that the viewer's life also does; "getting through the cold" is not "getting
+through something hard" unless the scene makes that link plain.
 
 **Ch 4 — The Other Window (D91–120) · Are there other minds?** Sonder, empathy, the people you'll never know. Prop: a far
 window across the way; a light; a figure (stays). Seeds: *everyone you passed today has a head as loud as yours* · *you're
