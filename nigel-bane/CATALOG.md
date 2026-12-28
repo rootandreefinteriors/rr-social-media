@@ -1094,17 +1094,17 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **voice:** voiced 2026-12-26 the old way (Roboto, eleven_v3, no accent tag, one take); the last line voiced 2026-12-28 the same way (`voice_hny.mp3`) and joined on.
 - **script:** Hello? Is anyone out there? ...Wait with me. ...It's nearly midnight. ...This clock has an alarm. I set it myself, for midnight. ...Every night I've listened to it tick. ...Tonight it gets to ring. ...I don't know what it'll change. ...Nearly. ...Oh. ...It rang. ...Same room. ...Same me. ...I thought something would be different, after. ...Tomorrow, you'll probably wake up as exactly the same person. ...You don't have to fix that first. ...It's all right. ...Look. Somebody's celebrating. ...Happy New Year. ...Wherever you are.
 
-### D83 · enduring · "Keep going" (cold 1/4; New Year's Day) · 2027-01-01 (Fri) · 66.3 s
-- **idea:** the hardest thing you've got through, probably nobody saw; you did it one small thing, then the next.
-- **you:** strong. "Are yours warm yet?" (silence) "The hardest thing you've got through, probably nobody saw. ...You did it like this."
-- **first seconds:** rubbing his hands hard: "Rub your hands together. Like this. ...Faster."
-- **prop:** frost on the inside of the window glass, creeping in from the corners (cold arc D83–86; engine `frost.py`); his breath showing; snow outside. New to the show.
-- **tension:** medium–strong, FEAR: will he keep moving? He slows, his hands stop, his eyes close while the frost creeps further; "No. ...Keep going." It stops short of the middle.
-- **visual:** one continuous shot; his hands; up to the frosted window; close for breath on his hands; his face as he nods off; out to the window; close for the line. The window warms a little at the end.
-- **dread:** no. Lead feeling: FEAR. Feel for Nigel: he's freezing and won't stop; the viewer rubs their hands with him.
-- **sound:** no featured sound beyond the room; a held silence while he nods off and after "Are yours warm yet?".
-- **hook:** "I don't know how long it lasts. ...I'm not stopping to find out." *Admission.*
-- **four elements:** C "Rub your hands together." · R the test · E cold, tired, dogged · T will he keep moving?
-- **cover:** 47.0 s (facing us, the frosted window behind).
-- **voice:** voiced 2026-12-26 the old way (Roboto, eleven_v3, no accent tag, one take).
-- **script:** Hello? Is anyone out there? ...Rub your hands together. Like this. ...Faster. ...It's so cold in here. ...Look at the window. ...That's ice. On the inside. ...It's been creeping in all night. ...If I stop moving, I get slow. ...So I don't stop. ...I just do the next small thing. ...Rub. ...Breathe on them. ...Again. ...I'm so tired. ...No. ...Keep going. ...Are yours warm yet? ...The hardest thing you've got through, probably nobody saw. ...You did it like this. ...One small thing. Then the next. ...I don't know how long it lasts. ...I'm not stopping to find out.
+### D83 · intending · "I've decided" (seed 1/4; New Year's Day; the owner's idea) · 2027-01-01 (Fri) · 66.4 s
+- **idea:** you've probably already made plans for this year; it doesn't know about them yet.
+- **you:** medium–strong. "You've probably already made plans for this year. ...It doesn't know about them yet."
+- **first seconds:** already on his hands and knees: "Help me find it. ...It's on the floor somewhere."
+- **prop:** a seed (seed arc D83–86), new to the show; it blew in before the video starts; planted in a crack between two floorboards in the middle of the room.
+- **tension:** medium, LOVE with unease: is it real ("I didn't imagine it."), will he find it? He crawls ("Not here. ...Not here."), finds it, holds it up.
+- **visual:** one continuous shot; along the floor with him as he crawls; in on the seed; close as he holds it up; the crack as he plants it; out to the window for "Tall. Straight up."; close for the line.
+- **dread:** no. Lead feeling: LOVE (with unease). Feel for Nigel: his care over something tiny, and how sure he is of its future.
+- **sound:** soft pats on the floorboards.
+- **hook:** "You've probably already made plans for this year. ...It doesn't know about them yet." *Flat fact*, then he pats the floor.
+- **four elements:** C "Help me find it." · R the turn · E uneasy, tender, eerie · T is it real, will he find it?
+- **cover:** 31.0 s (sitting, the seed held up on his fingertip).
+- **voice:** voiced 2026-12-28 the old way (Roboto, eleven_v3, no accent tag, one take; an earlier take with a rejected ending line was not used).
+- **script:** Hello? Is anyone out there? ...Help me find it. ...It's on the floor somewhere. ...A seed blew in. ...It was so small. ...But I saw it. I didn't imagine it. ...Not here. ...Not here. ...There. ...Look. ...A seed. ...Somewhere in there, there's a whole tree. ...Or a flower. ...Or a weed. ...It doesn't know yet. ...I'm going to make it a tree. ...Tall. Straight up. Right by the window. ...I've decided. ...You've probably already made plans for this year. ...It doesn't know about them yet.

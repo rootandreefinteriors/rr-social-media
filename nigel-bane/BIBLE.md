@@ -938,7 +938,25 @@ the far-off fireworks in the window carry it, never named. No example lists.
   fireworks; back: the clock is gone; he looks at the empty floor, then at us).
   **Feel for Nigel:** his flinch, then his small calm; he lets it go.
 
-### Ch 3 seventh arc (D83–): to be written from the owner's idea
+### Ch 3 seventh arc: the seed (D83–86) — theme: *what you plan something into* (the owner's idea, 2026-12-28)
+One thought through the whole arc: he decides what a seed will become; it grows into what it grows into. D83 airs on
+New Year's Day. The seed blew in before D83 starts (never shown or explained); he plants it in a crack between two
+floorboards in the middle of the room (not the corner gap: owner, 2026-12-28, "stop overusing the corner"). Lead
+feelings: LOVE (with unease), FEAR, FEAR → hope back, LOVE. Lines stay plain and sideways; never explain the metaphor
+(owner, 2026-12-28: the first drafts were "corny and on the nose").
+- **83 · `intending` (SEED 1/4)** — on his hands and knees: "Help me find it." He finds the seed, holds it up, plants
+  it: "I'm going to make it a tree. Tall. Straight up. Right by the window. ...I've decided." Line: "You've probably
+  already made plans for this year. ...It doesn't know about them yet." He pats the floor over it.
+- **84 (SEED 2/4) · FEAR** — it sprouts crooked, leaning toward the window; he holds it straight with his fingertip;
+  every time he lets go it leans back. Line: "You can hold something straight for a long time. ...Not forever." He
+  lets go; it leans toward the light; he lets it.
+- **85 (SEED 3/4) · lost hope, then back** — it has flopped over; he thinks he ruined it and turns his back. Behind
+  him, where the viewer can see it and he can't, it lifts and grows its own way. "I stopped trying. ...I don't know
+  what it's going to be now." He turns: "...Oh." First gold flicker in his eyes.
+- **86 (SEED 4/4) · LOVE** — small, untidy, in flower; not a tree. "It was never going to become a tree. ...It's okay
+  if you don't either." (Its exit is decided when D86 is made.)
+
+The cold arc (D83–86) was dropped by the owner on 2026-12-28.
 The cold arc (D83–86) was dropped by the owner on 2026-12-28: D83 `enduring` was "nonsensical", with no link from the
 action (the cold) to what it said about the viewer ("the hardest thing you got through"). Lesson: the bridge has to be
 something the prop literally does that the viewer's life also does; "getting through the cold" is not "getting
