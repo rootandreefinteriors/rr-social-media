@@ -1,23 +1,20 @@
 {
  "show": "let the comments decide",
- "day": 67,
+ "day": 68,
  "last_episode": {
-  "day": 67,
+  "day": 68,
   "type": "comment",
-  "folder": "episodes/ep067",
-  "video": "videos/day067.mp4",
-  "posted_at": "2026-12-28T19:00-05:00 (scheduled)",
-  "buffer": {
-   "tiktok": "6b32ba7a26472f34b87bf4f2",
-   "instagram": "6b32ba7c342c77b8814bd1f2"
-  },
-  "note": "Buffer uses the commit-pinned raw URL @f3e4d66 (passed as video url)."
+  "folder": "episodes/ep068",
+  "video": "videos/day068.mp4",
+  "posted_at": "2026-12-29T19:00-05:00 (scheduled)",
+  "buffer": {}
  },
- "ask_since_day": 67,
+ "ask_since_day": 68,
  "waiting_streak": 0,
  "world": {
-  "location": "THE BOULEVARD (day 67): ep067 at BV=1100000000 - a night movie-premiere strip (boulevard() in ep067: night sky bands, searchlights (OUT since the flash), a hill with white FAMOUS letters, low dark buildings with lit windows, two palms at BV-1500/BV-650, a red theatre BV+500..BV+3200 with the PREMIERE TONIGHT / STARRING: EVERYONE marquee, a white step-and-repeat wall BV+760..BV+2900, a red carpet on the ground, a sidewalk of walk-of-fame stars, a road). His own walk-of-fame star at HX2=BV+1300 now reads ?. The velvet rope (BV+80..BV+330) is unhooked; the bouncer (STAFF, shades) lies flat by it. The giant AUTOGRAPHS book lies flat on the carpet right of him (BV+1500..BV+2800). Every famous person (movie star with a flattened quiff, pop diva, action hero, chef, astronaut, magician, boxer, queen, rock star) is knocked out on the carpet around him after the selfie flash. He stands at HX2 (the ask). S.floor=False. Plain white, his curl, HELLO ? sticker, friendship bracelet. The pixel shades shattered (gone). He has the group photo (everyone blinked but him).",
+  "location": "THE COURT (day 68): ep068 at CT=1200000000 - a night streetball court (O.draw_court_world night=1, moon_u=0.72; streetlights at CT-1500 and CT+1350; chain-link fence; the hoop faces right with its backboard at HB=CT-900 (rim CT-780): the backboard is SHATTERED, the rim droops, the burnt net lies on the ground under it, a crater under the hoop with the basketball sitting in it; the chalkboard on the fence (CT-560..CT-60) reads NEXT BUCKET WINS / KING | ? WINS; a yellow TACO TUESDAY truck at CT+1650..CT+2750). He stands at HX=CT+100 (the ask); LeBron's giant white headband lies on the ground around his feet; LeBron (#23 purple/gold, headband gone, beard) stands to his right (CT+520), arms crossed. S.floor=False. Plain white, his curl, HELLO ? sticker, friendship bracelet; he has the rest of LeBron's taco (bitten).",
   "companions": [
+   "LEBRON (day 68) - stays on THE COURT (not a companion; he lost 1v1 to a granny shot from space and wrote ? WINS). Drawn as an NPC (s=1.4) with the #23 jersey, beard; his headband now lies on the court at his feet.",
    "THE GROUP PHOTO (day 67): ME + FAMOUS PEOPLE - everyone blinked except him (small prop, can come back as a callback).",
    "HER (day 66): his GIRLFRIEND - a coworker at 9 TO 5 INC. (O.draw_mom rig: auburn hair, no bun, navy dress; SH in ep066). Met on the sidewalk (he caught her sheet), desk next to his; said YES to DINNER AT 5?; sat with him on the bench at sunset with coffees. NOT a heavy recurring sidekick (Justin, day 17: keep it 'just him') - she has her own life and can stay off screen.",
    "his 9-5 JOB at 9 TO 5 INC. (the boss in the red tie; punch in at 9, out at 5)",
@@ -29,6 +26,7 @@
    "left behind (never going back): THE OFFICE (cubicle, paper mountain, SUNDAY? note, PC LOAD LETTER copier), THE STEPS (plaza, 130 steps, elevator, statue), IRON PIT (gym: cracked mirror, bent 500 bar, pink 1 LB, MASS shaker), SNATCHED WIGS (wig shop: bald foam heads, broken fan, torn MORE FUN poster), FLORIDA (gator, sinkhole, lawn chair), ROCK BOTTOM, the Earth town + his house (SOLD!), THE QUARRY, MOON PARK, the LUNAR ZEPHYR, BIG CITY, the backyard (TATER + TOT), the jet island, Mars"
   ],
   "props": [
+   "day 68: left THE BOULEVARD running right (famous people still flat there, the autograph book on the carpet). THE COURT: caught LeBron's swish, got stolen from, blocked into the taco truck (it gave him a taco), dribbled dizzy; held up the taco - LeBron snatched it mid-dunk and the ball dropped to him; granny shot into space (past a plane, a satellite, the moon) - it came back as a meteor: SWISH-KABOOM, backboard shattered, crater. LeBron chalked ? WINS, gave him the headband (too big - on the floor at his feet) and the rest of the taco.",
    "day 66: tossed the Santa hat onto the friend's beanie (stays in THE TOWN SQUARE); ran out right, a city bus wiped by. THE CITY: caught her sheet; ripped NOW HIRING off the door -> HIRED stamp (the boss kept it); time card; punched the PUNCH IN clock (9:00); rose -> her pencil cup; two-straw milkshake -> the boss took it; paper planes; DINNER AT 5? sticky on the divider + her YES; the TPS REPORTS tower -> paper tornado -> one DONE stack in his OUT tray; the boss's comb-over flew off and landed back on backwards; punched the punch clock off the wall at 5:00; sunset bench with two coffees; a SATURDAY? sticky fell on his forehead, she crumpled it and flicked it away.",
    "day 64: left the playground running through a snow whiteout. At THE TOWN SQUARE: wore a Santa hat (still on his head), beard + red suit (blown off when the burger belly went PFFFT - they lie in the snow by the chair), the empty flat sack lies by the chair (TS-300), gave presents to a line of kids that went off screen; flew across the full moon; landed in a snowbank; a tiny present tagged TO: ? dropped in his lap (sleigh bells).",
    "day 63: left the warehouse through the EXIT roller door; the cat(s) ducked back into their crates. At THE PLAYGROUND: HELLO MY NAME IS '?' sticker (on his chest), a FREE HUGS sign lying flat on the ground right of the bench, the fired rocket's empty stick on the ground, a friendship bracelet (his right wrist), the YES/NO note went back into his hip",
@@ -131,7 +129,8 @@
   "He tries to make a friend.",
   "He dresses up as Santa for the 25th for kids",
   "he gets a girlfriend and gets a 9-5 job 👀👀",
-  "He meets Famous people."
+  "He meets Famous people.",
+  "He 1v1 LeBron James."
  ],
  "history": [
   {
@@ -394,6 +393,7 @@
   "day 64 (comment): TikTok @parrothaircut 'He dresses up as Santa for the 25th for kids' - snow at the playground, sleigh bells; ran with the friend through a whiteout into THE TOWN SQUARE on Christmas night; SANTA IS SICK. SORRY KIDS; hat (over his eyes), beard, POOF suit; a kid doubted the stick belly - one burger, BOING; a sack bigger than him; the line went off screen, faster and faster, the sack ran out; the shy smallest kid - his hip was empty, the friend's wasn't: a teddy; group hug, PFFFT, across the full moon, snowbank; hat floated back, a present TO: ?; donation page (Toys for Tots); lives in THE TOWN SQUARE.",
   "day 65 (waiting): no comments on the day 64 posts. In THE TOWN SQUARE with the friend + the smallest kid, still in the Santa hat; wrote CHRISTMAS IS OVER. on the sign.",
   "day 66 (comment): TikTok @ffiftypeople 'he gets a girlfriend and gets a 9-5 job' - tossed the Santa hat onto the friend; ran out of THE TOWN SQUARE, bus wipe; THE CITY at 8:58: caught a coworker's flying sheet, hands touched, curl BOING; ripped NOW HIRING; the boss stamped HIRED; punched the PUNCH IN clock; desks side by side: rose, two-straw milkshake (the boss took it), paper planes as the clock spun, DINNER AT 5? - YES; a TPS REPORTS tower at 4:59 -> hyper-speed paper tornado (comb-over flew) -> DONE at 5:00; punched the clock off the wall; sunset bench, coffees, her head on his shoulder; SATURDAY? - she crumpled it; lives outside 9 TO 5 INC.",
-  "day 67 (comment): TikTok @parrothaircut 'He meets Famous people.' - hailed a stretch limo that kept coming in THE CITY; THE BOULEVARD premiere: '?' not on THE LIST, pixel DEAL WITH IT shades got him past the bouncer; the movie star (TING, finger guns, snapshot), the pop diva's high note shattered his shades, the action hero walked away from explosions and turned his head forward; an autograph book every famous person signed, faster and faster, until a tower that toppled; a selfie stick that kept coming, 3-2-1, a flash that floored everyone famous; the photo: everyone blinked but him; the paparazzi turned on him; his walk-of-fame star reads ?. Lives on THE BOULEVARD."
+  "day 67 (comment): TikTok @parrothaircut 'He meets Famous people.' - hailed a stretch limo that kept coming in THE CITY; THE BOULEVARD premiere: '?' not on THE LIST, pixel DEAL WITH IT shades got him past the bouncer; the movie star (TING, finger guns, snapshot), the pop diva's high note shattered his shades, the action hero walked away from explosions and turned his head forward; an autograph book every famous person signed, faster and faster, until a tower that toppled; a selfie stick that kept coming, 3-2-1, a flash that floored everyone famous; the photo: everyone blinked but him; the paparazzi turned on him; his walk-of-fame star reads ?. Lives on THE BOULEVARD.",
+  "day 68 (comment): TikTok @parrothaircut 'He 1v1 LeBron James.' - ran off THE BOULEVARD to a night streetball court; NEXT BUCKET WINS; LeBron stole it, chase-down blocked his shot into a TACO TUESDAY truck (a taco came back), dribbled circles until he was dizzy, then went for the free-throw-line dunk - he held up the taco, LeBron snatched it mid-air, the ball dropped to him; a granny shot to space came back as a flaming meteor: SWISH-KABOOM, backboard shattered. LeBron wrote ? WINS, gave him the headband (too big) and the rest of the taco. Lives on THE COURT."
  ]
 }
