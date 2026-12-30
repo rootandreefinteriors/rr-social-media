@@ -1,24 +1,21 @@
 {
  "show": "let the comments decide",
- "day": 68,
+ "day": 69,
  "last_episode": {
-  "day": 68,
+  "day": 69,
   "type": "comment",
-  "folder": "episodes/ep068",
-  "video": "videos/day068.mp4",
-  "posted_at": "2026-12-29T19:00-05:00 (scheduled)",
-  "buffer": {
-   "tiktok": "6b3409bb8c7ad6599fe9b27f",
-   "instagram": "6b3409bd131484acae21178e"
-  },
-  "note": "Buffer uses the commit-pinned raw URL @5b6c82f (passed as video url)."
+  "folder": "episodes/ep069",
+  "video": "videos/day069.mp4",
+  "posted_at": "2026-12-30T19:00-05:00 (scheduled)",
+  "buffer": {},
+  "note": "Buffer uses the commit-pinned raw URL (passed as video url)."
  },
- "ask_since_day": 68,
+ "ask_since_day": 69,
  "waiting_streak": 0,
  "world": {
-  "location": "THE COURT (day 68): ep068 at CT=1200000000 - a night streetball court (O.draw_court_world night=1, moon_u=0.72; streetlights at CT-1500 and CT+1350; chain-link fence; the hoop faces right with its backboard at HB=CT-900 (rim CT-780): the backboard is SHATTERED, the rim droops, the burnt net lies on the ground under it, a crater under the hoop with the basketball sitting in it; the chalkboard on the fence (CT-560..CT-60) reads NEXT BUCKET WINS / KING | ? WINS; a yellow TACO TUESDAY truck at CT+1650..CT+2750). He stands at HX=CT+100 (the ask); LeBron's giant white headband lies on the ground around his feet; LeBron (#23 purple/gold, headband gone, beard) stands to his right (CT+520), arms crossed. S.floor=False. Plain white, his curl, HELLO ? sticker, friendship bracelet; he has the rest of LeBron's taco (bitten).",
+  "location": "HIS GAME, WORLD 1-1 (day 69): ep069 at G=1300000000 - a side-scrolling platformer he drew himself on graph paper, now coloured in: pale blue sky, white clouds, green hills, orange brick ground (top = floor line) from G-1600 to G+7000 (the pit G+1650..G+2150 is bridged by bricks he drew while paused). Left to right: the flat stomped goon (G+600), the used brown ? block (G+1050, up high), a green pipe (G+1450), coins scattered on the ground G+1500..G+3900, the flagpole (G+3500, flag at the bottom), the sign THANK YOU ?! BUT YOUR TACO IS IN ANOTHER CASTLE. (G+4500), a small brick castle (G+5000). HUD top-left during play (? x2, COINS 99, WORLD 1-1). He did the ask at G+3850 (between the flagpole and the sign). S.floor=False. Plain white, normal size, his curl, HELLO ? sticker, friendship bracelet; the giant pencil and the controller are back in his hip.",
   "companions": [
-   "LEBRON (day 68) - stays on THE COURT (not a companion; he lost 1v1 to a granny shot from space and wrote ? WINS). Drawn as an NPC (s=1.4) with the #23 jersey, beard; his headband now lies on the court at his feet.",
+   "LEBRON (day 68) - left behind on THE COURT (arms crossed by the shattered hoop, ? WINS on the board); his giant white headband lies on the court where it fell.",
    "THE GROUP PHOTO (day 67): ME + FAMOUS PEOPLE - everyone blinked except him (small prop, can come back as a callback).",
    "HER (day 66): his GIRLFRIEND - a coworker at 9 TO 5 INC. (O.draw_mom rig: auburn hair, no bun, navy dress; SH in ep066). Met on the sidewalk (he caught her sheet), desk next to his; said YES to DINNER AT 5?; sat with him on the bench at sunset with coffees. NOT a heavy recurring sidekick (Justin, day 17: keep it 'just him') - she has her own life and can stay off screen.",
    "his 9-5 JOB at 9 TO 5 INC. (the boss in the red tie; punch in at 9, out at 5)",
@@ -30,6 +27,7 @@
    "left behind (never going back): THE OFFICE (cubicle, paper mountain, SUNDAY? note, PC LOAD LETTER copier), THE STEPS (plaza, 130 steps, elevator, statue), IRON PIT (gym: cracked mirror, bent 500 bar, pink 1 LB, MASS shaker), SNATCHED WIGS (wig shop: bald foam heads, broken fan, torn MORE FUN poster), FLORIDA (gator, sinkhole, lawn chair), ROCK BOTTOM, the Earth town + his house (SOLD!), THE QUARRY, MOON PARK, the LUNAR ZEPHYR, BIG CITY, the backyard (TATER + TOT), the jet island, Mars"
   ],
   "props": [
+   "day 69: left THE COURT running right (LeBron + the headband stay there). THE PAGE (endless graph paper): a giant pencil out of his hip - drew bricks, a ? block, a pipe, a mushroom goon and a huge scribble (the boss); a controller, PRESS START, the page coloured in (WORLD 1-1). Stomped the goon (flat, stays), bonked the ? block (1 coin, block used), hopped the pipe onto a pit he never drew - PAUSED - drew ground under his own feet. The boss (a giant crowned goon) bounced him (lives 3 -> 2); cheat code UP UP DOWN DOWN LEFT RIGHT LEFT RIGHT B A -> a power-up mushroom -> he grew huge -> ground pound: KABOOM, the boss burst into coins (COINS 99); the last coin bonked his head and he shrank back. Flagpole slide, fireworks, the castle sign about the taco.",
    "day 68: left THE BOULEVARD running right (famous people still flat there, the autograph book on the carpet). THE COURT: caught LeBron's swish, got stolen from, blocked into the taco truck (it gave him a taco), dribbled dizzy; held up the taco - LeBron snatched it mid-dunk and the ball dropped to him; granny shot into space (past a plane, a satellite, the moon) - it came back as a meteor: SWISH-KABOOM, backboard shattered, crater. LeBron chalked ? WINS, gave him the headband (too big - on the floor at his feet) and the rest of the taco.",
    "day 66: tossed the Santa hat onto the friend's beanie (stays in THE TOWN SQUARE); ran out right, a city bus wiped by. THE CITY: caught her sheet; ripped NOW HIRING off the door -> HIRED stamp (the boss kept it); time card; punched the PUNCH IN clock (9:00); rose -> her pencil cup; two-straw milkshake -> the boss took it; paper planes; DINNER AT 5? sticky on the divider + her YES; the TPS REPORTS tower -> paper tornado -> one DONE stack in his OUT tray; the boss's comb-over flew off and landed back on backwards; punched the punch clock off the wall at 5:00; sunset bench with two coffees; a SATURDAY? sticky fell on his forehead, she crumpled it and flicked it away.",
    "day 64: left the playground running through a snow whiteout. At THE TOWN SQUARE: wore a Santa hat (still on his head), beard + red suit (blown off when the burger belly went PFFFT - they lie in the snow by the chair), the empty flat sack lies by the chair (TS-300), gave presents to a line of kids that went off screen; flew across the full moon; landed in a snowbank; a tiny present tagged TO: ? dropped in his lap (sleigh bells).",
@@ -134,7 +132,8 @@
   "He dresses up as Santa for the 25th for kids",
   "he gets a girlfriend and gets a 9-5 job 👀👀",
   "He meets Famous people.",
-  "He 1v1 LeBron James."
+  "He 1v1 LeBron James.",
+  "He creates his own video game and plays it"
  ],
  "history": [
   {
@@ -398,6 +397,7 @@
   "day 65 (waiting): no comments on the day 64 posts. In THE TOWN SQUARE with the friend + the smallest kid, still in the Santa hat; wrote CHRISTMAS IS OVER. on the sign.",
   "day 66 (comment): TikTok @ffiftypeople 'he gets a girlfriend and gets a 9-5 job' - tossed the Santa hat onto the friend; ran out of THE TOWN SQUARE, bus wipe; THE CITY at 8:58: caught a coworker's flying sheet, hands touched, curl BOING; ripped NOW HIRING; the boss stamped HIRED; punched the PUNCH IN clock; desks side by side: rose, two-straw milkshake (the boss took it), paper planes as the clock spun, DINNER AT 5? - YES; a TPS REPORTS tower at 4:59 -> hyper-speed paper tornado (comb-over flew) -> DONE at 5:00; punched the clock off the wall; sunset bench, coffees, her head on his shoulder; SATURDAY? - she crumpled it; lives outside 9 TO 5 INC.",
   "day 67 (comment): TikTok @parrothaircut 'He meets Famous people.' - hailed a stretch limo that kept coming in THE CITY; THE BOULEVARD premiere: '?' not on THE LIST, pixel DEAL WITH IT shades got him past the bouncer; the movie star (TING, finger guns, snapshot), the pop diva's high note shattered his shades, the action hero walked away from explosions and turned his head forward; an autograph book every famous person signed, faster and faster, until a tower that toppled; a selfie stick that kept coming, 3-2-1, a flash that floored everyone famous; the photo: everyone blinked but him; the paparazzi turned on him; his walk-of-fame star reads ?. Lives on THE BOULEVARD.",
-  "day 68 (comment): TikTok @parrothaircut 'He 1v1 LeBron James.' - ran off THE BOULEVARD to a night streetball court; NEXT BUCKET WINS; LeBron stole it, chase-down blocked his shot into a TACO TUESDAY truck (a taco came back), dribbled circles until he was dizzy, then went for the free-throw-line dunk - he held up the taco, LeBron snatched it mid-air, the ball dropped to him; a granny shot to space came back as a flaming meteor: SWISH-KABOOM, backboard shattered. LeBron wrote ? WINS, gave him the headband (too big) and the rest of the taco. Lives on THE COURT."
+  "day 68 (comment): TikTok @parrothaircut 'He 1v1 LeBron James.' - ran off THE BOULEVARD to a night streetball court; NEXT BUCKET WINS; LeBron stole it, chase-down blocked his shot into a TACO TUESDAY truck (a taco came back), dribbled circles until he was dizzy, then went for the free-throw-line dunk - he held up the taco, LeBron snatched it mid-air, the ball dropped to him; a granny shot to space came back as a flaming meteor: SWISH-KABOOM, backboard shattered. LeBron wrote ? WINS, gave him the headband (too big) and the rest of the taco. Lives on THE COURT.",
+  "day 69 (comment): TikTok @parrothaircut 'He creates his own video game and plays it' - ran off THE COURT onto an endless sheet of graph paper; pulled a giant pencil, drew a level (bricks, ? block, pipe, mushroom goon, a huge scribble off screen); controller, PRESS START, it coloured in: WORLD 1-1. Stomp, coin, the pipe hop landed over a pit he never drew - PAUSE - he drew ground under his own feet. The scribble was the boss (a giant crowned goon): bounced off it, cheat code, power-up mushroom, grew huge, ground pound - KABOOM - 99 coins; the last coin hit him and he shrank back. Flagpole, fireworks, THANK YOU ?! BUT YOUR TACO IS IN ANOTHER CASTLE. Lives in his game (WORLD 1-1)."
  ]
 }
