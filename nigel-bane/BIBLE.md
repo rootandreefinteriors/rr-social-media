@@ -947,14 +947,19 @@ feelings: LOVE (with unease), FEAR, FEAR → hope back, LOVE. Lines stay plain a
 - **83 · `intending` (SEED 1/4)** — on his hands and knees: "Help me find it." He finds the seed, holds it up, plants
   it: "I'm going to make it a tree. Tall. Straight up. Right by the window. ...I've decided." Line: "You've probably
   already made plans for this year. ...It doesn't know about them yet." He pats the floor over it.
-- **84 (SEED 2/4) · FEAR** — it sprouts crooked, leaning toward the window; he holds it straight with his fingertip;
-  every time he lets go it leans back. Line: "You can hold something straight for a long time. ...Not forever." He
-  lets go; it leans toward the light; he lets it.
-- **85 (SEED 3/4) · lost hope, then back** — it has flopped over; he thinks he ruined it and turns his back. Behind
-  him, where the viewer can see it and he can't, it lifts and grows its own way. "I stopped trying. ...I don't know
-  what it's going to be now." He turns: "...Oh." First gold flicker in his eyes.
-- **86 (SEED 4/4) · LOVE** — small, untidy, in flower; not a tree. "It was never going to become a tree. ...It's okay
-  if you don't either." (Its exit is decided when D86 is made.)
+- **84 · `bending` (SEED 2/4) · FEAR** — it sprouts crooked, leaning toward the window; on his knees he holds it
+  straight with his fingertip ("Hold still with me. ...Don't move."); let go, it leans right back; his finger shakes
+  and it starts to bend where he holds it; he lets go. "It isn't crooked. ...That's just where the light is." Ending:
+  "You've probably been told to stand up straight your whole life. ...Did anyone ever ask what you were leaning toward?"
+- **85 · `wandering` (SEED 3/4) · FEAR → hope back** — it lies flat; he thinks he broke it and sits with his back to
+  it ("Don't look at it. ...Look at me."). Behind him, where the viewer can see it and he can't, it lifts and grows
+  up toward the window. "You're looking at it. ...Aren't you." He turns: "...Oh." (first gold in his eyes). Ending:
+  "It was waiting for me to stop. ...Is there something you keep standing over?"
+- **86 · `becoming` (SEED 4/4) · LOVE** — it flowered in the night: three small white flowers, sideways along the floor
+  and then up toward the window; not tall, not straight. He lies beside it ("Come closer. ...Look."), smells it ("It
+  smells like outside. ...I've never been outside. ...It brought some in."). Ending (the owner's): "It was never
+  going to become a tree. ...It's okay if you don't either." The plant stays in the room for now; its exit is planned
+  with the next arc.
 
 The cold arc (D83–86) was dropped by the owner on 2026-12-28.
 The cold arc (D83–86) was dropped by the owner on 2026-12-28: D83 `enduring` was "nonsensical", with no link from the

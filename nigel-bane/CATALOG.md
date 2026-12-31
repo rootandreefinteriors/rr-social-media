@@ -1108,3 +1108,48 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 31.0 s (sitting, the seed held up on his fingertip).
 - **voice:** voiced 2026-12-28 the old way (Roboto, eleven_v3, no accent tag, one take; an earlier take with a rejected ending line was not used).
 - **script:** Hello? Is anyone out there? ...Help me find it. ...It's on the floor somewhere. ...A seed blew in. ...It was so small. ...But I saw it. I didn't imagine it. ...Not here. ...Not here. ...There. ...Look. ...A seed. ...Somewhere in there, there's a whole tree. ...Or a flower. ...Or a weed. ...It doesn't know yet. ...I'm going to make it a tree. ...Tall. Straight up. Right by the window. ...I've decided. ...You've probably already made plans for this year. ...It doesn't know about them yet.
+
+### D84 · bending · "Hold still" (seed 2/4) · 2027-01-02 (Sat) · 62.7 s
+- **idea:** you've probably been told to stand up straight your whole life; did anyone ever ask what you were leaning toward?
+- **you:** strong. "You've probably been told to stand up straight your whole life. ...Did anyone ever ask what you were leaning toward?"
+- **first seconds:** down on his knees, a fingertip on the sprout: "Hold still with me. ...Don't move."
+- **prop:** the seed's sprout (seed arc D83–86; engine `plant.py`), out of the crack between two floorboards; it leans toward the window.
+- **tension:** medium–strong, FEAR: he lets go once ("Watch.") and it leans right back; he holds it again, his finger shakes, it starts to bend where he holds it; he lets go in time.
+- **visual:** one continuous shot; close on his fingertip and the sprout; his face; in close as it bends; out to the sprout, him and the window; close for the end.
+- **dread:** no. Lead feeling: FEAR. Feel for Nigel: his care, and his fear that he's hurting it.
+- **sound:** no featured sound; silences while he holds it.
+- **hook:** "Did anyone ever ask what you were leaning toward?" *Question.*
+- **four elements:** C "Hold still with me." · R the turn · E tender, strained, sad · T will it snap?
+- **cover:** 27.5 s (it leans toward the window; he watches it).
+- **voice:** voiced 2026-12-31 the old way (Roboto, eleven_v3, no accent tag, one take).
+- **script:** Hello? Is anyone out there? ...Hold still with me. ...Don't move. ...It came up in the night. Out of the floor, right where I planted it. ...But it's crooked. ...It leans toward the window. ...So I'm holding it straight. ...Watch. ...See? ...It leans right back. ...I've been holding it since this morning. ...My finger's shaking. ...It's starting to bend. Right where I'm holding it. ...It went straight back to the window. ...It isn't crooked. ...That's just where the light is. ...You've probably been told to stand up straight your whole life. ...Did anyone ever ask what you were leaning toward?
+
+### D85 · wandering · "Don't look at it" (seed 3/4; he gives up, hope back) · 2027-01-03 (Sun) · 61.7 s
+- **idea:** it was waiting for him to stop; is there something you keep standing over?
+- **you:** strong. "You're looking at it. ...Aren't you." then "Is there something you keep standing over?"
+- **first seconds:** sitting down on the floor, his back to the plant: "Don't look at it. ...Look at me."
+- **prop:** the plant (seed arc D83–86): lying flat, then lifting and growing up toward the window behind him while he isn't looking.
+- **tension:** strong, FEAR → LOVE: the viewer can see it growing over his shoulder; will he turn? He turns: "...Oh."
+- **visual:** one continuous shot; him with the flat plant beside him; his face with room behind him for the growth; out as he turns. First gold in his eyes (spine: gold ~D84–88).
+- **dread:** no. Lead feeling: FEAR → LOVE. Feel for Nigel: he's given up and gentle; then surprised and glad.
+- **sound:** long silences while it grows.
+- **hook:** "It was waiting for me to stop. ...Is there something you keep standing over?" *Question.*
+- **four elements:** C "Don't look at it." · R caught · E sad, then warm · T will it come back?
+- **cover:** 53.2 s (gold eyes, the plant up behind him).
+- **voice:** voiced 2026-12-31 the old way (Roboto, eleven_v3, no accent tag); the first take measured fast (3.27 words/s), so one more was made and used (3.03).
+- **script:** Hello? Is anyone out there? ...Don't look at it. ...Look at me. ...There's a little plant behind me. ...I tried to make it grow straight. I held it too long. ...This morning, it was lying flat on the floor. ...I think I broke it. ...So I'm not going to look at it anymore. ...I wanted it to be a tree so badly, I never asked what it was. ...It's very quiet back there. ...Don't tell me. ...You're looking at it. ...Aren't you. ...Oh. ...It was waiting for me to stop. ...Is there something you keep standing over?
+
+### D86 · becoming · "Not a tree" (seed 4/4; the owner's ending line) · 2027-01-04 (Mon) · 61.3 s
+- **idea:** it was never going to become a tree; it's okay if you don't either.
+- **you:** strong, at the end: "It's okay if you don't either."
+- **first seconds:** lying down on the floor beside the plant: "Come closer. ...Look."
+- **prop:** the plant (seed arc D83–86) in flower: three small white flowers; it grew sideways along the floor, then up toward the window. It stays in the room for now; its exit comes with the next arc.
+- **tension:** low–medium, LOVE: what did it become? Not tall, not straight; in flower.
+- **visual:** one continuous shot; down and in to him and the plant; the flowers; along the floor and up the stem to the window; close as he smells it; his face for the line; a slow pull back to him lying beside it under the window. Gold in his eyes at the end.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: his tenderness; "I've never been outside."
+- **sound:** long, quiet holds.
+- **hook:** "It was never going to become a tree. ...It's okay if you don't either." *Flat fact + permission.*
+- **four elements:** C "Come closer." · R the turn · E tender, warm · T what did it become?
+- **cover:** 33.8 s (lying beside the flowers, facing us).
+- **voice:** voiced 2026-12-31 the old way (Roboto, eleven_v3, no accent tag, one take).
+- **script:** Hello? Is anyone out there? ...Come closer. ...Look. ...It flowered. ...In the night. ...Three little flowers. ...It grew sideways along the floor, and then up, toward the window. ...It's not tall. ...It's not straight. ...I planted it to be a tree. ...It smells like outside. ...I've never been outside. ...It brought some in. ...It was never going to become a tree. ...It's okay if you don't either.

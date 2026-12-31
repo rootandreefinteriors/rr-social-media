@@ -87,6 +87,7 @@ MOODS = {
     "lonely":     dict(pal=[(2, 3, 12), (16, 30, 84), (80, 105, 180)], acc=(110, 90, 200), brow=0.8, frown=0.4, spin=0.3),
     "warm":       dict(pal=[(46, 10, 30), (215, 85, 120), (255, 220, 150)], acc=(255, 245, 180), brow=0.35, frown=-0.12, spin=0.7),
     "unease":     dict(pal=[(24, 0, 34), (205, 30, 170), (90, 255, 175)], acc=(255, 255, 255), brow=0.6, frown=0.15, spin=1.9),
+    "hope":       dict(pal=[(38, 26, 0), (236, 182, 34), (255, 248, 190)], acc=(255, 255, 230), brow=-0.05, frown=-0.18, spin=1.2),   # gold (first flicker D85)
     "void":       dict(pal=[(0, 0, 0), (6, 6, 12), (40, 40, 60)], acc=(30, 30, 50), brow=0.7, frown=0.1, spin=0.15),   # eyes gone black (dread)
 }
 def mood_vec(name):

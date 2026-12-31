@@ -1,0 +1,337 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.317,
+  "end": 0.48
+ },
+ {
+  "text": "Is",
+  "start": 1.067,
+  "end": 1.67
+ },
+ {
+  "text": "anyone",
+  "start": 1.716,
+  "end": 1.99
+ },
+ {
+  "text": "out",
+  "start": 2.05,
+  "end": 2.23
+ },
+ {
+  "text": "there?",
+  "start": 2.283,
+  "end": 2.63
+ },
+ {
+  "text": "Come",
+  "start": 3.31,
+  "end": 3.79
+ },
+ {
+  "text": "closer.",
+  "start": 3.881,
+  "end": 4.51
+ },
+ {
+  "text": "Look.",
+  "start": 7.12,
+  "end": 7.6
+ },
+ {
+  "text": "It",
+  "start": 10.16,
+  "end": 10.49
+ },
+ {
+  "text": "flowered.",
+  "start": 10.57,
+  "end": 11.37
+ },
+ {
+  "text": "In",
+  "start": 12.87,
+  "end": 13.2
+ },
+ {
+  "text": "the",
+  "start": 13.24,
+  "end": 13.36
+ },
+ {
+  "text": "night.",
+  "start": 13.44,
+  "end": 14.0
+ },
+ {
+  "text": "Three",
+  "start": 15.335,
+  "end": 15.89
+ },
+ {
+  "text": "little",
+  "start": 15.947,
+  "end": 16.29
+ },
+ {
+  "text": "flowers.",
+  "start": 16.39,
+  "end": 17.25
+ },
+ {
+  "text": "It",
+  "start": 19.44,
+  "end": 19.77
+ },
+ {
+  "text": "grew",
+  "start": 19.834,
+  "end": 20.09
+ },
+ {
+  "text": "sideways",
+  "start": 20.179,
+  "end": 20.89
+ },
+ {
+  "text": "along",
+  "start": 20.943,
+  "end": 21.21
+ },
+ {
+  "text": "the",
+  "start": 21.25,
+  "end": 21.37
+ },
+ {
+  "text": "floor,",
+  "start": 21.45,
+  "end": 22.09
+ },
+ {
+  "text": "and",
+  "start": 22.13,
+  "end": 22.25
+ },
+ {
+  "text": "then",
+  "start": 22.298,
+  "end": 22.49
+ },
+ {
+  "text": "up,",
+  "start": 22.623,
+  "end": 23.13
+ },
+ {
+  "text": "toward",
+  "start": 23.176,
+  "end": 23.45
+ },
+ {
+  "text": "the",
+  "start": 23.47,
+  "end": 23.53
+ },
+ {
+  "text": "window.",
+  "start": 23.599,
+  "end": 24.17
+ },
+ {
+  "text": "It's",
+  "start": 26.395,
+  "end": 26.8
+ },
+ {
+  "text": "not",
+  "start": 26.88,
+  "end": 27.12
+ },
+ {
+  "text": "tall.",
+  "start": 27.216,
+  "end": 27.76
+ },
+ {
+  "text": "It's",
+  "start": 29.185,
+  "end": 29.59
+ },
+ {
+  "text": "not",
+  "start": 29.65,
+  "end": 29.83
+ },
+ {
+  "text": "straight.",
+  "start": 29.892,
+  "end": 30.55
+ },
+ {
+  "text": "I",
+  "start": 32.435,
+  "end": 32.69
+ },
+ {
+  "text": "planted",
+  "start": 32.76,
+  "end": 33.25
+ },
+ {
+  "text": "it",
+  "start": 33.303,
+  "end": 33.41
+ },
+ {
+  "text": "to",
+  "start": 33.437,
+  "end": 33.49
+ },
+ {
+  "text": "be",
+  "start": 33.543,
+  "end": 33.65
+ },
+ {
+  "text": "a",
+  "start": 33.69,
+  "end": 33.73
+ },
+ {
+  "text": "tree.",
+  "start": 33.826,
+  "end": 34.37
+ },
+ {
+  "text": "It",
+  "start": 36.91,
+  "end": 37.24
+ },
+ {
+  "text": "smells",
+  "start": 37.32,
+  "end": 37.8
+ },
+ {
+  "text": "like",
+  "start": 37.864,
+  "end": 38.12
+ },
+ {
+  "text": "outside.",
+  "start": 38.22,
+  "end": 39.0
+ },
+ {
+  "text": "I've",
+  "start": 41.075,
+  "end": 41.48
+ },
+ {
+  "text": "never",
+  "start": 41.52,
+  "end": 41.72
+ },
+ {
+  "text": "been",
+  "start": 41.752,
+  "end": 41.88
+ },
+ {
+  "text": "outside.",
+  "start": 41.98,
+  "end": 42.92
+ },
+ {
+  "text": "It",
+  "start": 44.84,
+  "end": 45.17
+ },
+ {
+  "text": "brought",
+  "start": 45.21,
+  "end": 45.49
+ },
+ {
+  "text": "some",
+  "start": 45.538,
+  "end": 45.73
+ },
+ {
+  "text": "in.",
+  "start": 45.863,
+  "end": 46.21
+ },
+ {
+  "text": "It",
+  "start": 49.763,
+  "end": 49.79
+ },
+ {
+  "text": "was",
+  "start": 49.85,
+  "end": 50.03
+ },
+ {
+  "text": "never",
+  "start": 50.083,
+  "end": 50.35
+ },
+ {
+  "text": "going",
+  "start": 50.39,
+  "end": 50.59
+ },
+ {
+  "text": "to",
+  "start": 50.643,
+  "end": 50.75
+ },
+ {
+  "text": "become",
+  "start": 50.796,
+  "end": 51.07
+ },
+ {
+  "text": "a",
+  "start": 51.15,
+  "end": 51.23
+ },
+ {
+  "text": "tree.",
+  "start": 51.294,
+  "end": 51.71
+ },
+ {
+  "text": "It's",
+  "start": 54.285,
+  "end": 54.69
+ },
+ {
+  "text": "okay",
+  "start": 54.77,
+  "end": 55.09
+ },
+ {
+  "text": "if",
+  "start": 55.17,
+  "end": 55.33
+ },
+ {
+  "text": "you",
+  "start": 55.35,
+  "end": 55.41
+ },
+ {
+  "text": "don't",
+  "start": 55.45,
+  "end": 55.73
+ },
+ {
+  "text": "either.",
+  "start": 55.787,
+  "end": 56.29
+ }
+]
