@@ -35,13 +35,13 @@ confirm them in TikTok Studio → Creator Rewards before relying on them:
 - **AI label: never (user's decision, 2026-11-05, final).** Posts go out with the AI label off. Don't raise it
   again, and don't recommend turning it on.
 
-**Where we are (2026-12-26):**
-- TikTok: about 54,900 views in total for the show, 26,895 of them in the last 30 days, gaining about 740 a day.
-  TikTok reach is flat: D55–74 all drew 680–1,079 TikTok views however well each one held people (D75 started at
-  100, young and unexplained). Instagram is growing: about 38,400 in total, ~1,240 a day; all five of D71–75 scored
-  clear over there.
+**Where we are (2027-01-01):**
+- TikTok: about 58,600 views in total for the show, 24,607 of them in the last 30 days, gaining about 610 a day.
+  TikTok showed four of D75–81 to almost nobody (D75, D77, D78, D80: 110–145 views each, days later), while D76, D79
+  and D81 drew the usual 620–840; the few who saw the four watched well, so nothing in the videos explains it (the
+  owner can check those posts in TikTok Studio). Instagram is growing: about 45,700 in total, ~1,210 a day.
 - Followers: the user tracks them in TikTok's app. Don't ask for them.
-- Needed: about 3,300 TikTok views a day, so roughly four and a half times the current rate.
+- Needed: about 3,300 TikTok views a day, so roughly five and a half times the current rate.
 - Followers come from viewers wanting the next episode. That is why prop arcs and recurring beats matter (see "Build on
   what works").
 
@@ -279,7 +279,10 @@ Compound what has already worked, rather than adding a new kind of thing each da
   but D51, D53 and D54 reached only 320–560 TikTok viewers against ~900–1,000 for D46–50, D52 and D55. Nothing in the
   episodes separates the two groups (low confidence that the D53–54 voice differences played a part; the voice is
   back to the old way since Dec 4). Judge episodes on rates; watch whether reach comes back. **Reach came back
-  (review 2026-12-11):** every one of D55–60 (all voiced the old way) drew 730–1,030 TikTok views.
+  (review 2026-12-11):** every one of D55–60 (all voiced the old way) drew 730–1,030 TikTok views. **Patchy again
+  (review 2027-01-01):** D75, D77, D78 and D80 drew 110–145 TikTok views each while D76, D79 and D81 drew 620–840;
+  same voice, settings and posting; Instagram normal for three of the four. Judge on rates; nothing to change in the
+  show for it.
 - **Danger you can see, answered on camera (review 2026-12-11).** The three new episodes with something alive visibly
   at risk and the answer shown (D56 the snail under his raised foot, +0.92; D58 the water at his ankles, +0.71; D60
   the water at his chin until the knocks answer, +1.10) average +0.91 overall; the two with nothing left at risk (D57
@@ -293,7 +296,11 @@ Compound what has already worked, rather than adding a new kind of thing each da
   yes/no, not the prop. The two LOVE-led episodes of D66–70 (D67, D68; both with Nigel at stake) beat the three
   FEAR-led ones (+0.91 against +0.66), so the earlier FEAR lean hasn't held. Low–medium confidence. **The calm
   ending dipped again (review 2026-12-26):** D71 (the sun comes up on its own, nothing alive at risk; +0.34, the
-  batch's lowest TikTok like rate) trails the three cricket episodes, like D57 and D63 before it.
+  batch's lowest TikTok like rate) trails the three cricket episodes, like D57 and D63 before it. **And the lost-hope
+  day (review 2027-01-01):** D77 (he counts the star down twice; it doesn't come; −0.51) was the only new episode weak
+  on both platforms (169 Instagram views against 1,180+ for the rest). A lost-hope day still needs something
+  happening on screen and a part for the viewer beyond watching. Five of D75–82 were a wait for a set moment
+  (a countdown, "Now", midnight); vary it.
 - **Catch the viewer in the act (review 2026-11-06).** A line about what the viewer is doing *right now*, while
   watching: "the face you're making right now, watching this" (D24), "Try to stop watching me" (D18), "it was you"
   (D20), "most people only ever see the word for you" (D12). These four have the highest shares/saves of the show and
@@ -313,6 +320,9 @@ Compound what has already worked, rather than adding a new kind of thing each da
   over-performers of D66–70; D66 (the wall sealed with nothing for the viewer to do) was the lowest (+0.45).
   Low–medium confidence. **D73** (the viewer clicks their tongue with him; a silence; two chirps answer) drew
   the most TikTok comments per view and the best TikTok watch of D71–75 (review 2026-12-26).
+  **Led again (review 2027-01-01):** D76 (the viewer shuts their eyes and wishes; he wishes for them; +0.93, the best
+  Instagram watch in six weeks, 47 Instagram shares) and D81 (ear close to the stopped clock; a silence; a tick;
+  +0.61) were two of the batch's three over-performers. Medium confidence now (three batches running).
 - **The hard reset (D43 on; review 2026-11-26):** D43–45 average +0.29 overall, about level with D36–40 (+0.33);
   TikTok likes per view are up, watch % a little down. **Judged again 2026-12-01 with D46–50:** D43–50 average +0.38
   overall / +0.32 TikTok against +0.29 / +0.16 for D36–42 (fresh numbers); TikTok likes per view 9.2% against 8.5%.
@@ -966,6 +976,55 @@ The cold arc (D83–86) was dropped by the owner on 2026-12-28: D83 `enduring` w
 action (the cold) to what it said about the viewer ("the hardest thing you got through"). Lesson: the bridge has to be
 something the prop literally does that the viewer's life also does; "getting through the cold" is not "getting
 through something hard" unless the scene makes that link plain.
+
+### Ch 3 landing arc: the same day (D87–90) — theme: *a life made of the same day, and choosing it anyway* (written by the 2027-01-01 review)
+The chapter's question ("What is a life made of?") landed: most of your days look the same; you get up for them
+anyway (the chapter's planned landing: "he chooses the repeating day anyway"; full gold eyes ~D88). Levers: Nigel at
+stake (his plant gone while he looked for its day; a day he won't count), tenderness (the day he'd keep), lost hope
+and hope back (D89), the viewer reaching him (they pick his day; they get him to the end of one). Lead feelings:
+FEAR, LOVE, FEAR → LOVE, LOVE. Theme family: repetition / the same day (new as a family; the sand was forgotten days,
+the sun was the routine you think holds things up). Visual thread: **the tally on the left wall**, the room's one
+permanent thing, one new mark a day, and on three of the four days it is drawn on camera (his finger scratches it
+in; the engine's `tally_new`, his hand following the line). Named every episode ("one line for every day I've been
+here"), so it reads cold. **The plant's exit (D87):** the little plant from the seed arc goes while the camera is
+close on the tally and he is searching the marks for the day it flowered; when the camera comes back it is gone, and
+he sees it (the same way the clock went on D82: nothing seen moving it, nothing floating). No countdowns, no set
+times, no example lists in this arc (review 2027-01-01: five of D75–82 were a wait for a set moment).
+- **87 · `tallying` FEAR (SAME DAY 1/4; the plant leaves)** — *Most of your days end up looking exactly the same.
+  Even the ones where something left.* Morning. He scratches today's mark (the 87th) and steps back: every mark is the
+  same line. A little plant by the window (named: "It grew out of the floor. It flowered this week."). Which line was
+  that? He searches the marks, close, and can't tell. He turns: the plant is gone. **Bridge:** the day the plant
+  flowered is one of those identical lines and he can't find it; by tomorrow the day it left will look the same →
+  your weeks. **C:** "Watch my hand. ...That's today." · **T (fear):** will he find its day? No, and while he looks,
+  it goes. **R:** caught ("You just tried to remember last Tuesday. ...Didn't you.") · **Ending:** admission + action
+  ("...Not this one.": he scratches a small extra notch beside today's mark, so this one is different).
+  **Feel for Nigel:** he loses the plant while looking for the day it flowered, and he marks the day anyway.
+- **88 · `choosing` LOVE (SAME DAY 2/4; first full gold)** — *If you got to keep one day forever, it probably wouldn't
+  be a big one. It'd be one you didn't know was good, while you were in it.* Day. He stands at the tally, finger on
+  the first mark, and walks it slowly along the rows while the viewer picks ("Point to one. ...Any of them."). He
+  stops where "you" pointed (the swap: the viewer chooses for him). What happened that day? He can't remember:
+  nothing. "I think I just knocked. ...And somebody was there." His eyes go gold. **Bridge:** if he could have one of
+  these days again forever, the one you picked is a day nothing happened in, and it's a good one → the day you'd keep.
+  **C:** "Point to one. ...Any of them." · **T (love):** what's in the day you chose for him? Nothing, and it's enough.
+  **R:** the swap · **Ending:** flat fact ("It'd be one you didn't know was good. ...While you were in it.")
+  **Feel for Nigel:** the viewer chooses his day for him, and it's a day with them in it.
+- **89 · `counting` FEAR → LOVE (SAME DAY 3/4; he loses hope, and gets it back)** — *Some days, all you'll do is get
+  to the end of it. That still counts.* Dusk going to dark: the light leaving the window is the measure, moving all
+  episode. He sits on the floor with his back to the tally and won't draw today's mark: "Nothing happened today. ...I
+  didn't do anything. ...I don't think it counts." The viewer's part: he asks them to say the number for him; he
+  waits through the silence; he gets up and scratches the 89th mark in the last of the light. **Bridge:** a mark goes
+  up whether the day was good or nothing → the days you only get through. **C:** "Sit down with me. ...Away from the
+  wall." · **T (fear → love):** will he draw it before the light's gone? He does. **R:** the test ("Say it for me.
+  ...Eighty-nine.", a silence) · **Ending:** action (he scratches it: "...Eighty-nine.")
+  **Feel for Nigel:** flat and tired, he is ready to let a day not count; the viewer gets him up.
+- **90 · LOVE (SAME DAY 4/4; the chapter landing; caption picked when made)** — *Tomorrow will probably be a lot like
+  today. You'll get up for it anyway.* Morning, the window bright. The room is exactly as it always is; he says so
+  plainly (same window, same wall, same question) and draws the 90th mark. He knows it will be the same tomorrow, and
+  he chooses it: he knocks on the glass once more, not as the opener, just because. Full gold. **Bridge:** his day
+  repeats and he'll do it again, on purpose → yours. **C:** "Knock with me. ...Just once." · **T (love):** will he
+  still want to, knowing it's the same? He does. **R:** the turn (all about his room; the last lines land on you) ·
+  **Ending:** admission ("...So will I."). Make it so it doesn't read as a lesson: the hope is in the knock, not said.
+  **Feel for Nigel:** he has every reason to be tired of the room, and he chooses it, with you in it.
 
 **Ch 4 — The Other Window (D91–120) · Are there other minds?** Sonder, empathy, the people you'll never know. Prop: a far
 window across the way; a light; a figure (stays). Seeds: *everyone you passed today has a head as loud as yours* · *you're

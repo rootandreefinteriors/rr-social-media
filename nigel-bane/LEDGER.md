@@ -109,6 +109,7 @@ Views come from the engagement reviews. The user tracks followers in TikTok's ap
 | 2026-12-16 | ~27,400 (47,436 all-time minus 24,627 at the Nov 21 snapshot = 22,809 over 25 days, scaled to 30; no snapshot near Nov 16; Gary vs Larry left out) | ~935 |
 | 2026-12-21 | 26,747 (51,374 all-time minus 24,627 at the Nov 21 snapshot, exactly 30 days; Gary vs Larry left out) | ~820 |
 | 2026-12-26 | 26,895 (54,914 all-time minus 28,019 at the Nov 26 snapshot, exactly 30 days; Gary vs Larry left out) | ~740 |
+| 2027-01-01 | 24,607 (58,557 all-time minus 33,950 at the Dec 1 snapshot, 31 days; Gary vs Larry left out; TikTok showed D75, D77, D78, D80 to only 110–145 people each) | ~610 |
 
 ## Four elements (C / R / E / T)
 Check this before scripting. Within any 3 days, don't repeat the command's wording, the area of life R lands on, the
@@ -475,6 +476,15 @@ sketch in BIBLE.md: the viewer warms him; first gold flicker); D84–86 need ful
 **2026-12-28 (owner):** (1) The clock "looks wonky": one hand seemed to stay still, and in D82 the minute hand jumped to 12 at the ring. Redone with real clock motion: `engine/clock.py` now has a second hand that steps on every tick you hear (`ticked`, `hands`), and the minute and hour hands move with it; winding spins them together. D79–82 re-rendered and swapped in Buffer (`?v=2`). (2) D82 ends with "Happy New Year. ...Wherever you are." (3) **D83 `enduring` rejected** ("nonsensical": no link from the cold to "the hardest thing you got through") and **the cold arc dropped**; its Buffer drafts deleted. D83 onward waits on the owner's new idea.
 
 **2026-12-31 (owner's seed arc, made):** D84 `bending` (holds the crooked sprout straight; "Did anyone ever ask what you were leaning toward?"), D85 `wandering` (it grows behind his back; first gold in his eyes; "Is there something you keep standing over?"), D86 `becoming` (in flower; the owner's ending, "It was never going to become a tree. ...It's okay if you don't either."). New engine helper `engine/plant.py`; mood "hope" (gold) added. The plant stays in the room for now; its exit comes with the next arc (D87–90, the Chapter 3 landing, still to plan).
+
+**2027-01-01 (cloud review, Days 76–81):** D76 `trailing` (+0.93), D79 `expecting` (+0.68) and D81 `abiding` (+0.61)
+over; D77 `missing` (−0.51, the lost-hope day where the star never came; weak on both platforms) under. TikTok showed
+D75, D77, D78 and D80 to only 110–145 people each (the rest drew 620–840; Instagram normal), so TikTok fell to ~610 a
+day, 24,607 in 30 days; the owner can check those four posts in TikTok Studio. BIBLE: "Where we are", "Dares and
+tests", "Danger you can see" and "Rates up, TikTok reach patchy" updated; **new landing arc the same day (D87–90)**
+with the tally as its thread; the plant leaves on D87. Variation flags to avoid next: a wait for a set moment as the
+tension (five of D75–82), "the turn" several days running (D82–84, D86), commands ending "with me". **Chapter 4 (D91
+on) needs a bank before D91 is made.**
 
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,
