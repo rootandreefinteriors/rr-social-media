@@ -1168,3 +1168,18 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 7.6 s (hand at the wall, the new mark beside it, the plant by the window).
 - **voice:** voiced 2027-01-01 the old way (Roboto, eleven_v3, no accent tag, one take; timings from the take).
 - **script:** Hello? Is anyone out there? ...Watch my hand. ...That's today. ...One line, for every day I've been here. ...Eighty-seven. ...They're all the same line. ...There's a little plant, by the window. ...It grew out of the floor. ...It flowered this week. ...Which line was that? ...This one? ...This one? ...I can't tell. ...Oh. ...It's gone. ...It was right there. ...I only looked away for a second. ...By tomorrow, today will look like all the others. ...You just tried to remember last Tuesday. ...Didn't you. ...Most of your days end up like that. ...Even the ones where something left. ...Not this one.
+
+### D88 · choosing · "Here" (same day 2/4; first full gold) · 2027-01-06 (Wed) · 62.7 s
+- **idea:** if you got to keep one day forever, it probably wouldn't be a big one; it'd be one you didn't know was good, while you were in it.
+- **you:** strong at the end; the viewer chooses for him throughout.
+- **first seconds:** at the tally, turning to us: "Point to one. ...Any of them."
+- **prop:** the tally (landing arc D87–90); his hand walks along the marks and stops at the one "you" picked. The D87 notch stays.
+- **tension:** low–medium, LOVE: which day did you pick, and what was in it? Nothing; he knocked, and somebody was there.
+- **visual:** one continuous shot; the wall of marks; his hand moving along them ("Here? ...Here? ...Here."); in on the chosen mark and his face; close on him as his eyes go gold; back to the mark; close for the line; a little out.
+- **dread:** no. Lead feeling: LOVE. Feel for Nigel: the viewer chooses his day, and it's a day with them in it. First full gold.
+- **sound:** quiet; a whispered "Here."
+- **hook:** "If you got to keep one day forever, it probably wouldn't be a big one. ...It'd be one you didn't know was good. ...While you were in it." *Flat fact.*
+- **four elements:** C "Point to one." · R the swap · E tender, eerie, warm · T what's in the day you chose?
+- **cover:** 47.0 s (gold eyes, facing us, just after "somebody was there").
+- **voice:** voiced 2027-01-01 the old way (Roboto, eleven_v3, no accent tag, one take; timings from the take).
+- **script:** Hello? Is anyone out there? ...Point to one. ...Any of them. ...These are my days. ...One line for each. ...If I could keep one, and have it again, forever... ...You choose. ...I'll go slowly. ...Here? ...Here? ...Here. ...Okay. ...This one. ...I don't remember it. ...I don't think anything happened. ...I think I just knocked. ...And somebody was there. ...I'd keep this one. ...If you got to keep one day forever, it probably wouldn't be a big one. ...It'd be one you didn't know was good. ...While you were in it.

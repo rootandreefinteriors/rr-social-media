@@ -1,0 +1,452 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.369,
+  "end": 0.56
+ },
+ {
+  "text": "Is",
+  "start": 0.987,
+  "end": 1.69
+ },
+ {
+  "text": "anyone",
+  "start": 1.736,
+  "end": 2.01
+ },
+ {
+  "text": "out",
+  "start": 2.09,
+  "end": 2.33
+ },
+ {
+  "text": "there?",
+  "start": 2.37,
+  "end": 2.65
+ },
+ {
+  "text": "Point",
+  "start": 2.91,
+  "end": 4.01
+ },
+ {
+  "text": "to",
+  "start": 4.09,
+  "end": 4.25
+ },
+ {
+  "text": "one.",
+  "start": 4.33,
+  "end": 4.73
+ },
+ {
+  "text": "Any",
+  "start": 5.03,
+  "end": 6.09
+ },
+ {
+  "text": "of",
+  "start": 6.143,
+  "end": 6.25
+ },
+ {
+  "text": "them.",
+  "start": 6.314,
+  "end": 6.81
+ },
+ {
+  "text": "These",
+  "start": 7.11,
+  "end": 8.18
+ },
+ {
+  "text": "are",
+  "start": 8.22,
+  "end": 8.34
+ },
+ {
+  "text": "my",
+  "start": 8.42,
+  "end": 8.58
+ },
+ {
+  "text": "days.",
+  "start": 8.724,
+  "end": 9.38
+ },
+ {
+  "text": "One",
+  "start": 9.66,
+  "end": 10.66
+ },
+ {
+  "text": "line",
+  "start": 10.756,
+  "end": 11.14
+ },
+ {
+  "text": "for",
+  "start": 11.2,
+  "end": 11.38
+ },
+ {
+  "text": "each.",
+  "start": 11.492,
+  "end": 12.1
+ },
+ {
+  "text": "If",
+  "start": 12.4,
+  "end": 13.18
+ },
+ {
+  "text": "I",
+  "start": 13.26,
+  "end": 13.34
+ },
+ {
+  "text": "could",
+  "start": 13.367,
+  "end": 13.5
+ },
+ {
+  "text": "keep",
+  "start": 13.564,
+  "end": 13.82
+ },
+ {
+  "text": "one,",
+  "start": 13.94,
+  "end": 14.38
+ },
+ {
+  "text": "and",
+  "start": 14.52,
+  "end": 14.94
+ },
+ {
+  "text": "have",
+  "start": 14.988,
+  "end": 15.18
+ },
+ {
+  "text": "it",
+  "start": 15.207,
+  "end": 15.26
+ },
+ {
+  "text": "again,",
+  "start": 15.353,
+  "end": 16.06
+ },
+ {
+  "text": "forever...",
+  "start": 16.16,
+  "end": 17.99
+ },
+ {
+  "text": "You",
+  "start": 18.03,
+  "end": 18.23
+ },
+ {
+  "text": "choose.",
+  "start": 18.333,
+  "end": 19.11
+ },
+ {
+  "text": "I'll",
+  "start": 19.45,
+  "end": 20.35
+ },
+ {
+  "text": "go",
+  "start": 20.43,
+  "end": 20.59
+ },
+ {
+  "text": "slowly.",
+  "start": 20.681,
+  "end": 21.47
+ },
+ {
+  "text": "Here?",
+  "start": 23.03,
+  "end": 24.34
+ },
+ {
+  "text": "Here?",
+  "start": 25.7,
+  "end": 26.9
+ },
+ {
+  "text": "Here.",
+  "start": 29.224,
+  "end": 29.496
+ },
+ {
+  "text": "Okay.",
+  "start": 29.876,
+  "end": 31.246
+ },
+ {
+  "text": "This",
+  "start": 32.646,
+  "end": 33.536
+ },
+ {
+  "text": "one.",
+  "start": 33.636,
+  "end": 34.016
+ },
+ {
+  "text": "I",
+  "start": 34.396,
+  "end": 35.236
+ },
+ {
+  "text": "don't",
+  "start": 35.276,
+  "end": 35.476
+ },
+ {
+  "text": "remember",
+  "start": 35.529,
+  "end": 35.956
+ },
+ {
+  "text": "it.",
+  "start": 36.036,
+  "end": 36.356
+ },
+ {
+  "text": "I",
+  "start": 36.676,
+  "end": 37.456
+ },
+ {
+  "text": "don't",
+  "start": 37.496,
+  "end": 37.736
+ },
+ {
+  "text": "think",
+  "start": 37.756,
+  "end": 37.856
+ },
+ {
+  "text": "anything",
+  "start": 37.909,
+  "end": 38.336
+ },
+ {
+  "text": "happened.",
+  "start": 38.407,
+  "end": 39.056
+ },
+ {
+  "text": "I",
+  "start": 39.416,
+  "end": 40.296
+ },
+ {
+  "text": "think",
+  "start": 40.336,
+  "end": 40.536
+ },
+ {
+  "text": "I",
+  "start": 40.616,
+  "end": 40.696
+ },
+ {
+  "text": "just",
+  "start": 40.744,
+  "end": 40.936
+ },
+ {
+  "text": "knocked.",
+  "start": 40.996,
+  "end": 41.576
+ },
+ {
+  "text": "And",
+  "start": 41.976,
+  "end": 42.716
+ },
+ {
+  "text": "somebody",
+  "start": 42.769,
+  "end": 43.196
+ },
+ {
+  "text": "was",
+  "start": 43.256,
+  "end": 43.436
+ },
+ {
+  "text": "there.",
+  "start": 43.489,
+  "end": 43.996
+ },
+ {
+  "text": "I'd",
+  "start": 45.876,
+  "end": 46.776
+ },
+ {
+  "text": "keep",
+  "start": 46.824,
+  "end": 47.016
+ },
+ {
+  "text": "this",
+  "start": 47.064,
+  "end": 47.256
+ },
+ {
+  "text": "one.",
+  "start": 47.336,
+  "end": 47.656
+ },
+ {
+  "text": "If",
+  "start": 48.096,
+  "end": 48.906
+ },
+ {
+  "text": "you",
+  "start": 48.926,
+  "end": 48.986
+ },
+ {
+  "text": "got",
+  "start": 49.046,
+  "end": 49.226
+ },
+ {
+  "text": "to",
+  "start": 49.279,
+  "end": 49.386
+ },
+ {
+  "text": "keep",
+  "start": 49.434,
+  "end": 49.626
+ },
+ {
+  "text": "one",
+  "start": 49.686,
+  "end": 49.866
+ },
+ {
+  "text": "day",
+  "start": 49.946,
+  "end": 50.186
+ },
+ {
+  "text": "forever,",
+  "start": 50.256,
+  "end": 50.986
+ },
+ {
+  "text": "it",
+  "start": 51.279,
+  "end": 51.866
+ },
+ {
+  "text": "probably",
+  "start": 51.91,
+  "end": 52.266
+ },
+ {
+  "text": "wouldn't",
+  "start": 52.3,
+  "end": 52.586
+ },
+ {
+  "text": "be",
+  "start": 52.639,
+  "end": 52.746
+ },
+ {
+  "text": "a",
+  "start": 52.786,
+  "end": 52.826
+ },
+ {
+  "text": "big",
+  "start": 52.886,
+  "end": 53.066
+ },
+ {
+  "text": "one.",
+  "start": 53.166,
+  "end": 53.546
+ },
+ {
+  "text": "It'd",
+  "start": 53.926,
+  "end": 54.886
+ },
+ {
+  "text": "be",
+  "start": 54.939,
+  "end": 55.046
+ },
+ {
+  "text": "one",
+  "start": 55.086,
+  "end": 55.206
+ },
+ {
+  "text": "you",
+  "start": 55.266,
+  "end": 55.446
+ },
+ {
+  "text": "didn't",
+  "start": 55.478,
+  "end": 55.686
+ },
+ {
+  "text": "know",
+  "start": 55.734,
+  "end": 55.926
+ },
+ {
+  "text": "was",
+  "start": 56.006,
+  "end": 56.246
+ },
+ {
+  "text": "good.",
+  "start": 56.326,
+  "end": 56.886
+ },
+ {
+  "text": "While",
+  "start": 58.566,
+  "end": 58.766
+ },
+ {
+  "text": "you",
+  "start": 58.806,
+  "end": 58.926
+ },
+ {
+  "text": "were",
+  "start": 58.958,
+  "end": 59.086
+ },
+ {
+  "text": "in",
+  "start": 59.139,
+  "end": 59.246
+ },
+ {
+  "text": "it.",
+  "start": 59.353,
+  "end": 59.726
+ }
+]
