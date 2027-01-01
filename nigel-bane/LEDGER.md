@@ -495,6 +495,14 @@ with the tally as its thread; the plant leaves on D87. Variation flags to avoid 
 tension (five of D75–82), "the turn" several days running (D82–84, D86), commands ending "with me". **Chapter 4 (D91
 on) needs a bank before D91 is made.**
 
+**2027-01-01 (cloud run, production):** Buffer was covered through D86 (Jan 4). Made D87 `tallying` (he scratches the
+87th mark, can't find the day the plant flowered, and the plant is gone while he looks; a small notch beside the 87th
+mark stays on the wall), D88 `choosing` (the viewer picks his day; first full gold) and D89 `counting` (he won't draw
+the mark until the viewer says the number; the 89th mark at nightfall). Three takes voiced the old way (~1,670
+credits), timings from the takes. D87 scheduled (Jan 5); D88–89 saved as dated drafts (Jan 6–7) because Buffer's 10
+scheduled slots are full. **Next to make: D90**, the Chapter 3 landing (entry in BIBLE.md); then Chapter 4 needs a
+bank.
+
 ## Lead feeling (LOVE / FEAR) (owner, 2026-11-30)
 Check this before planning an arc: about two LOVE-led episodes to every FEAR-led one, some carrying both (BIBLE.md,
 "The viewer and Nigel"). Add a row for every episode from D54. "At stake" is the living thing the viewer is worried
