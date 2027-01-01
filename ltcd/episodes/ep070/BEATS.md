@@ -4,7 +4,7 @@ Sweep 2027-01-01 ~14:12 ET. Note: there was no day-70 run on 2026-12-31 (no epis
 today's episode is day 70. Pool = posts since day 69 (ask_since_day 69): TikTok day 69 (1 comment). Instagram: the Porter
 Instagram account still shows as linked but NOT active in the Porter plan (activating it would use a plan slot), so IG
 comments could not be read.
-1. TikTok @parrothaircut "He tries to be become famous" (0 likes, 12-31 00:42 UTC) - WINNER (the only comment). Clean,
+1. TikTok @parrothaircut "He tries to be become famous" (0 likes, 12-31 00:02 UTC) - WINNER (the only comment). Clean,
    PG, doable. Card shows the comment as written.
 Different from day 67 ("meets famous people"): today HE tries to become famous himself - a TV talent show audition.
 Tone: default deadpan. Not a helping request -> no donation line.
