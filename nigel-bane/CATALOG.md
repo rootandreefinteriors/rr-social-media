@@ -1153,3 +1153,18 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 33.8 s (lying beside the flowers, facing us).
 - **voice:** voiced 2026-12-31 the old way (Roboto, eleven_v3, no accent tag, one take).
 - **script:** Hello? Is anyone out there? ...Come closer. ...Look. ...It flowered. ...In the night. ...Three little flowers. ...It grew sideways along the floor, and then up, toward the window. ...It's not tall. ...It's not straight. ...I planted it to be a tree. ...It smells like outside. ...I've never been outside. ...It brought some in. ...It was never going to become a tree. ...It's okay if you don't either.
+
+### D87 · tallying · "Which line was that" (same day 1/4; the plant leaves) · 2027-01-05 (Tue) · 64.8 s
+- **idea:** most of your days end up looking exactly the same; even the ones where something left.
+- **you:** strong in the second half: "You just tried to remember last Tuesday. ...Didn't you."
+- **first seconds:** at the wall, scratching today's mark: "Watch my hand. ...That's today."
+- **prop:** the tally (the room's one permanent thing; the thread of the landing arc D87–90) and the plant from the seed arc, which leaves: gone while the camera is close on the tally. A small notch beside the 87th mark stays on the wall.
+- **tension:** medium, FEAR: which line was the day it flowered? He can't tell; while he looks, it goes.
+- **visual:** one continuous shot; his hand at the wall (the 87th mark drawn on camera); out to all the lines; out to the room, the plant by the window; close on the marks as he searches; back out as he turns: the floor is empty, the crack still there; close for the caught line; the notch.
+- **dread:** no. Lead feeling: FEAR. Feel for Nigel: he loses the plant in the second he looked away, and marks the day anyway.
+- **sound:** the scratch of the mark; the room hum drops out while he searches.
+- **hook:** "Most of your days end up like that. ...Even the ones where something left. ...Not this one." *Admission + action.*
+- **four elements:** C "Watch my hand." · R caught · E uneasy, lonely, then warm · T will he find its day?
+- **cover:** 7.6 s (hand at the wall, the new mark beside it, the plant by the window).
+- **voice:** voiced 2027-01-01 the old way (Roboto, eleven_v3, no accent tag, one take; timings from the take).
+- **script:** Hello? Is anyone out there? ...Watch my hand. ...That's today. ...One line, for every day I've been here. ...Eighty-seven. ...They're all the same line. ...There's a little plant, by the window. ...It grew out of the floor. ...It flowered this week. ...Which line was that? ...This one? ...This one? ...I can't tell. ...Oh. ...It's gone. ...It was right there. ...I only looked away for a second. ...By tomorrow, today will look like all the others. ...You just tried to remember last Tuesday. ...Didn't you. ...Most of your days end up like that. ...Even the ones where something left. ...Not this one.
