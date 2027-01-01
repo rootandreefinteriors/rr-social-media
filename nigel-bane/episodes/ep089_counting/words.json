@@ -1,0 +1,397 @@
+[
+ {
+  "text": "Hello?",
+  "start": 0.267,
+  "end": 0.609
+ },
+ {
+  "text": "Is",
+  "start": 0.64,
+  "end": 1.173
+ },
+ {
+  "text": "anyone",
+  "start": 1.467,
+  "end": 2.32
+ },
+ {
+  "text": "out",
+  "start": 2.38,
+  "end": 2.56
+ },
+ {
+  "text": "there?",
+  "start": 2.613,
+  "end": 2.96
+ },
+ {
+  "text": "Sit",
+  "start": 3.3,
+  "end": 4.28
+ },
+ {
+  "text": "down",
+  "start": 4.36,
+  "end": 4.68
+ },
+ {
+  "text": "with",
+  "start": 4.712,
+  "end": 4.84
+ },
+ {
+  "text": "me.",
+  "start": 4.947,
+  "end": 5.24
+ },
+ {
+  "text": "Away",
+  "start": 5.58,
+  "end": 6.81
+ },
+ {
+  "text": "from",
+  "start": 6.858,
+  "end": 7.05
+ },
+ {
+  "text": "the",
+  "start": 7.07,
+  "end": 7.13
+ },
+ {
+  "text": "wall.",
+  "start": 7.258,
+  "end": 7.77
+ },
+ {
+  "text": "There's",
+  "start": 8.15,
+  "end": 9.04
+ },
+ {
+  "text": "a",
+  "start": 9.12,
+  "end": 9.2
+ },
+ {
+  "text": "line",
+  "start": 9.264,
+  "end": 9.52
+ },
+ {
+  "text": "on",
+  "start": 9.573,
+  "end": 9.68
+ },
+ {
+  "text": "that",
+  "start": 9.712,
+  "end": 9.84
+ },
+ {
+  "text": "wall",
+  "start": 9.952,
+  "end": 10.4
+ },
+ {
+  "text": "for",
+  "start": 10.52,
+  "end": 10.88
+ },
+ {
+  "text": "every",
+  "start": 10.933,
+  "end": 11.2
+ },
+ {
+  "text": "day",
+  "start": 11.3,
+  "end": 11.6
+ },
+ {
+  "text": "I've",
+  "start": 11.72,
+  "end": 12.0
+ },
+ {
+  "text": "been",
+  "start": 12.048,
+  "end": 12.24
+ },
+ {
+  "text": "here.",
+  "start": 12.304,
+  "end": 12.64
+ },
+ {
+  "text": "I",
+  "start": 13.62,
+  "end": 14.4
+ },
+ {
+  "text": "haven't",
+  "start": 14.453,
+  "end": 14.88
+ },
+ {
+  "text": "drawn",
+  "start": 14.947,
+  "end": 15.28
+ },
+ {
+  "text": "today's.",
+  "start": 15.36,
+  "end": 16.08
+ },
+ {
+  "text": "Nothing",
+  "start": 16.5,
+  "end": 17.55
+ },
+ {
+  "text": "happened",
+  "start": 17.603,
+  "end": 18.03
+ },
+ {
+  "text": "today.",
+  "start": 18.11,
+  "end": 18.67
+ },
+ {
+  "text": "I",
+  "start": 19.07,
+  "end": 19.86
+ },
+ {
+  "text": "didn't",
+  "start": 19.908,
+  "end": 20.18
+ },
+ {
+  "text": "do",
+  "start": 20.233,
+  "end": 20.34
+ },
+ {
+  "text": "anything.",
+  "start": 20.402,
+  "end": 21.06
+ },
+ {
+  "text": "I",
+  "start": 22.02,
+  "end": 22.97
+ },
+ {
+  "text": "just",
+  "start": 22.994,
+  "end": 23.09
+ },
+ {
+  "text": "sat",
+  "start": 23.17,
+  "end": 23.41
+ },
+ {
+  "text": "here.",
+  "start": 23.474,
+  "end": 23.81
+ },
+ {
+  "text": "I",
+  "start": 24.85,
+  "end": 25.6
+ },
+ {
+  "text": "don't",
+  "start": 25.66,
+  "end": 25.92
+ },
+ {
+  "text": "think",
+  "start": 25.96,
+  "end": 26.16
+ },
+ {
+  "text": "it",
+  "start": 26.213,
+  "end": 26.32
+ },
+ {
+  "text": "counts.",
+  "start": 26.4,
+  "end": 26.96
+ },
+ {
+  "text": "It's",
+  "start": 28.36,
+  "end": 29.27
+ },
+ {
+  "text": "getting",
+  "start": 29.32,
+  "end": 29.67
+ },
+ {
+  "text": "dark.",
+  "start": 29.75,
+  "end": 30.23
+ },
+ {
+  "text": "When",
+  "start": 32.15,
+  "end": 32.89
+ },
+ {
+  "text": "it's",
+  "start": 32.943,
+  "end": 33.13
+ },
+ {
+  "text": "dark,",
+  "start": 33.242,
+  "end": 34.17
+ },
+ {
+  "text": "today's",
+  "start": 34.25,
+  "end": 34.81
+ },
+ {
+  "text": "over.",
+  "start": 34.906,
+  "end": 35.37
+ },
+ {
+  "text": "Say",
+  "start": 37.696,
+  "end": 37.72
+ },
+ {
+  "text": "it",
+  "start": 37.773,
+  "end": 37.88
+ },
+ {
+  "text": "for",
+  "start": 37.94,
+  "end": 38.12
+ },
+ {
+  "text": "me.",
+  "start": 38.253,
+  "end": 39.16
+ },
+ {
+  "text": "The",
+  "start": 39.2,
+  "end": 39.76
+ },
+ {
+  "text": "number.",
+  "start": 39.817,
+  "end": 40.4
+ },
+ {
+  "text": "Go",
+  "start": 40.84,
+  "end": 41.59
+ },
+ {
+  "text": "on.",
+  "start": 41.723,
+  "end": 42.07
+ },
+ {
+  "text": "Okay.",
+  "start": 45.57,
+  "end": 46.83
+ },
+ {
+  "text": "Okay.",
+  "start": 48.49,
+  "end": 50.49
+ },
+ {
+  "text": "Some",
+  "start": 51.69,
+  "end": 52.47
+ },
+ {
+  "text": "days,",
+  "start": 52.582,
+  "end": 53.27
+ },
+ {
+  "text": "all",
+  "start": 53.39,
+  "end": 53.75
+ },
+ {
+  "text": "you'll",
+  "start": 53.79,
+  "end": 54.07
+ },
+ {
+  "text": "do",
+  "start": 54.177,
+  "end": 54.39
+ },
+ {
+  "text": "is",
+  "start": 54.47,
+  "end": 54.63
+ },
+ {
+  "text": "get",
+  "start": 54.69,
+  "end": 54.87
+ },
+ {
+  "text": "to",
+  "start": 54.897,
+  "end": 54.95
+ },
+ {
+  "text": "the",
+  "start": 54.99,
+  "end": 55.11
+ },
+ {
+  "text": "end",
+  "start": 55.15,
+  "end": 55.27
+ },
+ {
+  "text": "of",
+  "start": 55.323,
+  "end": 55.43
+ },
+ {
+  "text": "it.",
+  "start": 55.483,
+  "end": 55.75
+ },
+ {
+  "text": "That",
+  "start": 56.841,
+  "end": 56.905
+ },
+ {
+  "text": "still",
+  "start": 56.972,
+  "end": 57.305
+ },
+ {
+  "text": "counts.",
+  "start": 57.396,
+  "end": 58.025
+ },
+ {
+  "text": "Eighty-nine.",
+  "start": 59.505,
+  "end": 61.055
+ }
+]

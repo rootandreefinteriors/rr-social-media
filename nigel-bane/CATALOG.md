@@ -1183,3 +1183,18 @@ Post time is 9 PM ET. Day 13 went out a day late (missed slot); every later day 
 - **cover:** 47.0 s (gold eyes, facing us, just after "somebody was there").
 - **voice:** voiced 2027-01-01 the old way (Roboto, eleven_v3, no accent tag, one take; timings from the take).
 - **script:** Hello? Is anyone out there? ...Point to one. ...Any of them. ...These are my days. ...One line for each. ...If I could keep one, and have it again, forever... ...You choose. ...I'll go slowly. ...Here? ...Here? ...Here. ...Okay. ...This one. ...I don't remember it. ...I don't think anything happened. ...I think I just knocked. ...And somebody was there. ...I'd keep this one. ...If you got to keep one day forever, it probably wouldn't be a big one. ...It'd be one you didn't know was good. ...While you were in it.
+
+### D89 · counting · "Say it for me" (same day 3/4; he loses hope, and gets it back) · 2027-01-07 (Thu) · 64.2 s
+- **idea:** some days, all you'll do is get to the end of it; that still counts.
+- **you:** medium–strong: "Say it for me." and the closing line.
+- **first seconds:** sitting down on the floor, facing us: "Sit down with me. ...Away from the wall."
+- **prop:** the tally (landing arc D87–90): today's mark, not drawn until nightfall. The light leaving the window is the measure (dusk → dark). The D87 notch stays.
+- **tension:** medium, FEAR → LOVE: will he draw it before the light's gone? After a silence for the viewer, he gets up and does.
+- **visual:** one continuous shot; him on the floor, the tally behind; close on his face; out to the darkening window; close for "Say it for me" and the silence; out as he gets up and walks to the wall; the 89th mark drawn on camera as the window goes to night.
+- **dread:** no (the arc's lost-hope day). Lead feeling: FEAR → LOVE. Feel for Nigel: flat and tired, ready to let a day not count; the viewer gets him up.
+- **sound:** long silence for the viewer's answer; the scratch of the mark.
+- **hook:** "Some days, all you'll do is get to the end of it. ...That still counts. ...Eighty-nine." *Action.*
+- **four elements:** C "Sit down with me." · R the test · E flat, tired, then warm · T will he draw it before the light's gone?
+- **cover:** 61.0 s (at the wall, scratching the 89th mark, night in the window).
+- **voice:** voiced 2027-01-01 the old way (Roboto, eleven_v3, no accent tag, one take; timings from the take).
+- **script:** Hello? Is anyone out there? ...Sit down with me. ...Away from the wall. ...There's a line on that wall for every day I've been here. ...I haven't drawn today's. ...Nothing happened today. ...I didn't do anything. ...I just sat here. ...I don't think it counts. ...It's getting dark. ...When it's dark, today's over. ...Say it for me. ...The number. ...Go on. ...Okay. ...Okay. ...Some days, all you'll do is get to the end of it. ...That still counts. ...Eighty-nine.
